@@ -494,14 +494,20 @@ describe('journey crawl (local server)', () => {
         totals: { pages: 0, submissions: 0, maxPages: 100, maxSubmissions: 100 },
         cacheDir,
         shouldStop: () => false,
-        options: { screenshotDir: join(cacheDir, 'screenshots') }
+        options: {
+          screenshotDir: join(cacheDir, 'screenshots'),
+          htmlDir: join(cacheDir, 'pages')
+        }
       })
       const logFile = join(cacheDir, valid.id, 'requests.jsonl')
       const log = existsSync(logFile) ? readFileSync(logFile, 'utf8') : ''
       const screenshotsSaved = result.pages.map(
         (p) => Boolean(p.screenshot) && existsSync(join(cacheDir, p.screenshot))
       )
-      return { result, log, screenshotsSaved }
+      const html = result.pages.map((p) =>
+        p.html ? readFileSync(join(cacheDir, p.html), 'utf8') : ''
+      )
+      return { result, log, screenshotsSaved, html }
     } finally {
       rmSync(cacheDir, { recursive: true, force: true })
     }
@@ -509,9 +515,10 @@ describe('journey crawl (local server)', () => {
 
   it('observe mode sends no writes and stops at the first form', async (t) => {
     if (skip) return t.skip(skip)
-    const { result, screenshotsSaved } = await run('observe')
+    const { result, screenshotsSaved, html } = await run('observe')
     assert.deepEqual(writes, [])
     assert.deepEqual(screenshotsSaved, [true, true])
+    assert.match(html[0], /govuk-button--start/)
     assert.equal(result.stopReason, 'observe-only')
     assert.deepEqual(result.pages.map((p) => p.h1), ['Do a thing', 'Your name'])
     assert.ok(result.pages[0].components.some((c) => c.key === 'button'))

@@ -39,6 +39,7 @@ const { values: args } = parseArgs({
     'max-total-submissions': { type: 'string', default: '25' },
     axe: { type: 'boolean', default: false },
     screenshots: { type: 'boolean', default: true },
+    html: { type: 'boolean', default: true },
     headed: { type: 'boolean', default: false },
     help: { type: 'boolean', short: 'h', default: false }
   }
@@ -66,6 +67,8 @@ unless it opts in to "empty" or "journey" mode AND you pass --allow-submit.
   --axe                      Run axe-core on every page
   --no-screenshots           Do not save a full-page screenshot of every page
                              (saved to <out>/screenshots/<id>/NN.png by default)
+  --no-html                  Do not save the rendered HTML of every page
+                             (saved to <out>/pages/<id>/NN.html by default)
   --headed                   Show the browser
 
 Environment:
@@ -204,7 +207,8 @@ try {
       shouldStop,
       options: {
         axe: args.axe,
-        screenshotDir: args.screenshots ? join(outDir, 'screenshots') : undefined
+        screenshotDir: args.screenshots ? join(outDir, 'screenshots') : undefined,
+        htmlDir: args.html ? join(outDir, 'pages') : undefined
       }
     })
     await writeFile(join(outDir, `${target.id}.json`), `${JSON.stringify(result, null, 2)}\n`)
