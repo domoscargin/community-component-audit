@@ -9,6 +9,7 @@ import { answerFor } from '../lib/journey/answers.mjs'
 import { findStatementLinks, parseStatement } from '../lib/journey/accessibility.mjs'
 import { buildDetectionIndex, detectComponents, discoverSignals } from '../lib/journey/detect.mjs'
 import { probes } from '../lib/journey/probes.mjs'
+import { buildJourneyReport } from '../lib/journey/report.mjs'
 import { crawlTarget, planStep } from '../lib/journey/crawl.mjs'
 import {
   Budget,
@@ -810,5 +811,79 @@ describe('journey crawl (local server)', () => {
     const { result } = await run('journey', { maxSubmissions: 1 })
     assert.deepEqual(writes, ['/svc/name'])
     assert.equal(result.stopReason, 'submission-budget')
+  })
+})
+
+describe('journey report', () => {
+  const page = (components, extra = {}) => ({
+    n: 1,
+    url: 'https://a.service.gov.uk/',
+    components,
+    unmatched: [],
+    discovery: {},
+    screenshot: 'screenshots/a/01.png',
+    ...extra
+  })
+  const component = (key, status, confidence, evidence) => ({
+    key,
+    name: key,
+    status,
+    classes: confidence === 'probe' ? [] : [evidence],
+    probes: confidence === 'probe' ? [evidence] : [],
+    count: 1,
+    confidence
+  })
+  const journey = (id, stopReason, pages, extra = {}) => ({
+    id,
+    startUrl: `https://${id}.service.gov.uk/`,
+    stopReason,
+    needsReview: false,
+    pages,
+    ...extra
+  })
+
+  const journeys = [
+    journey('a', 'observe-only', [
+      page([
+        component('timeout', 'gap', 'probe', 'timeout-dialog'),
+        component('session-timeout', 'gap', 'probe', 'timeout-dialog'),
+        component('timer', 'gap', 'name', 'timer')
+      ])
+    ], {
+      accessibilityStatement: {
+        url: 'https://a.service.gov.uk/accessibility',
+        compliance: 'partially',
+        criteria: ['1.3.1', '9.9.9'],
+        problems: ['Some form labels are missing, which may confuse people using screen readers. WCAG 1.3.1.', 'Email: help@example.com'],
+        dates: ['1 March 2020']
+      }
+    }),
+    // Different outcome details must group into one row
+    journey('b', 'robots-unavailable: robots.txt returned 403', []),
+    journey('c', 'robots-unavailable: robots.txt returned 500', [])
+  ]
+  const probesInData = { clusters: [{ key: 'timeout' }, { key: 'session-timeout' }, { key: 'qr-code' }] }
+
+  it('merges clusters from one check, groups outcomes and filters statement boilerplate', () => {
+    const report = buildJourneyReport(journeys, { generatedAt: '2026-11-24T00:00:00Z', clusters: probesInData })
+    assert.match(report, /\| `session-timeout`<br>`timeout` \| gap \| 1 \(100%\)/)
+    assert.match(report, /\| Skipped: robots\.txt could not be read \| 2 \|/)
+    assert.match(report, /\| 1\.3\.1 \| Info and relationships \| 1 \|/)
+    assert.doesNotMatch(report, /9\.9\.9/)
+    assert.match(report, /Screen readers and assistive technology \| 1 \|/)
+    assert.doesNotMatch(report, /help@example\.com/)
+    assert.match(report, /more than three years ago/)
+    assert.match(report, /Checked for and not seen anywhere:\*\* `qr-code`/)
+  })
+
+  it('keeps name-only matches out of the strong table', () => {
+    const report = buildJourneyReport(journeys, { clusters: probesInData })
+    const strong = report.split('### Weaker signals')[0]
+    assert.doesNotMatch(strong, /`timer`/)
+  })
+
+  it('copes with no accessibility statements and no pages', () => {
+    const report = buildJourneyReport([journey('x', 'login', [])])
+    assert.match(report, /^# Service journey report/)
   })
 })

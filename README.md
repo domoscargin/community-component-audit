@@ -88,6 +88,8 @@ Journeys that end somewhere unexpected (a validation error the heuristics could 
 
 Even with these safeguards, get the service team's agreement before using `empty` or `journey` mode on a live service, and prefer services that need no sign-in. It cannot follow journeys behind sign-in, and does not try to.
 
+`npm run journey:report` turns the saved results into a readable summary at `output/journeys/report.md`: how far the crawl got, components not in GOV.UK Frontend that services use (with example services and screenshots), other design systems in use, what accessibility statements say, and widgets nobody has listed. It reads local files only, so re-run it after `--redetect`.
+
 ### Standalone discussion analytics
 
 ```sh
