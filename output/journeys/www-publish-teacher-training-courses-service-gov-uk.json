@@ -1,0 +1,12 @@
+{
+  "id": "www-publish-teacher-training-courses-service-gov-uk",
+  "name": "https://www.publish-teacher-training-courses.service.gov.uk/",
+  "startUrl": "https://www.publish-teacher-training-courses.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:58:02.320Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-disallowed",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:58:02.673Z"
+}

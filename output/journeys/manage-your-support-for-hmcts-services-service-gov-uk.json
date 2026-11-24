@@ -1,0 +1,12 @@
+{
+  "id": "manage-your-support-for-hmcts-services-service-gov-uk",
+  "name": "https://manage-your-support-for-hmcts-services.service.gov.uk/",
+  "startUrl": "https://manage-your-support-for-hmcts-services.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:57:22.624Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-disallowed",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:57:22.954Z"
+}

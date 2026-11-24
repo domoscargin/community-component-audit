@@ -1,0 +1,562 @@
+{
+  "id": "check-for-flooding-service-gov-uk",
+  "name": "https://check-for-flooding.service.gov.uk/",
+  "startUrl": "https://check-for-flooding.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:42:32.723Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://check-for-flooding.service.gov.uk/",
+      "title": "Check for flooding in England - GOV.UK",
+      "h1": "Check for flooding",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 7,
+          "confidence": "class"
+        },
+        {
+          "key": "chat",
+          "name": "chat",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "chat-widget"
+          ],
+          "count": 2,
+          "confidence": "probe"
+        },
+        {
+          "key": "context-footer",
+          "name": "context-footer",
+          "status": "gap",
+          "classes": [
+            "defra-context-footer"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "cookie-banner",
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 9,
+          "confidence": "class"
+        },
+        {
+          "key": "error-message",
+          "name": "error-message",
+          "status": "covered",
+          "classes": [
+            "error"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "flood-meta",
+          "name": "flood-meta",
+          "status": "gap",
+          "classes": [
+            "defra-flood-meta"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "name"
+        },
+        {
+          "key": "flood-status",
+          "name": "flood-status",
+          "status": "gap",
+          "classes": [
+            "defra-flood-status",
+            "defra-flood-status-item"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "name"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 20,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "location",
+          "name": "location",
+          "status": "gap",
+          "classes": [
+            "location"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "related-navigation",
+          "name": "related-navigation",
+          "status": "gap",
+          "classes": [
+            "defra-related-items"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "search",
+          "name": "search",
+          "status": "gap",
+          "classes": [
+            "defra-search"
+          ],
+          "probes": [],
+          "count": 7,
+          "confidence": "name"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link",
+            "webchat-skip-link-container"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-show-with-js",
+          "count": 1
+        },
+        {
+          "className": "defra-button-secondary",
+          "count": 6
+        },
+        {
+          "className": "defra-flood-status-item",
+          "count": 5
+        },
+        {
+          "className": "govuk-body",
+          "count": 7
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-form-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-one-third",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 7
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 7
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 6
+        },
+        {
+          "className": "govuk-heading-s",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 9
+        },
+        {
+          "className": "govuk-list",
+          "count": 1
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 5
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 7
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "status": 2,
+          "alert": 2
+        },
+        "svg": 8
+      },
+      "html": "pages/check-for-flooding-service-gov-uk/01.html",
+      "screenshot": "screenshots/check-for-flooding-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://check-for-flooding.service.gov.uk/accessibility-statement",
+      "title": "Accessibility statement - Check for flooding - GOV.UK",
+      "h1": "Accessibility statement for Check for flooding",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "chat",
+          "name": "chat",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "chat-widget"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "cookie-banner",
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 9,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 20,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link",
+            "webchat-skip-link-container"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 4
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 4
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 8
+        },
+        {
+          "className": "govuk-heading-s",
+          "count": 3
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 4
+        },
+        {
+          "className": "govuk-list",
+          "count": 6
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 7
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "alert": 2
+        },
+        "svg": 3
+      },
+      "html": "pages/check-for-flooding-service-gov-uk/02.html",
+      "screenshot": "screenshots/check-for-flooding-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:42:35.077Z",
+  "accessibilityStatement": {
+    "url": "https://check-for-flooding.service.gov.uk/accessibility-statement",
+    "page": 2,
+    "compliance": "partially",
+    "criteria": [
+      "1.1.1",
+      "2.1.1"
+    ],
+    "problems": [
+      "We’re always looking to improve the accessibility of this website. If you find any problems not listed on this page or think we’re not meeting accessibility requirements, email: enquiries@environment-agency.gov.uk.",
+      "The content listed below is non-accessible for the following reasons.",
+      "Non-compliance with the accessibility regulations",
+      "When switching to Windows' high contrast mode, some of the button images disappear on maps. This fails WCAG 2.1 success criterion 1.1.1 (non-text content). We plan to put the images in the markup by March 2023.",
+      "Some river level pages include a forecast of the level, and the forecast data is in the downloadable 'height data CSV'. But once downloaded, the forecast data is soon out of date as the forecast is updated every 15 minutes. This fails WCAG 2.1 success criterion 1.1.1 (non-text content). We plan to have an alternative way to present the river level forecast in an accessible format by March 2023.",
+      "Charts visually convey if a river level is rising, falling or stable. This fails WCAG 2.1 success criterion 1.1.1 (non-text content). We plan to have a text version of this real time data by March 2023.",
+      "Both an inactive threshold line and the 'close' button on a chart's label can’t be navigated to using the keyboard. This fails WCAG 2.1 success criterion 2.1.1 (keyboard accessible). We plan to address this by March 2023.",
+      "Content that’s not within the scope of the accessibility regulations",
+      "The website has the following content which is out of scope of the accessibility regulations:",
+      "online maps and mapping services",
+      "third party content which is out of our control, for example a corporate logo on the map the website uses"
+    ],
+    "dates": [
+      "17 September 2021",
+      "11 January 2023",
+      "27 August 2021"
+    ],
+    "looksLikeStatement": true
+  }
+}

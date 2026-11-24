@@ -1,0 +1,271 @@
+{
+  "id": "account-hmrc-gov-uk-child-benefit-make-a-claim-recently-claimed-child-benefit",
+  "name": "https://account.hmrc.gov.uk/child-benefit/make_a_claim/recently-claimed-child-benefit",
+  "startUrl": "https://account.hmrc.gov.uk/child-benefit/make_a_claim/recently-claimed-child-benefit",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:37:19.566Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://account.hmrc.gov.uk/child-benefit/make_a_claim/recently-claimed-child-benefit",
+      "title": "Which Child Benefit service do you want to use? - Claim Child Benefit - GOV.UK",
+      "h1": "Which Child Benefit service do you want to use?",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "chat",
+          "name": "chat",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "chat-widget"
+          ],
+          "count": 2,
+          "confidence": "probe"
+        },
+        {
+          "key": "fieldset",
+          "name": "fieldset",
+          "status": "covered",
+          "classes": [
+            "govuk-fieldset"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 48,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 11,
+          "confidence": "class"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "language-navigation",
+          "name": "language-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-language-navigation"
+          ],
+          "probes": [],
+          "count": 10,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "class"
+        },
+        {
+          "key": "radio",
+          "name": "radios",
+          "status": "covered",
+          "classes": [
+            "govuk-radios"
+          ],
+          "probes": [],
+          "count": 19,
+          "confidence": "class"
+        },
+        {
+          "key": "report-technical-issue",
+          "name": "report-technical-issue",
+          "status": "partial",
+          "classes": [
+            "hmrc-report-technical-issue"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "title-bar",
+          "name": "title-bar",
+          "status": "gap",
+          "classes": [
+            "inqtitlebar"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 5
+        },
+        {
+          "className": "govuk-font-global",
+          "count": 1
+        },
+        {
+          "className": "govuk-form-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-full",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 3
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 6
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 2
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 3
+        },
+        {
+          "className": "govuk-template",
+          "count": 5
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 25
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 10
+        },
+        {
+          "className": "hmrc-chat-style",
+          "count": 1
+        },
+        {
+          "className": "hmrc-webchat-tag",
+          "count": 1
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "status": 1,
+          "alert": 1
+        },
+        "iframes": [
+          "",
+          "account.hmrc.gov.uk"
+        ],
+        "svg": 6
+      },
+      "html": "pages/account-hmrc-gov-uk-child-benefit-make-a-claim-recently-claimed-child-benefit/01.html",
+      "screenshot": "screenshots/account-hmrc-gov-uk-child-benefit-make-a-claim-recently-claimed-child-benefit/01.png"
+    }
+  ],
+  "stopReason": "observe-only",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:37:23.961Z"
+}

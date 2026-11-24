@@ -1,0 +1,16 @@
+{
+  "id": "www-hgvlevy-service-gov-uk",
+  "name": "https://www.hgvlevy.service.gov.uk/",
+  "startUrl": "https://www.hgvlevy.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:42:03.216Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "blocked-navigation: insecure-or-unsupported-scheme",
+  "needsReview": true,
+  "budget": {
+    "pages": 0,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:42:04.719Z"
+}

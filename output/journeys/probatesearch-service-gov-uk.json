@@ -1,0 +1,287 @@
+{
+  "id": "probatesearch-service-gov-uk",
+  "name": "https://probatesearch.service.gov.uk/",
+  "startUrl": "https://probatesearch.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:38:47.245Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://probatesearch.service.gov.uk/",
+      "title": "Search probate records for documents and wills (England and Wales)",
+      "h1": "Search probate records or find a will",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "field-group",
+          "name": "field-group",
+          "status": "gap",
+          "classes": [
+            "firstname-field-group",
+            "lastname-field-group",
+            "wasasoldier-field-group",
+            "yearofdeath-field-group"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "partial"
+        },
+        {
+          "key": "fieldset",
+          "name": "fieldset",
+          "status": "covered",
+          "classes": [
+            "govuk-fieldset"
+          ],
+          "probes": [],
+          "count": 12,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 13,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 21,
+          "confidence": "class"
+        },
+        {
+          "key": "hint",
+          "name": "hint",
+          "status": "covered",
+          "classes": [
+            "govuk-hint"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "inset-text",
+          "name": "inset-text",
+          "status": "covered",
+          "classes": [
+            "govuk-inset-text"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "page-heading",
+          "name": "page-heading",
+          "status": "gap",
+          "classes": [
+            "page-heading-anchor"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "radio",
+          "name": "radios",
+          "status": "covered",
+          "classes": [
+            "govuk-radios"
+          ],
+          "probes": [],
+          "count": 7,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "navigation"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "sign-in",
+          "name": "sign-in",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "sign-in-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "text-input",
+          "name": "text-input",
+          "status": "covered",
+          "classes": [
+            "govuk-input"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-button-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-caption-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-form-group",
+          "count": 4
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-js-header-toggle",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 4
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 4
+        }
+      ],
+      "discovery": {
+        "svg": 2
+      },
+      "html": "pages/probatesearch-service-gov-uk/01.html",
+      "screenshot": "screenshots/probatesearch-service-gov-uk/01.png"
+    }
+  ],
+  "stopReason": "observe-only",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:38:48.932Z"
+}

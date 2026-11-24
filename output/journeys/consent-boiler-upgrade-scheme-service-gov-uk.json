@@ -1,0 +1,363 @@
+{
+  "id": "consent-boiler-upgrade-scheme-service-gov-uk",
+  "name": "https://consent-boiler-upgrade-scheme.service.gov.uk/",
+  "startUrl": "https://consent-boiler-upgrade-scheme.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:59:40.557Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://consent-boiler-upgrade-scheme.service.gov.uk/",
+      "title": "Error Page - Confirm a Boiler Upgrade Scheme application",
+      "h1": "Page not found",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 20,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 3
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 2
+        },
+        {
+          "className": "govuk-list",
+          "count": 2
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 2
+        },
+        {
+          "className": "govuk-template",
+          "count": 4
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 5
+        }
+      ],
+      "discovery": {
+        "svg": 3
+      },
+      "html": "pages/consent-boiler-upgrade-scheme-service-gov-uk/01.html",
+      "screenshot": "screenshots/consent-boiler-upgrade-scheme-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://www.ofgem.gov.uk/guidance/accessibility-statement-boiler-upgrade-scheme-service-property-owners",
+      "title": "Accessibility statement for the Boiler Upgrade Scheme service for property owners | Ofgem",
+      "h1": "Accessibility statement for the Boiler Upgrade Scheme service for property owners",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [
+            "heading-preparation-of-this-accessibility-statement"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "external-link",
+          "name": "external-link",
+          "status": "gap",
+          "classes": [
+            "external-link"
+          ],
+          "probes": [],
+          "count": 15,
+          "confidence": "name"
+        },
+        {
+          "key": "flex",
+          "name": "flex",
+          "status": "gap",
+          "classes": [
+            "flex"
+          ],
+          "probes": [],
+          "count": 308,
+          "confidence": "name"
+        },
+        {
+          "key": "group",
+          "name": "group",
+          "status": "gap",
+          "classes": [
+            "group"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "name"
+        },
+        {
+          "key": "icon",
+          "name": "icon",
+          "status": "gap",
+          "classes": [
+            "icon"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "name"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "menu",
+          "name": "menu",
+          "status": "gap",
+          "classes": [
+            "menu"
+          ],
+          "probes": [],
+          "count": 25,
+          "confidence": "name"
+        },
+        {
+          "key": "menu-item",
+          "name": "menu-item",
+          "status": "gap",
+          "classes": [
+            "menu-item"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "name"
+        },
+        {
+          "key": "modal",
+          "name": "modal",
+          "status": "gap",
+          "classes": [
+            "modal"
+          ],
+          "probes": [
+            "modal-dialog"
+          ],
+          "count": 4,
+          "confidence": "name"
+        },
+        {
+          "key": "print-link",
+          "name": "print-link",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "print-link"
+          ],
+          "count": 2,
+          "confidence": "probe"
+        },
+        {
+          "key": "rich-text-editor",
+          "name": "rich-text-editor",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "rich-text-editor"
+          ],
+          "count": 3,
+          "confidence": "probe"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "visually-hidden",
+          "name": "visually-hidden",
+          "status": "gap",
+          "classes": [
+            "visually-hidden"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [],
+      "discovery": {
+        "roles": {
+          "dialog": 1,
+          "alert": 1
+        },
+        "iframes": [
+          "www.googletagmanager.com"
+        ],
+        "svg": 86
+      },
+      "html": "pages/consent-boiler-upgrade-scheme-service-gov-uk/02.html",
+      "screenshot": "screenshots/consent-boiler-upgrade-scheme-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:59:47.808Z",
+  "accessibilityStatement": {
+    "url": "https://www.ofgem.gov.uk/guidance/accessibility-statement-boiler-upgrade-scheme-service-property-owners",
+    "page": 2,
+    "criteria": [],
+    "problems": [],
+    "dates": [
+      "12 November 2026",
+      "8 November 2022",
+      "3 November 2026",
+      "14 April 2026"
+    ],
+    "looksLikeStatement": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "child-maintenance-dwp-gov-uk-calculate",
+  "name": "https://child-maintenance.dwp.gov.uk/calculate/",
+  "startUrl": "https://child-maintenance.dwp.gov.uk/calculate/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:37:50.745Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "payment",
+  "needsReview": false,
+  "budget": {
+    "pages": 0,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:37:52.347Z"
+}

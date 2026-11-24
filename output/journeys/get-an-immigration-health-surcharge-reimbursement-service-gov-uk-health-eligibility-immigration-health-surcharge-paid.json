@@ -1,0 +1,12 @@
+{
+  "id": "get-an-immigration-health-surcharge-reimbursement-service-gov-uk-health-eligibility-immigration-health-surcharge-paid",
+  "name": "https://get-an-immigration-health-surcharge-reimbursement.service.gov.uk/health/eligibility/immigration-health-surcharge-paid",
+  "startUrl": "https://get-an-immigration-health-surcharge-reimbursement.service.gov.uk/health/eligibility/immigration-health-surcharge-paid",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:41:50.563Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-unavailable: robots.txt returned 403",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:41:50.763Z"
+}

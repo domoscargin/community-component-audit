@@ -1,0 +1,186 @@
+{
+  "id": "tribunalsdecisions-service-gov-uk",
+  "name": "https://tribunalsdecisions.service.gov.uk/",
+  "startUrl": "https://tribunalsdecisions.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:48:50.447Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://tribunalsdecisions.service.gov.uk/utiac",
+      "title": "Tribunal decisions",
+      "h1": "Information Immigration and asylum chamber: decisions on appeals to the Upper Tribunal",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "autocomplete",
+          "name": "autocomplete",
+          "status": "partial",
+          "classes": [
+            "moj-autocomplete"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "button",
+            "buttons"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "name"
+        },
+        {
+          "key": "checkbox",
+          "name": "checkboxes",
+          "status": "covered",
+          "classes": [
+            "checkbox"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "name"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "global-cookie-message"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "date",
+          "name": "dates",
+          "status": "pattern",
+          "classes": [
+            "date"
+          ],
+          "probes": [],
+          "count": 30,
+          "confidence": "name"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "footer"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "full-width",
+          "name": "full-width",
+          "status": "gap",
+          "classes": [
+            "full-width"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "group",
+          "name": "group",
+          "status": "gap",
+          "classes": [
+            "group"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "name"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "global-header"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "heading",
+          "name": "heading",
+          "status": "gap",
+          "classes": [
+            "headings"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "logo",
+          "name": "logo",
+          "status": "gap",
+          "classes": [
+            "logo"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "page-heading",
+          "name": "page-heading",
+          "status": "gap",
+          "classes": [
+            "page-header"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "pagination",
+          "name": "pagination",
+          "status": "covered",
+          "classes": [
+            "pagination"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "name"
+        },
+        {
+          "key": "search",
+          "name": "search",
+          "status": "gap",
+          "classes": [
+            "search-form"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [],
+      "discovery": {},
+      "html": "pages/tribunalsdecisions-service-gov-uk/01.html",
+      "screenshot": "screenshots/tribunalsdecisions-service-gov-uk/01.png"
+    }
+  ],
+  "stopReason": "observe-only",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:48:53.308Z"
+}

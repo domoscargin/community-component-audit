@@ -1,0 +1,474 @@
+{
+  "id": "get-a-quote-for-export-credit-insurance-service-gov-uk",
+  "name": "https://get-a-quote-for-export-credit-insurance.service.gov.uk/",
+  "startUrl": "https://get-a-quote-for-export-credit-insurance.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:54:03.861Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://get-a-quote-for-export-credit-insurance.service.gov.uk/quote/buyer-country",
+      "title": "Where is your buyer based? - UK Export Finance",
+      "h1": "Where is your buyer based?",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [
+            "accessibility-statement"
+          ],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "autocomplete",
+          "name": "autocomplete",
+          "status": "partial",
+          "classes": [
+            "autocomplete"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "name"
+        },
+        {
+          "key": "back-link",
+          "name": "back-link",
+          "status": "covered",
+          "classes": [
+            "govuk-back-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "cookies-banner-cookies-link",
+            "cookies-banner-heading",
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 19,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 7,
+          "confidence": "class"
+        },
+        {
+          "key": "heading",
+          "name": "heading",
+          "status": "gap",
+          "classes": [
+            "heading"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "hint",
+          "name": "hint",
+          "status": "covered",
+          "classes": [
+            "govuk-hint"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner",
+            "phase-banner-feedback-link",
+            "phase-banner-text"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "select",
+          "name": "select",
+          "status": "covered",
+          "classes": [
+            "govuk-select"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "submit-button",
+          "name": "submit-button",
+          "status": "gap",
+          "classes": [
+            "submit-button"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 2
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-form-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-one-half-from-desktop",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds-from-desktop",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 3
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 2
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 2
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 2
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 5
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "combobox": 1,
+          "listbox": 1,
+          "status": 2
+        },
+        "svg": 2
+      },
+      "html": "pages/get-a-quote-for-export-credit-insurance-service-gov-uk/01.html",
+      "screenshot": "screenshots/get-a-quote-for-export-credit-insurance-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://get-a-quote-for-export-credit-insurance.service.gov.uk/accessibility-statement",
+      "title": "Apply for credit insurance - accessibility statement - UK Export Finance",
+      "h1": "Apply for credit insurance - accessibility statement",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [
+            "accessibility-statement"
+          ],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "back-link",
+          "name": "back-link",
+          "status": "covered",
+          "classes": [
+            "govuk-back-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 19,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 7,
+          "confidence": "class"
+        },
+        {
+          "key": "heading",
+          "name": "heading",
+          "status": "gap",
+          "classes": [
+            "heading"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "list-item",
+          "name": "list-item",
+          "status": "gap",
+          "classes": [
+            "compliance-status-list-item-1",
+            "compliance-status-list-item-2",
+            "feedback-and-contact-list-item-1",
+            "feedback-and-contact-list-item-2",
+            "preperation-of-statement-list-item-1",
+            "preperation-of-statement-list-item-2",
+            "using-our-service-list-item-1",
+            "using-our-service-list-item-2",
+            "using-our-service-list-item-3",
+            "using-our-service-list-item-4",
+            "using-our-service-list-item-5"
+          ],
+          "probes": [],
+          "count": 11,
+          "confidence": "partial"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner",
+            "phase-banner-feedback-link",
+            "phase-banner-text"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 12
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 8
+        },
+        {
+          "className": "govuk-link",
+          "count": 4
+        },
+        {
+          "className": "govuk-list",
+          "count": 8
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 2
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 4
+        }
+      ],
+      "discovery": {
+        "svg": 2
+      },
+      "html": "pages/get-a-quote-for-export-credit-insurance-service-gov-uk/02.html",
+      "screenshot": "screenshots/get-a-quote-for-export-credit-insurance-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "observe-only",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:54:06.270Z",
+  "accessibilityStatement": {
+    "url": "https://get-a-quote-for-export-credit-insurance.service.gov.uk/accessibility-statement",
+    "page": 2,
+    "compliance": "not",
+    "criteria": [],
+    "problems": [
+      "We're always looking to improve the accessibility of this website. If you find any additional problems not listed above or think we're not meeting accessibility requirements, contact: customer.service@ukexportfinance.gov.uk."
+    ],
+    "dates": [],
+    "looksLikeStatement": true
+  }
+}

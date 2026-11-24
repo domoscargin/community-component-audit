@@ -1,0 +1,12 @@
+{
+  "id": "trackparliamentaryquestions-service-gov-uk-users-sign-in",
+  "name": "https://trackparliamentaryquestions.service.gov.uk/users/sign_in",
+  "startUrl": "https://trackparliamentaryquestions.service.gov.uk/users/sign_in",
+  "mode": "observe",
+  "startedAt": "2026-11-24T12:00:01.072Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-disallowed",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T12:00:01.335Z"
+}

@@ -1,0 +1,568 @@
+{
+  "id": "register-a-birth-abroad-service-gov-uk",
+  "name": "https://register-a-birth-abroad.service.gov.uk/",
+  "startUrl": "https://register-a-birth-abroad.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:46:32.987Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://register-a-birth-abroad.service.gov.uk/birth/what-is-your-relationship-to-the-child",
+      "title": "What is your relationship to the child? – Register a birth abroad",
+      "h1": "What is your relationship to the child?",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "button",
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "global-cookie-message",
+            "global-cookie-message-form",
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "fieldset",
+          "name": "fieldset",
+          "status": "covered",
+          "classes": [
+            "govuk-fieldset"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 18,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "modal",
+          "name": "modal",
+          "status": "gap",
+          "classes": [
+            "modal-dialog"
+          ],
+          "probes": [
+            "modal-dialog"
+          ],
+          "count": 6,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "radio",
+          "name": "radios",
+          "status": "covered",
+          "classes": [
+            "govuk-radios"
+          ],
+          "probes": [],
+          "count": 13,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "session-timeout",
+          "name": "session-timeout",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "timeout",
+          "name": "timeout",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "timeout-warning",
+          "name": "timeout-warning",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "timer",
+          "name": "timer",
+          "status": "gap",
+          "classes": [
+            "timer"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-button-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-caption-l",
+          "count": 1
+        },
+        {
+          "className": "govuk-form-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 2
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 2
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 5
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "dialog": 1,
+          "status": 1
+        },
+        "iframes": [
+          "www.googletagmanager.com"
+        ],
+        "dialogs": 1,
+        "svg": 3
+      },
+      "html": "pages/register-a-birth-abroad-service-gov-uk/01.html",
+      "screenshot": "screenshots/register-a-birth-abroad-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://register-a-birth-abroad.service.gov.uk/help/accessibility-statement",
+      "title": "GOV.UK - Accessibility Statement",
+      "h1": "Accessibility Statement",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "button",
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "global-cookie-message",
+            "global-cookie-message-form",
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 18,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "modal",
+          "name": "modal",
+          "status": "gap",
+          "classes": [
+            "modal-dialog"
+          ],
+          "probes": [
+            "modal-dialog"
+          ],
+          "count": 6,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "session-timeout",
+          "name": "session-timeout",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "timeout",
+          "name": "timeout",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "timeout-warning",
+          "name": "timeout-warning",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "timer",
+          "name": "timer",
+          "status": "gap",
+          "classes": [
+            "timer"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 18
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 2
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 9
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 2
+        },
+        {
+          "className": "govuk-link",
+          "count": 7
+        },
+        {
+          "className": "govuk-list",
+          "count": 6
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 2
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 6
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "dialog": 1,
+          "status": 1
+        },
+        "iframes": [
+          "www.googletagmanager.com"
+        ],
+        "dialogs": 1,
+        "svg": 3
+      },
+      "html": "pages/register-a-birth-abroad-service-gov-uk/02.html",
+      "screenshot": "screenshots/register-a-birth-abroad-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "observe-only",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:46:36.818Z",
+  "accessibilityStatement": {
+    "url": "https://register-a-birth-abroad.service.gov.uk/help/accessibility-statement",
+    "page": 2,
+    "compliance": "fully",
+    "criteria": [],
+    "problems": [
+      "We’re always looking to improve the accessibility of this website. If you find any problems not listed on this page or think we’re not meeting accessibility requirements, contact the consular services team."
+    ],
+    "dates": [],
+    "looksLikeStatement": true
+  }
+}

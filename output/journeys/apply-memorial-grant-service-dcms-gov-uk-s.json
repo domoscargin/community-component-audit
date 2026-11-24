@@ -1,0 +1,16 @@
+{
+  "id": "apply-memorial-grant-service-dcms-gov-uk-s",
+  "name": "https://apply-memorial-grant.service.dcms.gov.uk/s/",
+  "startUrl": "https://apply-memorial-grant.service.dcms.gov.uk/s/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:59:30.029Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "blocked-navigation: navigation-off-host",
+  "needsReview": true,
+  "budget": {
+    "pages": 0,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:59:31.637Z"
+}

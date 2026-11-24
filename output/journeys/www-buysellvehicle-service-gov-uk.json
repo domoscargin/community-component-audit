@@ -1,0 +1,12 @@
+{
+  "id": "www-buysellvehicle-service-gov-uk",
+  "name": "https://www.buysellvehicle.service.gov.uk/",
+  "startUrl": "https://www.buysellvehicle.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:36:42.351Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-unavailable: robots.txt unavailable: fetch failed",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:36:52.852Z"
+}

@@ -1,0 +1,398 @@
+{
+  "id": "reply-jury-summons-service-gov-uk",
+  "name": "https://reply-jury-summons.service.gov.uk/",
+  "startUrl": "https://reply-jury-summons.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:41:58.648Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://reply-jury-summons.service.gov.uk/",
+      "title": "Are you replying for yourself or for someone else? - Reply to a jury summons - GOV.UK",
+      "h1": "Are you replying for yourself or for someone else?",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "cookiebannerform",
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 9,
+          "confidence": "class"
+        },
+        {
+          "key": "detail",
+          "name": "details",
+          "status": "covered",
+          "classes": [
+            "govuk-details"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "fieldset",
+          "name": "fieldset",
+          "status": "covered",
+          "classes": [
+            "govuk-fieldset"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 18,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "hint",
+          "name": "hint",
+          "status": "covered",
+          "classes": [
+            "govuk-hint"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "radio",
+          "name": "radios",
+          "status": "covered",
+          "classes": [
+            "govuk-radios"
+          ],
+          "probes": [],
+          "count": 9,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 3
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-form-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 4
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 3
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 1
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 7
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "alert": 2
+        },
+        "svg": 3
+      },
+      "html": "pages/reply-jury-summons-service-gov-uk/01.html",
+      "screenshot": "screenshots/reply-jury-summons-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://reply-jury-summons.service.gov.uk/help/accessibility-statement",
+      "title": "GOV.UK - The best place to find government services and information",
+      "h1": "Accessibility statement for Reply to a jury summons",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 18,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "service-link",
+          "name": "service-link",
+          "status": "gap",
+          "classes": [
+            "servicelink"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-three-quarters",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 7
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 7
+        },
+        {
+          "className": "govuk-list",
+          "count": 6
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 1
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 4
+        }
+      ],
+      "discovery": {
+        "svg": 3
+      },
+      "html": "pages/reply-jury-summons-service-gov-uk/02.html",
+      "screenshot": "screenshots/reply-jury-summons-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "observe-only",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:42:00.386Z",
+  "accessibilityStatement": {
+    "url": "https://reply-jury-summons.service.gov.uk/help/accessibility-statement",
+    "page": 2,
+    "compliance": "fully",
+    "criteria": [],
+    "problems": [
+      "We’re always looking to improve the accessibility of this website. If you find any problems not listed on this page or think we’re not meeting accessibility requirements:",
+      "email jurysummoning@justice.gov.uk",
+      "call 0300 456 1024",
+      "or write to us at: Jury Central Summoning Bureau Phoenix House Rushton Avenue Bradford BD3 7BH"
+    ],
+    "dates": [
+      "27 August 2020",
+      "17 December 2025",
+      "15 December 2025"
+    ],
+    "looksLikeStatement": true
+  }
+}

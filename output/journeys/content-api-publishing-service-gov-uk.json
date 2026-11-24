@@ -1,0 +1,244 @@
+{
+  "id": "content-api-publishing-service-gov-uk",
+  "name": "https://content-api.publishing.service.gov.uk/",
+  "startUrl": "https://content-api.publishing.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:54:23.889Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://content-api.publishing.service.gov.uk/",
+      "title": "GOV.UK Content API - Content API Technical documentation",
+      "h1": "GOV.UK Content API",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "content-list",
+          "name": "contents-list",
+          "status": "gap",
+          "classes": [
+            "table-of-contents"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "cookie-banner",
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "detail",
+          "name": "details",
+          "status": "covered",
+          "classes": [
+            "collapsible"
+          ],
+          "probes": [],
+          "count": 36,
+          "confidence": "name"
+        },
+        {
+          "key": "flexbox",
+          "name": "flexbox",
+          "status": "gap",
+          "classes": [
+            "flexbox"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 10,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "app-header",
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 7,
+          "confidence": "class"
+        },
+        {
+          "key": "history",
+          "name": "history",
+          "status": "gap",
+          "classes": [
+            "history"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "page-navigation",
+          "name": "page-navigation",
+          "status": "gap",
+          "classes": [
+            "in-page-navigation"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "pane",
+          "name": "pane",
+          "status": "gap",
+          "classes": [
+            "app-pane"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "name"
+        },
+        {
+          "key": "search",
+          "name": "search",
+          "status": "gap",
+          "classes": [
+            "search"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "name"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 11,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "text-input",
+          "name": "text-input",
+          "status": "covered",
+          "classes": [
+            "govuk-input"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 1
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-js-service-navigation-toggle",
+          "count": 1
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 3
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "search": 1
+        },
+        "svg": 3
+      },
+      "html": "pages/content-api-publishing-service-gov-uk/01.html",
+      "screenshot": "screenshots/content-api-publishing-service-gov-uk/01.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:54:31.283Z"
+}

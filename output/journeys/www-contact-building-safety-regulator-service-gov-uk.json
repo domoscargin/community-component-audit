@@ -1,0 +1,517 @@
+{
+  "id": "www-contact-building-safety-regulator-service-gov-uk",
+  "name": "https://www.contact-building-safety-regulator.service.gov.uk/",
+  "startUrl": "https://www.contact-building-safety-regulator.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:48:11.527Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.contact-building-safety-regulator.service.gov.uk/",
+      "title": "How can the Building Safety Regulator help you?",
+      "h1": "How can we help you?",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "back-link",
+          "name": "back-link",
+          "status": "covered",
+          "classes": [
+            "govuk-back-link"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "fieldset",
+          "name": "fieldset",
+          "status": "covered",
+          "classes": [
+            "govuk-fieldset"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 20,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 9,
+          "confidence": "class"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "radio",
+          "name": "radios",
+          "status": "covered",
+          "classes": [
+            "govuk-radios"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "visually-hidden",
+          "name": "visually-hidden",
+          "status": "gap",
+          "classes": [
+            "visually-hidden"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-root",
+          "count": 1
+        },
+        {
+          "className": "govuk-body",
+          "count": 2
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-caption-l",
+          "count": 1
+        },
+        {
+          "className": "govuk-cookie-banner-confirmation",
+          "count": 1
+        },
+        {
+          "className": "govuk-error",
+          "count": 1
+        },
+        {
+          "className": "govuk-form-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-formpage",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 2
+        },
+        {
+          "className": "govuk-hse-footer",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 2
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-page",
+          "count": 1
+        },
+        {
+          "className": "govuk-radio",
+          "count": 2
+        },
+        {
+          "className": "govuk-radio-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 5
+        }
+      ],
+      "discovery": {
+        "customElements": {
+          "app-root": 1,
+          "govuk-cookie-banner": 1,
+          "govuk-cookie-banner-confirmation": 1,
+          "govuk-body": 1,
+          "govuk-page": 1,
+          "govuk-header": 1,
+          "govuk-phase-banner": 1,
+          "router-outlet": 1,
+          "ng-component": 1,
+          "govuk-formpage": 1,
+          "govuk-back-link": 1,
+          "govuk-radio-group": 1,
+          "govuk-error": 1,
+          "govuk-radio": 2,
+          "govuk-button": 1,
+          "govuk-footer": 1
+        },
+        "roles": {
+          "alert": 1
+        },
+        "iframes": [
+          "www.googletagmanager.com"
+        ],
+        "svg": 2
+      },
+      "html": "pages/www-contact-building-safety-regulator-service-gov-uk/01.html",
+      "screenshot": "screenshots/www-contact-building-safety-regulator-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://www.contact-building-safety-regulator.service.gov.uk/help/accessibility-statement",
+      "title": "Accessibility statement - Register a high-rise building - GOV.UK",
+      "h1": "Accessibility statement for Contact the Building Safety Regulator",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "breadcrumb",
+          "name": "breadcrumbs",
+          "status": "covered",
+          "classes": [
+            "govuk-breadcrumbs"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 20,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 9,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "visually-hidden",
+          "name": "visually-hidden",
+          "status": "gap",
+          "classes": [
+            "visually-hidden"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-root",
+          "count": 1
+        },
+        {
+          "className": "govuk-body",
+          "count": 28
+        },
+        {
+          "className": "govuk-breadcrumb",
+          "count": 1
+        },
+        {
+          "className": "govuk-breadcrumb-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-cookie-banner-confirmation",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 2
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 8
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-hse-footer",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 9
+        },
+        {
+          "className": "govuk-list",
+          "count": 3
+        },
+        {
+          "className": "govuk-list-item",
+          "count": 5
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-page",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 5
+        }
+      ],
+      "discovery": {
+        "customElements": {
+          "app-root": 1,
+          "govuk-cookie-banner": 1,
+          "govuk-cookie-banner-confirmation": 1,
+          "govuk-body": 14,
+          "govuk-page": 1,
+          "govuk-header": 1,
+          "govuk-phase-banner": 1,
+          "router-outlet": 1,
+          "hse-accessibility": 1,
+          "govuk-breadcrumb-group": 1,
+          "govuk-breadcrumb": 1,
+          "govuk-list": 1,
+          "govuk-list-item": 5,
+          "govuk-footer": 1
+        },
+        "roles": {
+          "alert": 1
+        },
+        "iframes": [
+          "www.googletagmanager.com"
+        ],
+        "svg": 2
+      },
+      "html": "pages/www-contact-building-safety-regulator-service-gov-uk/02.html",
+      "screenshot": "screenshots/www-contact-building-safety-regulator-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:48:19.186Z",
+  "accessibilityStatement": {
+    "url": "https://www.contact-building-safety-regulator.service.gov.uk/help/accessibility-statement",
+    "page": 2,
+    "compliance": "fully",
+    "criteria": [],
+    "problems": [
+      "We're always looking to improve the accessibility of this service. If you find any problems that are not listed on this page or think we're not meeting accessibility requirements, contact us."
+    ],
+    "dates": [
+      "18 September 2023",
+      "11 March 2026"
+    ],
+    "looksLikeStatement": true
+  }
+}

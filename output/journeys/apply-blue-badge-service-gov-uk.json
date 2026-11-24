@@ -1,0 +1,35 @@
+{
+  "id": "apply-blue-badge-service-gov-uk",
+  "name": "https://apply-blue-badge.service.gov.uk/",
+  "startUrl": "https://apply-blue-badge.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:37:27.055Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://apply-blue-badge.service.gov.uk/applicant",
+      "title": "Who are you applying for? - Apply for a Blue Badge - GOV.UK",
+      "h1": "",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [],
+      "unmatched": [
+        {
+          "className": "govuk-template",
+          "count": 2
+        }
+      ],
+      "discovery": {},
+      "html": "pages/apply-blue-badge-service-gov-uk/01.html",
+      "screenshot": "screenshots/apply-blue-badge-service-gov-uk/01.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:37:29.452Z"
+}

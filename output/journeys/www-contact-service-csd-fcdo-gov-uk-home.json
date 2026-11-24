@@ -1,0 +1,167 @@
+{
+  "id": "www-contact-service-csd-fcdo-gov-uk-home",
+  "name": "https://www.contact.service.csd.fcdo.gov.uk/home",
+  "startUrl": "https://www.contact.service.csd.fcdo.gov.uk/home",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:44:16.728Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.contact.service.csd.fcdo.gov.uk/home",
+      "title": "GOV.UK - Help for British people abroad",
+      "h1": "Help for British people abroad",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 18,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 2
+        },
+        {
+          "className": "govuk-body-l",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 7
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-section-break",
+          "count": 6
+        },
+        {
+          "className": "govuk-summary-card",
+          "count": 10
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 5
+        }
+      ],
+      "discovery": {
+        "iframes": [
+          "www.googletagmanager.com"
+        ],
+        "svg": 3
+      },
+      "html": "pages/www-contact-service-csd-fcdo-gov-uk-home/01.html",
+      "screenshot": "screenshots/www-contact-service-csd-fcdo-gov-uk-home/01.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:44:18.339Z",
+  "accessibilityStatement": {
+    "url": "https://www.contact.service.csd.fcdo.gov.uk/accessibility-statement",
+    "skipped": "robots-disallowed"
+  }
+}

@@ -1,0 +1,568 @@
+{
+  "id": "www-prove-eligibility-foreign-government-service-gov-uk-before-you-start",
+  "name": "https://www.prove-eligibility-foreign-government.service.gov.uk/before-you-start",
+  "startUrl": "https://www.prove-eligibility-foreign-government.service.gov.uk/before-you-start",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:42:43.373Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.get-married-or-civil-partnership-abroad.service.csd.fcdo.gov.uk/before-you-start/where-marriage-country-territory",
+      "title": "Where will you get married or register your civil partnership? – Get documents for a marriage or civil partnership abroad – GOV.UK",
+      "h1": "Where will you get married or register your civil partnership?",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "autocomplete",
+          "name": "autocomplete",
+          "status": "partial",
+          "classes": [
+            "autocomplete"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "name"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 18,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "modal",
+          "name": "modal",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "modal-dialog"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "select",
+          "name": "select",
+          "status": "covered",
+          "classes": [
+            "govuk-select"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "session-timeout",
+          "name": "session-timeout",
+          "status": "gap",
+          "classes": [
+            "session-timeout-warning",
+            "session-timeout-warning-description",
+            "session-timeout-warning-heading"
+          ],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 6,
+          "confidence": "probe"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "timeout",
+          "name": "timeout",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 3,
+          "confidence": "probe"
+        },
+        {
+          "key": "timeout-warning",
+          "name": "timeout-warning",
+          "status": "gap",
+          "classes": [
+            "session-timeout-warning",
+            "session-timeout-warning-description",
+            "session-timeout-warning-heading"
+          ],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 6,
+          "confidence": "probe"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 5
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-form-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 4
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 2
+        },
+        {
+          "className": "govuk-label-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 4
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 4
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 8
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "combobox": 1,
+          "listbox": 1,
+          "status": 2
+        },
+        "dialogs": 1,
+        "svg": 3
+      },
+      "html": "pages/www-prove-eligibility-foreign-government-service-gov-uk-before-you-start/01.html",
+      "screenshot": "screenshots/www-prove-eligibility-foreign-government-service-gov-uk-before-you-start/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://www.get-married-or-civil-partnership-abroad.service.csd.fcdo.gov.uk/help/accessibility-statement",
+      "title": "Accessibility statement for Get documents for a marriage or civil partnership abroad – Get documents for a marriage or civil partnership abroad – GOV.UK",
+      "h1": "Accessibility statement for Get documents for a marriage or civil partnership abroad",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 18,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header",
+            "header"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "modal",
+          "name": "modal",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "modal-dialog"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "session-timeout",
+          "name": "session-timeout",
+          "status": "gap",
+          "classes": [
+            "session-timeout-warning",
+            "session-timeout-warning-description",
+            "session-timeout-warning-heading"
+          ],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 6,
+          "confidence": "probe"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "timeout",
+          "name": "timeout",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 3,
+          "confidence": "probe"
+        },
+        {
+          "key": "timeout-warning",
+          "name": "timeout-warning",
+          "status": "gap",
+          "classes": [
+            "session-timeout-warning",
+            "session-timeout-warning-description",
+            "session-timeout-warning-heading"
+          ],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 6,
+          "confidence": "probe"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 27
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 5
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 5
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 9
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 2
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 10
+        },
+        {
+          "className": "govuk-list",
+          "count": 12
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 4
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 8
+        }
+      ],
+      "discovery": {
+        "dialogs": 1,
+        "svg": 3
+      },
+      "html": "pages/www-prove-eligibility-foreign-government-service-gov-uk-before-you-start/02.html",
+      "screenshot": "screenshots/www-prove-eligibility-foreign-government-service-gov-uk-before-you-start/02.png"
+    }
+  ],
+  "stopReason": "left-scope",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:42:45.575Z",
+  "accessibilityStatement": {
+    "url": "https://www.get-married-or-civil-partnership-abroad.service.csd.fcdo.gov.uk/help/accessibility-statement",
+    "page": 2,
+    "compliance": "partially",
+    "criteria": [
+      "1.3.1",
+      "1.3.5",
+      "1.4.3",
+      "2.4.1",
+      "2.4.6",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "4.1.2",
+      "4.1.3"
+    ],
+    "problems": [
+      "The content listed below is non-accessible for the following reasons.",
+      "Some fields in the service are missing the relevant autocomplete attribute. This means it may be more difficult for users to understand the purpose of these fields and complete them. This fails WCAG 2.2 success criterion 1.3.5 - Identify input purpose. We plan to add autocomplete attributes for all fields in the service by December 2026.",
+      "Old error messages for errors that have been corrected are displayed when a user goes back to a previous page. This can confuse users because it may not be clear whether the errors have been resolved or not. This fails WCAG 2.2 success criteria 3.3.1 – Error identification, 3.3.3 - Error Suggestion and 4.1.3 - Status Messages. We plan to update the service so error messages are cleared when you le",
+      "Our third-party survey tool also has the following accessibility issues on some pages.",
+      "Low contrast text. This can mean that users with low vision, colour vision deficiency, or who are viewing the page in poor lighting may not be able to read some content. This fails WCAG criterion 1.4.3 - Contrast (minimum).",
+      "One required field is not clearly marked as required for screen reader users. This may make it harder for users to know what must be completed. This fails WCAG 2.2 success criteria 1.3.1 - Info and Relationships, 3.3.2 Labels or Instructions, and 4.1.2 Name Role Value.",
+      "Some fields use duplicate labels, which can confuse people using assistive technology. This fails WCAG 2.2 success criteria 2.4.6 - Headings and Labels, 3.3.2 - Labels or Instructions, 4.1.2 - Name Role Value.",
+      "Some non interactive elements use title attributes. Content exposed only through a title attribute may be inconsistently available to keyboard, touch, and assistive technology users. This is not best practice under WCAG 2.2 success criterion 1.3.1 - Info and Relationships.",
+      "Some fields are missing autocomplete attributes. This means it may be more difficult for users to understand the purpose of these fields and complete them. This fails WCAG 2.2 success criterion 1.3.5 - Identify input purpose.",
+      "On some pages, the service is missing navigation and main landmarks. This can make the page structure harder for screen reader users to understand. This fails WCAG 2.2 success criteria 1.3.1 – Info and relationships and 2.4.1 - Bypass blocks.",
+      "On one page there is no way to skip repeated content, which can slow down navigation for keyboard and screen reader users. This fails WCAG 2.4.1 – Bypass blocks.",
+      "One heading skips a level. This can make the page structure harder for screen reader users to follow. This is not best practice under WCAG 2.2 success criterion 1.3.1 – Info and relationships.",
+      "A line break is used for layout rather than meaningful structure. This may cause confusing announcements for screen reader users. This is not best practice under WCAG 2.2 success criterion 1.3.1 – Info and relationships.",
+      "We plan to explore options for a more accessible survey tool for the service."
+    ],
+    "dates": [],
+    "looksLikeStatement": true
+  }
+}

@@ -1,0 +1,284 @@
+{
+  "id": "use-lasting-power-of-attorney-service-gov-uk-home",
+  "name": "https://use-lasting-power-of-attorney.service.gov.uk/home",
+  "startUrl": "https://use-lasting-power-of-attorney.service.gov.uk/home",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:38:52.981Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://use-lasting-power-of-attorney.service.gov.uk/home",
+      "title": "Sign in to use your lasting power of attorney (LPA) - Use a lasting power of attorney - GOV.UK",
+      "h1": "Sign in to use your lasting power of attorney (LPA)",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "alert",
+          "name": "alert",
+          "status": "partial",
+          "classes": [
+            "moj-alert"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 22,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "inset-text",
+          "name": "inset-text",
+          "status": "covered",
+          "classes": [
+            "govuk-inset-text"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "language-navigation",
+          "name": "language-navigation",
+          "status": "covered",
+          "classes": [],
+          "probes": [
+            "language-toggle"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "language-select",
+          "name": "language-select",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "language-toggle"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "modal",
+          "name": "modal",
+          "status": "gap",
+          "classes": [
+            "dialog"
+          ],
+          "probes": [
+            "modal-dialog"
+          ],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "sign-out",
+          "name": "sign-out",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "sign-out-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "time",
+          "name": "time",
+          "status": "gap",
+          "classes": [
+            "time"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 8
+        },
+        {
+          "className": "govuk-body-s",
+          "count": 4
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-clearfix",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-full",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 3
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 2
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 7
+        },
+        {
+          "className": "govuk-list",
+          "count": 2
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-section-break",
+          "count": 3
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 3
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 7
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "dialog": 1
+        },
+        "svg": 5
+      },
+      "html": "pages/use-lasting-power-of-attorney-service-gov-uk-home/01.html",
+      "screenshot": "screenshots/use-lasting-power-of-attorney-service-gov-uk-home/01.png"
+    }
+  ],
+  "stopReason": "observe-only",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:38:54.781Z",
+  "accessibilityStatement": {
+    "url": "https://use-lasting-power-of-attorney.service.gov.uk/accessibility-statement",
+    "skipped": "robots-disallowed"
+  }
+}

@@ -1,0 +1,501 @@
+{
+  "id": "find-and-update-company-information-service-gov-uk",
+  "name": "https://find-and-update.company-information.service.gov.uk/",
+  "startUrl": "https://find-and-update.company-information.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:35:19.675Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://find-and-update.company-information.service.gov.uk/",
+      "title": "Search the register - Find and update company information - GOV.UK",
+      "h1": "Search the register",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 12,
+          "confidence": "class"
+        },
+        {
+          "key": "error-message",
+          "name": "error-message",
+          "status": "covered",
+          "classes": [
+            "app-error"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 19,
+          "confidence": "class"
+        },
+        {
+          "key": "full-width",
+          "name": "full-width",
+          "status": "gap",
+          "classes": [
+            "column-full-width"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "grid-row",
+          "name": "grid-row",
+          "status": "gap",
+          "classes": [
+            "grid-row"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "logo",
+          "name": "logo",
+          "status": "gap",
+          "classes": [
+            "logo"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "search",
+          "name": "search",
+          "status": "gap",
+          "classes": [
+            "gem-c-search",
+            "search",
+            "site-search-text"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "search-bar",
+          "name": "search-bar",
+          "status": "gap",
+          "classes": [
+            "search-bar-active"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation",
+            "navigation"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "sign-in",
+          "name": "sign-in",
+          "status": "gap",
+          "classes": [
+            "sign-in"
+          ],
+          "probes": [
+            "sign-in-link"
+          ],
+          "count": 3,
+          "confidence": "name"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "text-input",
+          "name": "text-input",
+          "status": "covered",
+          "classes": [
+            "govuk-input"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 6
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 4
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 2
+        },
+        {
+          "className": "govuk-link",
+          "count": 18
+        },
+        {
+          "className": "govuk-list",
+          "count": 6
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 8
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 9
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "alert": 2,
+          "search": 1
+        },
+        "svg": 2
+      },
+      "html": "pages/find-and-update-company-information-service-gov-uk/01.html",
+      "screenshot": "screenshots/find-and-update-company-information-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://find-and-update.company-information.service.gov.uk/help/accessibility-statement",
+      "title": "Accessibility statement - Find and update company information - GOV.UK",
+      "h1": "Accessibility statement for the Companies House service",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 12,
+          "confidence": "class"
+        },
+        {
+          "key": "error-message",
+          "name": "error-message",
+          "status": "covered",
+          "classes": [
+            "app-error"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 19,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "logo",
+          "name": "logo",
+          "status": "gap",
+          "classes": [
+            "logo"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "page-content",
+          "name": "page-content",
+          "status": "gap",
+          "classes": [
+            "page-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "search",
+          "name": "search",
+          "status": "gap",
+          "classes": [
+            "search"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation",
+            "navigation"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "sign-in",
+          "name": "sign-in",
+          "status": "gap",
+          "classes": [
+            "sign-in"
+          ],
+          "probes": [
+            "sign-in-link"
+          ],
+          "count": 3,
+          "confidence": "name"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 5
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 4
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 7
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-s",
+          "count": 3
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 18
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 4
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 8
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "alert": 2
+        },
+        "svg": 2
+      },
+      "html": "pages/find-and-update-company-information-service-gov-uk/02.html",
+      "screenshot": "screenshots/find-and-update-company-information-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:35:34.197Z",
+  "accessibilityStatement": {
+    "url": "https://find-and-update.company-information.service.gov.uk/help/accessibility-statement",
+    "page": 2,
+    "compliance": "partially",
+    "criteria": [
+      "1.1.1",
+      "1.3.1",
+      "1.4.5",
+      "3.1.1",
+      "3.2.2",
+      "3.3.2",
+      "4.1.2"
+    ],
+    "problems": [
+      "The content listed below is non-accessible for the following reasons.",
+      "Non-compliance with the accessibility regulations",
+      "Users of screen reading technology",
+      "In some circumstances, users of screen reader technology may get presented with incorrect information when using our accounts filing service. This doesn’t meet WCAG 2.2 Success Criterion 3.3.2 (Labels or Instructions). This is a known bug in the Chrome web browser - these types of bugs are usually fixed by future updates to the browser.",
+      "PDFs and other documents",
+      "Many of our PDFs and other documents don’t meet accessibility standards. For example:",
+      "they may not be structured so they’re accessible to a screen reader, which doesn’t meet WCAG 2.2 success criterion 4.1.2 (name, role value) and 1.3.1 (info and relationships)",
+      "they may contain images of text, which doesn’t meet WCAG success criterion 1.4.5 (images of text)",
+      "they may also contain images that have non-descriptive alternative text, which doesn’t meet WCAG success criterion 1.1.1 (non-text content)",
+      "there are also instances of PDFs where the language isn’t correctly declared, which doesn’t meet WCAG success criterion 3.1.1 (language of page)",
+      "Filtering checkboxes",
+      "On some screens where results can be filtered – including the Company Filing History page, the Company People page and the Personal Appointments page - interacting with the filter checkboxes can result in the screen being reloaded, which may disorientate users who rely on a keyboard to navigate. This doesn’t meet WCAG success criterion 3.2.2 (On input)."
+    ],
+    "dates": [
+      "7 May 2020",
+      "4 February 2026"
+    ],
+    "looksLikeStatement": true
+  }
+}

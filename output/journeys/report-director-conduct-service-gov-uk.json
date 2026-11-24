@@ -1,0 +1,192 @@
+{
+  "id": "report-director-conduct-service-gov-uk",
+  "name": "https://report-director-conduct.service.gov.uk/",
+  "startUrl": "https://report-director-conduct.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:51:19.368Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://report-director-conduct.service.gov.uk/",
+      "title": "Start",
+      "h1": "Complete director conduct reports or upload RP14/A forms",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "button"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "error-message",
+          "name": "error-message",
+          "status": "covered",
+          "classes": [
+            "app-error",
+            "error",
+            "error-message"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "name"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "js-footer"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "form-control",
+          "name": "form-control",
+          "status": "gap",
+          "classes": [
+            "form-control"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "name"
+        },
+        {
+          "key": "form-label",
+          "name": "form-label",
+          "status": "gap",
+          "classes": [
+            "form-label-bold"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "partial"
+        },
+        {
+          "key": "grid-row",
+          "name": "grid-row",
+          "status": "gap",
+          "classes": [
+            "grid-row"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "group",
+          "name": "group",
+          "status": "gap",
+          "classes": [
+            "group"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "global-header-bar",
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 9,
+          "confidence": "class"
+        },
+        {
+          "key": "logo",
+          "name": "logo",
+          "status": "gap",
+          "classes": [
+            "logo"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "notification-banner",
+          "name": "notification-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-notification-banner"
+          ],
+          "probes": [],
+          "count": 7,
+          "confidence": "class"
+        },
+        {
+          "key": "page-content",
+          "name": "page-content",
+          "status": "gap",
+          "classes": [
+            "page-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-link",
+          "count": 1
+        },
+        {
+          "className": "govuk-notification-banner-title",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 1
+        }
+      ],
+      "discovery": {
+        "svg": 1
+      },
+      "html": "pages/report-director-conduct-service-gov-uk/01.html",
+      "screenshot": "screenshots/report-director-conduct-service-gov-uk/01.png"
+    }
+  ],
+  "stopReason": "observe-only",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:51:31.393Z"
+}

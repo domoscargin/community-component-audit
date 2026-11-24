@@ -1,0 +1,35 @@
+{
+  "id": "www-send-an-sr1-medical-evidence-form-service-gov-uk-organisation",
+  "name": "https://www.send-an-sr1-medical-evidence-form.service.gov.uk/organisation",
+  "startUrl": "https://www.send-an-sr1-medical-evidence-form.service.gov.uk/organisation",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:47:23.614Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.send-an-sr1-medical-evidence-form.service.gov.uk/organisation",
+      "title": "Accessing the online service – Send an SR1 medical evidence form – GOV.UK",
+      "h1": "",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [],
+      "unmatched": [
+        {
+          "className": "govuk-template",
+          "count": 3
+        }
+      ],
+      "discovery": {},
+      "html": "pages/www-send-an-sr1-medical-evidence-form-service-gov-uk-organisation/01.html",
+      "screenshot": "screenshots/www-send-an-sr1-medical-evidence-form-service-gov-uk-organisation/01.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:47:28.080Z"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "apply-for-and-manage-environmental-permissions-service-gov-uk-apply-now",
+  "name": "https://apply-for-and-manage-environmental-permissions.service.gov.uk/apply-now",
+  "startUrl": "https://apply-for-and-manage-environmental-permissions.service.gov.uk/apply-now",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:58:51.239Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-disallowed",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:58:51.473Z"
+}

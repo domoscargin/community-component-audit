@@ -1,0 +1,12 @@
+{
+  "id": "catchreturn-service-gov-uk",
+  "name": "https://catchreturn.service.gov.uk/",
+  "startUrl": "https://catchreturn.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:52:34.899Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-disallowed",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:52:35.405Z"
+}

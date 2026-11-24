@@ -1,0 +1,16 @@
+{
+  "id": "identity-company-information-service-gov-uk-identity-verification-direct-has-identity-been-verified",
+  "name": "https://identity.company-information.service.gov.uk/identity-verification/direct/has-identity-been-verified",
+  "startUrl": "https://identity.company-information.service.gov.uk/identity-verification/direct/has-identity-been-verified",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:37:58.083Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "login",
+  "needsReview": false,
+  "budget": {
+    "pages": 0,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:37:58.646Z"
+}

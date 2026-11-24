@@ -1,0 +1,12 @@
+{
+  "id": "eu-settled-status-enquiries-service-gov-uk",
+  "name": "https://eu-settled-status-enquiries.service.gov.uk/",
+  "startUrl": "https://eu-settled-status-enquiries.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:56:31.017Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-unavailable: robots.txt returned 403",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:56:32.009Z"
+}

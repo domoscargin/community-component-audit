@@ -1,0 +1,583 @@
+{
+  "id": "check-long-term-flood-risk-service-gov-uk",
+  "name": "https://check-long-term-flood-risk.service.gov.uk/",
+  "startUrl": "https://check-long-term-flood-risk.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:38:33.821Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://check-long-term-flood-risk.service.gov.uk/postcode",
+      "title": "Where do you want to check? - Check your long term flood risk - GOV.UK",
+      "h1": "Where do you want to check?",
+      "arrivedBy": "start",
+      "hasErrorSummary": true,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "back-link",
+          "name": "back-link",
+          "status": "covered",
+          "classes": [
+            "govuk-back-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "class"
+        },
+        {
+          "key": "error-message",
+          "name": "error-message",
+          "status": "covered",
+          "classes": [
+            "govuk-error-message"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "error-summary",
+          "name": "error-summary",
+          "status": "covered",
+          "classes": [
+            "friendlycaptchaerrorsummary",
+            "govuk-error-summary"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 22,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "hint",
+          "name": "hint",
+          "status": "covered",
+          "classes": [
+            "govuk-hint"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "inset-text",
+          "name": "inset-text",
+          "status": "covered",
+          "classes": [
+            "govuk-inset-text"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "session-timeout",
+          "name": "session-timeout",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "text-input",
+          "name": "text-input",
+          "status": "covered",
+          "classes": [
+            "govuk-input"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "timeout",
+          "name": "timeout",
+          "status": "gap",
+          "classes": [
+            "timeout"
+          ],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "timeout-warning",
+          "name": "timeout-warning",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 14
+        },
+        {
+          "className": "govuk-body-s",
+          "count": 1
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-form-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 5
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 5
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-s",
+          "count": 3
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 2
+        },
+        {
+          "className": "govuk-link",
+          "count": 9
+        },
+        {
+          "className": "govuk-list",
+          "count": 3
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 8
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "status": 2,
+          "alert": 2
+        },
+        "iframes": [
+          "global.frcapi.com"
+        ],
+        "svg": 3
+      },
+      "html": "pages/check-long-term-flood-risk-service-gov-uk/01.html",
+      "screenshot": "screenshots/check-long-term-flood-risk-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://check-long-term-flood-risk.service.gov.uk/accessibility-statement",
+      "title": "Accessibility statement for Check your long term flood risk - Check your long term flood risk - GOV.UK",
+      "h1": "Accessibility statement for Check your long term flood risk",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "back-link",
+          "name": "back-link",
+          "status": "covered",
+          "classes": [
+            "govuk-back-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 22,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 29
+        },
+        {
+          "className": "govuk-body-s",
+          "count": 1
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 4
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 6
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 3
+        },
+        {
+          "className": "govuk-heading-s",
+          "count": 2
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 12
+        },
+        {
+          "className": "govuk-list",
+          "count": 22
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 8
+        }
+      ],
+      "discovery": {
+        "svg": 3
+      },
+      "html": "pages/check-long-term-flood-risk-service-gov-uk/02.html",
+      "screenshot": "screenshots/check-long-term-flood-risk-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "observe-only",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:38:36.382Z",
+  "accessibilityStatement": {
+    "url": "https://check-long-term-flood-risk.service.gov.uk/accessibility-statement",
+    "page": 2,
+    "compliance": "partially",
+    "criteria": [
+      "1.3.1",
+      "1.4.10",
+      "2.4.3",
+      "4.1.2"
+    ],
+    "problems": [
+      "The content listed below is non-accessible for the following reasons.",
+      "Non-compliance with the accessibility regulations",
+      "These are the instances of non-compliance with WCAG 2.2 AA.",
+      "The requirement for WCAG 1.3.1 Information and relationships was not met because the:",
+      "flood risk sections are coded in a way that leaves out important markers that help screen readers understand the layout, some people using screen readers may find it hard to follow how the information is organised",
+      "visual layout of the 'What the flood risk ratings mean' section suggests relationships that aren't defined in the code, which may prevent assistive technology users from understanding the structure of the information",
+      "map radio buttons are coded and displayed in a way that makes them look like two separate choices instead of part of the same group, this can make it hard for some people to understand how the options are meant to relate to each other",
+      "The requirement for WCAG 4.1.2 Name, Role, Value was not met because the:",
+      "'What the flood risk ratings mean' section uses a label in a way that doesn't work with the type of element it's on, it needs the right setup for the label to work properly",
+      "map area uses a label in a way that doesn't work with the type of element it's on, so the label won't function as intended",
+      "heading 'Surface water map' is inside an element that uses an invalid role, so assistive technology may not read it correctly",
+      "'Zoom in' and 'Zoom out' buttons on the map are inside elements that aren't set up correctly, so assistive tools may not recognise them as proper controls",
+      "The requirement for WCAG 2.4.3 was not met because:",
+      "when the cookies panel appears on the map page, the tab order becomes confusing, some controls are set with higher tab index values, so keyboard focus jumps around in an unexpected order, which can be disorienting for keyboard users",
+      "The requirement for WCAG 1.4.10 Reflow was not met because:",
+      "when the page is zoomed in, some map content gets cut off or pushed out of view, like the 'Key' button and copyright text, as users can't scroll in both directions, people who rely on high magnification may struggle to see important information or controls",
+      "We will fix these in the following ways:",
+      "make sure the description lists use the correct tags or remove any that have caused confusion",
+      "make sure that any meaning shown by layout or styling is also clear in the code or written text",
+      "review the way we use labels on element components and amend or remove as necessary",
+      "we plan to carry out an investigation into the accessibility issues identified on our maps so we can understand what's happening and how to fix it",
+      "We will look to address these issues by December 2026.",
+      "Content that's not within the scope of the accessibility regulations",
+      "The website has the following content which is out of scope of the accessibility regulations:",
+      "maps",
+      "third party content which is out of our control, for example a corporate logo on the map the website uses"
+    ],
+    "dates": [
+      "22 September 2020",
+      "12 February 2026"
+    ],
+    "looksLikeStatement": true
+  }
+}

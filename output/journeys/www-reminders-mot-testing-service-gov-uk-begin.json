@@ -1,0 +1,30 @@
+{
+  "id": "www-reminders-mot-testing-service-gov-uk-begin",
+  "name": "https://www.reminders.mot-testing.service.gov.uk/begin",
+  "startUrl": "https://www.reminders.mot-testing.service.gov.uk/begin",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:38:10.018Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.reminders.mot-testing.service.gov.uk/begin",
+      "title": "",
+      "h1": "",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [],
+      "unmatched": [],
+      "discovery": {},
+      "html": "pages/www-reminders-mot-testing-service-gov-uk-begin/01.html",
+      "screenshot": "screenshots/www-reminders-mot-testing-service-gov-uk-begin/01.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:38:12.819Z"
+}

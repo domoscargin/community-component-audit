@@ -1,0 +1,12 @@
+{
+  "id": "www-ukvi-complaints-homeoffice-gov-uk-reason",
+  "name": "https://www.ukvi-complaints.homeoffice.gov.uk/reason",
+  "startUrl": "https://www.ukvi-complaints.homeoffice.gov.uk/reason",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:43:52.375Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-unavailable: robots.txt returned 403",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:43:53.320Z"
+}

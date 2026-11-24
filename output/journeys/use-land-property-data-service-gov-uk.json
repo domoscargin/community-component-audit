@@ -1,0 +1,642 @@
+{
+  "id": "use-land-property-data-service-gov-uk",
+  "name": "https://use-land-property-data.service.gov.uk/",
+  "startUrl": "https://use-land-property-data.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:47:07.321Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://use-land-property-data.service.gov.uk/",
+      "title": "Use land and property data",
+      "h1": "HM Land Registry Use land and property data",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "back-to-top",
+          "name": "back-to-top",
+          "status": "gap",
+          "classes": [
+            "back-to-top",
+            "back-to-top-bottom",
+            "back-to-top-fixed",
+            "back-to-top-link-bottom",
+            "back-to-top-link-scroll"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "name"
+        },
+        {
+          "key": "breadcrumb",
+          "name": "breadcrumbs",
+          "status": "covered",
+          "classes": [
+            "govuk-breadcrumbs"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "gem-c-button",
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "confirmation",
+          "name": "confirmation",
+          "status": "gap",
+          "classes": [
+            "confirmation"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "content-list",
+          "name": "contents-list",
+          "status": "gap",
+          "classes": [
+            "table-of-contents"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "app-cookie-banner-accept",
+            "app-cookie-banner-hide",
+            "app-cookie-banner-hide-2",
+            "app-cookie-banner-reject",
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 18,
+          "confidence": "class"
+        },
+        {
+          "key": "data-list",
+          "name": "data-list",
+          "status": "gap",
+          "classes": [
+            "data-list-tile"
+          ],
+          "probes": [],
+          "count": 14,
+          "confidence": "partial"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 21,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 10,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "app-navigation"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "sign-in",
+          "name": "sign-in",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "sign-in-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "summary-list",
+          "name": "summary-list",
+          "status": "covered",
+          "classes": [
+            "govuk-summary-list"
+          ],
+          "probes": [],
+          "count": 224,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "warning-text",
+          "name": "warning-text",
+          "status": "covered",
+          "classes": [
+            "govuk-warning-text"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-cookie-banner",
+          "count": 1
+        },
+        {
+          "className": "app-cookie-banner-accept",
+          "count": 1
+        },
+        {
+          "className": "app-cookie-banner-hide",
+          "count": 1
+        },
+        {
+          "className": "app-cookie-banner-hide-2",
+          "count": 1
+        },
+        {
+          "className": "app-cookie-banner-no-js",
+          "count": 1
+        },
+        {
+          "className": "app-cookie-banner-reject",
+          "count": 1
+        },
+        {
+          "className": "govuk-body",
+          "count": 24
+        },
+        {
+          "className": "govuk-body-l",
+          "count": 7
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 4
+        },
+        {
+          "className": "govuk-caption-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-clearfix",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-full",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-one-third",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 5
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 6
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 14
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 2
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 39
+        },
+        {
+          "className": "govuk-list",
+          "count": 4
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-section-break",
+          "count": 3
+        },
+        {
+          "className": "govuk-template",
+          "count": 1
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-warning",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 8
+        }
+      ],
+      "discovery": {
+        "svg": 4
+      },
+      "html": "pages/use-land-property-data-service-gov-uk/01.html",
+      "screenshot": "screenshots/use-land-property-data-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://use-land-property-data.service.gov.uk/accessibility-statement",
+      "title": "Accessibility statement - Use land and property data",
+      "h1": "Accessibility statement for HM Land Registry - Use land and property data",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "back-link",
+          "name": "back-link",
+          "status": "covered",
+          "classes": [
+            "govuk-back-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "back-to-top",
+          "name": "back-to-top",
+          "status": "gap",
+          "classes": [
+            "back-to-top",
+            "back-to-top-bottom",
+            "back-to-top-fixed",
+            "back-to-top-link-bottom",
+            "back-to-top-link-scroll"
+          ],
+          "probes": [
+            "back-to-top-link"
+          ],
+          "count": 8,
+          "confidence": "name"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "gem-c-button",
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "confirmation",
+          "name": "confirmation",
+          "status": "gap",
+          "classes": [
+            "confirmation"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "app-cookie-banner-accept",
+            "app-cookie-banner-hide",
+            "app-cookie-banner-hide-2",
+            "app-cookie-banner-reject",
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 18,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 21,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 10,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "warning-text",
+          "name": "warning-text",
+          "status": "covered",
+          "classes": [
+            "govuk-warning-text"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-cookie-banner",
+          "count": 1
+        },
+        {
+          "className": "app-cookie-banner-accept",
+          "count": 1
+        },
+        {
+          "className": "app-cookie-banner-hide",
+          "count": 1
+        },
+        {
+          "className": "app-cookie-banner-hide-2",
+          "count": 1
+        },
+        {
+          "className": "app-cookie-banner-no-js",
+          "count": 1
+        },
+        {
+          "className": "app-cookie-banner-reject",
+          "count": 1
+        },
+        {
+          "className": "govuk-body",
+          "count": 34
+        },
+        {
+          "className": "govuk-body-l",
+          "count": 1
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 4
+        },
+        {
+          "className": "govuk-caption-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 5
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 5
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 8
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 8
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 16
+        },
+        {
+          "className": "govuk-list",
+          "count": 4
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 1
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-warning",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 9
+        }
+      ],
+      "discovery": {
+        "svg": 4
+      },
+      "html": "pages/use-land-property-data-service-gov-uk/02.html",
+      "screenshot": "screenshots/use-land-property-data-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:47:10.120Z",
+  "accessibilityStatement": {
+    "url": "https://use-land-property-data.service.gov.uk/accessibility-statement",
+    "page": 2,
+    "compliance": "partially",
+    "criteria": [
+      "1.3.2",
+      "2.4.11",
+      "2.4.12",
+      "2.5.8",
+      "3.1.2",
+      "3.3.7"
+    ],
+    "problems": [
+      "The content listed below is non-accessible for the following reasons.",
+      "Non-compliance with the accessibility regulations",
+      "1. If a user disables CSS, some licences will not display properly. This fails WCAG 2.2 success criterion 1.3.2 because lists that use letters and numbers are replaced with numbers only. This will make it difficult to navigate through the licences.",
+      "There is no plan to fix this defect.",
+      "2. Some Welsh place names in the INSPIRE dataset are not coded as being in a different language. This means that a screen reader may mispronounce them. This fails WCAG 2.2 success criterion 3.1.2.",
+      "There is no plan to fix this defect.",
+      "3. Our accessibility testing has revealed 107 failures relating to the contrast ratio of focus indicators. This fails WCAG 2.2 success criterion 2.4.11 Focus Appearance (AA).",
+      "The plan is to fix these failures by 31 January 2025.",
+      "4. Our accessibility testing has revealed 24 failures relating to focus indicators that become hidden behind other page content when navigating through pages. This fails WCAG 2.2 success criterion 2.4.12 Focus Not Obscured (AA).",
+      "The plan is to fix these failures by 31 January 2025.",
+      "5. Our accessibility testing has revealed 95 failures relating to target size and links that do not meet the 24x24 pixel requirement. This fails WCAG 2.2 success criterion 2.5.8 Target Size Minimum (AA).",
+      "The plan is to fix these failures by 31 January 2025.",
+      "6. Our accessibility testing has revealed 2 failures relating to redundant entry, due to users having to re-enter their password twice when creating an account. This fails WCAG 2.2 success criterion 3.3.7 Redundant Entry (A).",
+      "The plan is to fix these failures by 31 January 2025.",
+      "Disproportionate burden",
+      "There are no features in this service that are a disproportionate burden."
+    ],
+    "dates": [
+      "13 September 2019",
+      "26 September 2024",
+      "13 September 2024"
+    ],
+    "looksLikeStatement": true
+  }
+}

@@ -1,0 +1,564 @@
+{
+  "id": "modern-slavery-statement-registry-service-gov-uk",
+  "name": "https://modern-slavery-statement-registry.service.gov.uk/",
+  "startUrl": "https://modern-slavery-statement-registry.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:51:09.409Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://modern-slavery-statement-registry.service.gov.uk/",
+      "title": "Modern slavery statement registry - GOV.UK",
+      "h1": "See what organisations are doing to tackle modern slavery",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "cookie-banner-accept-all",
+            "cookie-banner-hide-button",
+            "cookie-banner-hide-button-reject",
+            "cookie-banner-reject-optional",
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 12,
+          "confidence": "class"
+        },
+        {
+          "key": "detail",
+          "name": "details",
+          "status": "covered",
+          "classes": [
+            "govuk-details"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 18,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "hero",
+          "name": "hero",
+          "status": "gap",
+          "classes": [
+            "masthead"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "hint",
+          "name": "hint",
+          "status": "covered",
+          "classes": [
+            "govuk-hint"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "notification-banner",
+          "name": "notification-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-notification-banner"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "panel",
+          "name": "panel",
+          "status": "covered",
+          "classes": [
+            "cookie-banner-confirmation-message"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation",
+            "navigation"
+          ],
+          "probes": [],
+          "count": 10,
+          "confidence": "class"
+        },
+        {
+          "key": "sign-in",
+          "name": "sign-in",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "sign-in-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "sign-out",
+          "name": "sign-out",
+          "status": "gap",
+          "classes": [
+            "sign-out-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-body-class",
+          "count": 1
+        },
+        {
+          "className": "app-html-class",
+          "count": 1
+        },
+        {
+          "className": "govuk-blue",
+          "count": 3
+        },
+        {
+          "className": "govuk-body",
+          "count": 21
+        },
+        {
+          "className": "govuk-body-l",
+          "count": 1
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 4
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-full",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-one-half",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-column-one-third",
+          "count": 3
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 8
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 10
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 2
+        },
+        {
+          "className": "govuk-heading-s",
+          "count": 3
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-js-service-navigation-toggle",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 10
+        },
+        {
+          "className": "govuk-list",
+          "count": 4
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-notification-banner-title",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 9
+        }
+      ],
+      "discovery": {
+        "svg": 4
+      },
+      "html": "pages/modern-slavery-statement-registry-service-gov-uk/01.html",
+      "screenshot": "screenshots/modern-slavery-statement-registry-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://modern-slavery-statement-registry.service.gov.uk/accessibility-statement",
+      "title": "Accessibility Statement: Modern slavery statement registry - GOV.UK",
+      "h1": "Accessibility statement for the Modern slavery statement registry",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [
+            "accessibility-statement"
+          ],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "back-link",
+          "name": "back-link",
+          "status": "covered",
+          "classes": [
+            "govuk-back-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 18,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation",
+            "navigation"
+          ],
+          "probes": [],
+          "count": 10,
+          "confidence": "class"
+        },
+        {
+          "key": "sign-in",
+          "name": "sign-in",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "sign-in-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "sign-out",
+          "name": "sign-out",
+          "status": "gap",
+          "classes": [
+            "sign-out-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-body-class",
+          "count": 1
+        },
+        {
+          "className": "app-html-class",
+          "count": 1
+        },
+        {
+          "className": "govuk-body",
+          "count": 22
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 8
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-s",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-js-service-navigation-toggle",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 9
+        },
+        {
+          "className": "govuk-list",
+          "count": 6
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 5
+        }
+      ],
+      "discovery": {
+        "svg": 3
+      },
+      "html": "pages/modern-slavery-statement-registry-service-gov-uk/02.html",
+      "screenshot": "screenshots/modern-slavery-statement-registry-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:51:11.197Z",
+  "accessibilityStatement": {
+    "url": "https://modern-slavery-statement-registry.service.gov.uk/accessibility-statement",
+    "page": 2,
+    "compliance": "partially",
+    "criteria": [
+      "4.1.2"
+    ],
+    "problems": [
+      "We’re always looking to improve the accessibility of this website. If you find any problems not listed on this page or think we’re not meeting accessibility requirements, contact modernslaverystatements@homeoffice.gov.uk.",
+      "The content listed below is non-accessible for the following reasons.",
+      "Non-compliance with the accessibility regulations",
+      "Some of the submission questions include conditionally revealed content within radio buttons or checkboxes",
+      "Users are not always notified when conditionally revealed content associated with a radio button or checkbox is expanded or collapsed - this fails WCAG 2.1 success criterion 4.1.2 (Name, Role, Value).",
+      "Disproportionate burden",
+      "At this time, we have not made any disproportionate burden claims.",
+      "Content that’s not within the scope of the accessibility regulations",
+      "At this time, we have not identified any content that is not within the scope of the accessibility regulations."
+    ],
+    "dates": [
+      "15 December 2021",
+      "8 December 2021"
+    ],
+    "looksLikeStatement": true
+  }
+}

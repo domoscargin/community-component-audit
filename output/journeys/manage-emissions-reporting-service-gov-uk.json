@@ -1,0 +1,46 @@
+{
+  "id": "manage-emissions-reporting-service-gov-uk",
+  "name": "https://manage-emissions-reporting.service.gov.uk/",
+  "startUrl": "https://manage-emissions-reporting.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:55:27.816Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://manage-emissions-reporting.service.gov.uk/",
+      "title": "ETS Gateway",
+      "h1": "",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [],
+      "unmatched": [
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        }
+      ],
+      "discovery": {
+        "customElements": {
+          "etsgw-root": 1
+        },
+        "iframes": [
+          "authentication.manage-emissions-reporting.service.gov.uk"
+        ]
+      },
+      "html": "pages/manage-emissions-reporting-service-gov-uk/01.html",
+      "screenshot": "screenshots/manage-emissions-reporting-service-gov-uk/01.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:55:29.700Z"
+}

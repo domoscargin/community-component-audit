@@ -1,0 +1,309 @@
+{
+  "id": "www-loststolenpassport-service-gov-uk-lost-stolen",
+  "name": "https://www.loststolenpassport.service.gov.uk/lost-stolen/",
+  "startUrl": "https://www.loststolenpassport.service.gov.uk/lost-stolen/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:39:54.651Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.loststolenpassport.service.gov.uk/lost-stolen/passport-holder",
+      "title": "Who is the passport holder? – Cancel a lost or stolen passport – GOV.UK",
+      "h1": "Who is the passport holder?",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "cookie-banner-accept",
+            "cookie-banner-hide-accepted",
+            "cookie-banner-hide-rejected",
+            "cookie-banner-reject",
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 14,
+          "confidence": "class"
+        },
+        {
+          "key": "fieldset",
+          "name": "fieldset",
+          "status": "covered",
+          "classes": [
+            "govuk-fieldset"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 23,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "modal",
+          "name": "modal",
+          "status": "gap",
+          "classes": [
+            "dialog"
+          ],
+          "probes": [
+            "modal-dialog"
+          ],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "radio",
+          "name": "radios",
+          "status": "covered",
+          "classes": [
+            "govuk-radios"
+          ],
+          "probes": [],
+          "count": 10,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "session-timeout",
+          "name": "session-timeout",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 2,
+          "confidence": "probe"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "timeout",
+          "name": "timeout",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 2,
+          "confidence": "probe"
+        },
+        {
+          "key": "timeout-warning",
+          "name": "timeout-warning",
+          "status": "gap",
+          "classes": [
+            "js-timeout-warning"
+          ],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 3,
+          "confidence": "name"
+        },
+        {
+          "key": "timer",
+          "name": "timer",
+          "status": "gap",
+          "classes": [
+            "timer"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "view-cooky",
+          "name": "view-cookies",
+          "status": "gap",
+          "classes": [
+            "view-cookies"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 6
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-form-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 4
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 4
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-timeout-warning",
+          "count": 2
+        },
+        {
+          "className": "govuk-timeout-warning-fallback",
+          "count": 1
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 7
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 8
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "dialog": 1,
+          "status": 1
+        },
+        "dialogs": 1,
+        "svg": 3
+      },
+      "html": "pages/www-loststolenpassport-service-gov-uk-lost-stolen/01.html",
+      "screenshot": "screenshots/www-loststolenpassport-service-gov-uk-lost-stolen/01.png"
+    }
+  ],
+  "stopReason": "observe-only",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:39:57.085Z"
+}

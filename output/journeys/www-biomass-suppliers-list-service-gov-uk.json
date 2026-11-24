@@ -1,0 +1,16 @@
+{
+  "id": "www-biomass-suppliers-list-service-gov-uk",
+  "name": "https://www.biomass-suppliers-list.service.gov.uk/",
+  "startUrl": "https://www.biomass-suppliers-list.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:55:57.497Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "blocked-navigation: navigation-off-host",
+  "needsReview": true,
+  "budget": {
+    "pages": 0,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:56:03.956Z"
+}

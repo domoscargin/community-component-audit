@@ -1,0 +1,503 @@
+{
+  "id": "adoptionsupportfund-education-gov-uk-loginform",
+  "name": "https://adoptionsupportfund.education.gov.uk/loginForm",
+  "startUrl": "https://adoptionsupportfund.education.gov.uk/loginForm",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:58:17.753Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://adoptionsupportfund.education.gov.uk/loginForm",
+      "title": "Sign in - Adoption and Special Guardianship Support Fund",
+      "h1": "Sign in",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "chat",
+          "name": "chat",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "chat-widget"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "cookie-banner",
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 12,
+          "confidence": "class"
+        },
+        {
+          "key": "error-summary",
+          "name": "error-summary",
+          "status": "covered",
+          "classes": [
+            "error-summary-anchor"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 18,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 14,
+          "confidence": "class"
+        },
+        {
+          "key": "inset-text",
+          "name": "inset-text",
+          "status": "covered",
+          "classes": [
+            "govuk-inset-text"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "password-input",
+          "name": "password-input",
+          "status": "covered",
+          "classes": [
+            "password"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "navigation"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "sign-in",
+          "name": "sign-in",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "sign-in-link"
+          ],
+          "count": 2,
+          "confidence": "probe"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "text-input",
+          "name": "text-input",
+          "status": "covered",
+          "classes": [
+            "govuk-input"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 5
+        },
+        {
+          "className": "govuk-body-s",
+          "count": 1
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-form-group",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-column-full",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 3
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-js-header-toggle",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 4
+        },
+        {
+          "className": "govuk-list",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 7
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "alert": 2
+        },
+        "iframes": [
+          "secure.livechatinc.com"
+        ],
+        "svg": 2
+      },
+      "html": "pages/adoptionsupportfund-education-gov-uk-loginform/01.html",
+      "screenshot": "screenshots/adoptionsupportfund-education-gov-uk-loginform/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://adoptionsupportfund.education.gov.uk/accessibility",
+      "title": "Accessibility statement - Adoption and Special Guardianship Support Fund",
+      "h1": "Accessibility statement",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "chat",
+          "name": "chat",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "chat-widget"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "cookie-banner",
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 12,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 18,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 14,
+          "confidence": "class"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "navigation"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "sign-in",
+          "name": "sign-in",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "sign-in-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 15
+        },
+        {
+          "className": "govuk-body-s",
+          "count": 1
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-grid-column-full",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 3
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 5
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-js-header-toggle",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 5
+        },
+        {
+          "className": "govuk-list",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 7
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "alert": 2
+        },
+        "iframes": [
+          "secure.livechatinc.com"
+        ],
+        "svg": 2
+      },
+      "html": "pages/adoptionsupportfund-education-gov-uk-loginform/02.html",
+      "screenshot": "screenshots/adoptionsupportfund-education-gov-uk-loginform/02.png"
+    }
+  ],
+  "stopReason": "login",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:58:21.811Z",
+  "accessibilityStatement": {
+    "url": "https://adoptionsupportfund.education.gov.uk/accessibility",
+    "page": 2,
+    "compliance": "fully",
+    "criteria": [],
+    "problems": [],
+    "dates": [
+      "16 September 2019",
+      "5 November 2019"
+    ],
+    "looksLikeStatement": true
+  }
+}

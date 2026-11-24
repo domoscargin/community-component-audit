@@ -1,0 +1,566 @@
+{
+  "id": "findapprenticeshiptraining-apprenticeships-education-gov-uk-search",
+  "name": "https://findapprenticeshiptraining.apprenticeships.education.gov.uk/search",
+  "startUrl": "https://findapprenticeshiptraining.apprenticeships.education.gov.uk/search",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:43:15.430Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://findapprenticeshiptraining.apprenticeships.education.gov.uk/search",
+      "title": "Search for apprenticeship training courses and training providers",
+      "h1": "Find training if you’re an employer",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "autocomplete",
+          "name": "autocomplete",
+          "status": "partial",
+          "classes": [
+            "autocomplete"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "name"
+        },
+        {
+          "key": "breadcrumb",
+          "name": "breadcrumbs",
+          "status": "covered",
+          "classes": [
+            "govuk-breadcrumbs"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "checkbox",
+          "name": "checkboxes",
+          "status": "covered",
+          "classes": [
+            "govuk-checkboxes"
+          ],
+          "probes": [],
+          "count": 13,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "das-cookie-banner"
+          ],
+          "probes": [],
+          "count": 13,
+          "confidence": "partial"
+        },
+        {
+          "key": "cross-service-header",
+          "name": "cross-service-header",
+          "status": "gap",
+          "classes": [
+            "rebranded-cross-service-header"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "fieldset",
+          "name": "fieldset",
+          "status": "covered",
+          "classes": [
+            "govuk-fieldset"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 20,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "rebranded-cross-service-header"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "hint",
+          "name": "hint",
+          "status": "covered",
+          "classes": [
+            "govuk-hint"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "notification-banner",
+          "name": "notification-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-notification-banner"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "text-input",
+          "name": "text-input",
+          "status": "covered",
+          "classes": [
+            "govuk-input"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-home-panel",
+          "count": 1
+        },
+        {
+          "className": "app-search-courses-training-types",
+          "count": 1
+        },
+        {
+          "className": "app-view-shortlist-link",
+          "count": 2
+        },
+        {
+          "className": "dfe-branding",
+          "count": 2
+        },
+        {
+          "className": "govuk-body",
+          "count": 5
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-form-group",
+          "count": 4
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-full",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-one-half",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-one-quarter",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-one-third",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-three-quarters",
+          "count": 3
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 5
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 2
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 14
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-notification-banner-title",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 6
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "combobox": 1,
+          "listbox": 1,
+          "status": 2
+        },
+        "iframes": [
+          "",
+          "embed-euw1.rcrsv.io",
+          "www.googletagmanager.com"
+        ],
+        "svg": 2
+      },
+      "html": "pages/findapprenticeshiptraining-apprenticeships-education-gov-uk-search/01.html",
+      "screenshot": "screenshots/findapprenticeshiptraining-apprenticeships-education-gov-uk-search/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://findapprenticeshiptraining.apprenticeships.education.gov.uk/accessibility",
+      "title": "Accessibility statement",
+      "h1": "Accessibility statement for Find Apprenticeship Training",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "breadcrumb",
+          "name": "breadcrumbs",
+          "status": "covered",
+          "classes": [
+            "govuk-breadcrumbs"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "das-cookie-banner"
+          ],
+          "probes": [],
+          "count": 13,
+          "confidence": "partial"
+        },
+        {
+          "key": "cross-service-header",
+          "name": "cross-service-header",
+          "status": "gap",
+          "classes": [
+            "rebranded-cross-service-header"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 20,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "rebranded-cross-service-header"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "dfe-branding",
+          "count": 2
+        },
+        {
+          "className": "govuk-body",
+          "count": 21
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-full",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 3
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 10
+        },
+        {
+          "className": "govuk-heading-s",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 9
+        },
+        {
+          "className": "govuk-list",
+          "count": 8
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 6
+        }
+      ],
+      "discovery": {
+        "iframes": [
+          "",
+          "embed-euw1.rcrsv.io",
+          "www.googletagmanager.com"
+        ],
+        "svg": 2
+      },
+      "html": "pages/findapprenticeshiptraining-apprenticeships-education-gov-uk-search/02.html",
+      "screenshot": "screenshots/findapprenticeshiptraining-apprenticeships-education-gov-uk-search/02.png"
+    }
+  ],
+  "stopReason": "observe-only",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:43:18.294Z",
+  "accessibilityStatement": {
+    "url": "https://findapprenticeshiptraining.apprenticeships.education.gov.uk/accessibility",
+    "page": 2,
+    "compliance": "partially",
+    "criteria": [
+      "1.1.1",
+      "1.3.1",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.3",
+      "2.4.3",
+      "2.4.6",
+      "2.5.3",
+      "3.2.2",
+      "4.1.2",
+      "4.1.3"
+    ],
+    "problems": [
+      "The content listed below is non-accessible for the following reasons."
+    ],
+    "dates": [
+      "29 May 2025",
+      "23 October 2026",
+      "21 April 2026"
+    ],
+    "looksLikeStatement": true
+  }
+}

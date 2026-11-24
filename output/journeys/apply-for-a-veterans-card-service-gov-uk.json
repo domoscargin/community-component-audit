@@ -1,0 +1,286 @@
+{
+  "id": "apply-for-a-veterans-card-service-gov-uk",
+  "name": "https://apply-for-a-veterans-card.service.gov.uk/",
+  "startUrl": "https://apply-for-a-veterans-card.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:43:09.556Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://apply-for-a-veterans-card.service.gov.uk/",
+      "title": "Do you live in the UK, the Channel Islands or the Isle of Man? - Eligibility - HM Armed Forces Veteran Card",
+      "h1": "Do you live in the UK, the Channel Islands or the Isle of Man?",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 16,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "heading",
+          "name": "heading",
+          "status": "gap",
+          "classes": [
+            "heading"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "notification-banner",
+          "name": "notification-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-notification-banner"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 4
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-form-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-one-thirds",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 3
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 3
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 3
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-notification-banner-title",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 6
+        }
+      ],
+      "discovery": {
+        "customElements": {
+          "next-route-announcer": 1
+        },
+        "roles": {
+          "alert": 3
+        },
+        "svg": 3
+      },
+      "html": "pages/apply-for-a-veterans-card-service-gov-uk/01.html",
+      "screenshot": "screenshots/apply-for-a-veterans-card-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://apply-for-a-veterans-card.service.gov.uk/accessibility",
+      "title": "Accessibility statement for Apply for an HM Armed Forces Veteran Card - HM Armed Forces Veteran Card",
+      "h1": "Accessibility statement for Apply for an HM Armed Forces Veteran Card",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 16,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "heading",
+          "name": "heading",
+          "status": "gap",
+          "classes": [
+            "heading"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "name"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 3
+        }
+      ],
+      "discovery": {
+        "customElements": {
+          "next-route-announcer": 1
+        },
+        "roles": {
+          "alert": 1
+        },
+        "svg": 3
+      },
+      "html": "pages/apply-for-a-veterans-card-service-gov-uk/02.html",
+      "screenshot": "screenshots/apply-for-a-veterans-card-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "observe-only",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:43:11.586Z",
+  "accessibilityStatement": {
+    "url": "https://apply-for-a-veterans-card.service.gov.uk/accessibility",
+    "page": 2,
+    "compliance": "fully",
+    "criteria": [],
+    "problems": [
+      "We're always looking to improve the accessibility of this website. If you find any problems that are not listed on this page or think we're not meeting accessibility requirements, you can report an accessibility problem."
+    ],
+    "dates": [],
+    "looksLikeStatement": true
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "id": "online-hmrc-gov-uk",
+  "name": "https://online.hmrc.gov.uk/",
+  "startUrl": "https://online.hmrc.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:38:48.935Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.tax.service.gov.uk/sign-in-to-hmrc-online-services/identity/sign-in/HVkALN_p8E7Un7Q8EiC3RIRwzWma",
+      "title": "Sign in to HMRC - Sign in to HMRC online services - GOV.UK",
+      "h1": "Sign in to HMRC",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "back-link",
+          "name": "back-link",
+          "status": "covered",
+          "classes": [
+            "govuk-back-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "button-group",
+          "name": "button-group",
+          "status": "gap",
+          "classes": [
+            "cbanner-govuk-button-group"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "cbanner-govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "partial"
+        },
+        {
+          "key": "fieldset",
+          "name": "fieldset",
+          "status": "covered",
+          "classes": [
+            "govuk-fieldset"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 24,
+          "confidence": "class"
+        },
+        {
+          "key": "grid-row",
+          "name": "grid-row",
+          "status": "gap",
+          "classes": [
+            "cbanner-govuk-grid-row"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "hint",
+          "name": "hint",
+          "status": "covered",
+          "classes": [
+            "govuk-hint"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "language-navigation",
+          "name": "language-navigation",
+          "status": "covered",
+          "classes": [
+            "hmrc-service-navigation-language-select"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "radio",
+          "name": "radios",
+          "status": "covered",
+          "classes": [
+            "govuk-radios"
+          ],
+          "probes": [],
+          "count": 14,
+          "confidence": "class"
+        },
+        {
+          "key": "report-technical-issue",
+          "name": "report-technical-issue",
+          "status": "partial",
+          "classes": [
+            "hmrc-report-technical-issue"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "sign-in",
+          "name": "sign-in",
+          "status": "gap",
+          "classes": [
+            "signintype",
+            "signintype-2",
+            "signintype-2-item-hint",
+            "signintype-4",
+            "signintype-4-item-hint",
+            "signintype-item-hint"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "partial"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "width-container",
+          "name": "width-container",
+          "status": "gap",
+          "classes": [
+            "cbanner-govuk-width-container"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-form-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 2
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 2
+        },
+        {
+          "className": "govuk-template",
+          "count": 4
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 4
+        },
+        {
+          "className": "hmrc-back-link",
+          "count": 1
+        },
+        {
+          "className": "hmrc-service-navigation",
+          "count": 1
+        }
+      ],
+      "discovery": {
+        "svg": 3
+      },
+      "html": "pages/online-hmrc-gov-uk/01.html",
+      "screenshot": "screenshots/online-hmrc-gov-uk/01.png"
+    }
+  ],
+  "stopReason": "left-scope",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:38:52.971Z"
+}

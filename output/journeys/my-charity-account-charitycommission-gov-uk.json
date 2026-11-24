@@ -1,0 +1,540 @@
+{
+  "id": "my-charity-account-charitycommission-gov-uk",
+  "name": "https://my-charity-account.charitycommission.gov.uk/",
+  "startUrl": "https://my-charity-account.charitycommission.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:57:16.233Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://my-charity-account.charitycommission.gov.uk/",
+      "title": "Sign in",
+      "h1": "",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "alert",
+          "name": "alert",
+          "status": "partial",
+          "classes": [
+            "alert"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "breadcrumb",
+          "name": "breadcrumbs",
+          "status": "covered",
+          "classes": [
+            "govuk-breadcrumbs"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-consent-banner",
+          "name": "cookie-consent-banner",
+          "status": "gap",
+          "classes": [
+            "cookie-consent-banner",
+            "cookie-consent-banner-wrapper"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "field",
+          "name": "field",
+          "status": "gap",
+          "classes": [
+            "field"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "name"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 13,
+          "confidence": "class"
+        },
+        {
+          "key": "form-control",
+          "name": "form-control",
+          "status": "gap",
+          "classes": [
+            "form-control"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "name"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "inset-text",
+          "name": "inset-text",
+          "status": "covered",
+          "classes": [
+            "govuk-inset-text"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "language-navigation",
+          "name": "language-navigation",
+          "status": "covered",
+          "classes": [],
+          "probes": [
+            "language-toggle"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "language-select",
+          "name": "language-select",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "language-toggle"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "loading-bar",
+          "name": "loading-bar",
+          "status": "gap",
+          "classes": [
+            "lfr-spa-loading-bar"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "row",
+          "name": "row",
+          "status": "gap",
+          "classes": [
+            "row"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "show-hide",
+          "name": "show-hide",
+          "status": "gap",
+          "classes": [
+            "showhidebutton"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "sign-in",
+          "name": "sign-in",
+          "status": "gap",
+          "classes": [
+            "sign-in-form"
+          ],
+          "probes": [
+            "sign-in-link"
+          ],
+          "count": 2,
+          "confidence": "probe"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "toggle-button",
+          "name": "toggle-button",
+          "status": "gap",
+          "classes": [
+            "toggle-button"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-full",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 2
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 3
+        },
+        {
+          "className": "govuk-link",
+          "count": 5
+        },
+        {
+          "className": "govuk-template",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 8
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "dialog": 1
+        },
+        "iframes": [
+          "cb.8x8.com"
+        ],
+        "svg": 2
+      },
+      "html": "pages/my-charity-account-charitycommission-gov-uk/01.html",
+      "screenshot": "screenshots/my-charity-account-charitycommission-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://my-charity-account.charitycommission.gov.uk/accessibility-statement",
+      "title": "accessibility statement",
+      "h1": "Combined accessibility statement for the Charity Commission for England and Wales",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "cookie-consent-banner",
+          "name": "cookie-consent-banner",
+          "status": "gap",
+          "classes": [
+            "cookie-consent-banner",
+            "cookie-consent-banner-wrapper"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 13,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "language-navigation",
+          "name": "language-navigation",
+          "status": "covered",
+          "classes": [],
+          "probes": [
+            "language-toggle"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "language-select",
+          "name": "language-select",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "language-toggle"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "loading-bar",
+          "name": "loading-bar",
+          "status": "gap",
+          "classes": [
+            "lfr-spa-loading-bar"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "row",
+          "name": "row",
+          "status": "gap",
+          "classes": [
+            "row"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 20
+        },
+        {
+          "className": "govuk-grid-column-full",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 1
+        },
+        {
+          "className": "govuk-header-l",
+          "count": 1
+        },
+        {
+          "className": "govuk-header-m",
+          "count": 6
+        },
+        {
+          "className": "govuk-header-s",
+          "count": 9
+        },
+        {
+          "className": "govuk-link",
+          "count": 4
+        },
+        {
+          "className": "govuk-list",
+          "count": 22
+        },
+        {
+          "className": "govuk-template",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 6
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "dialog": 1
+        },
+        "iframes": [
+          "cb.8x8.com"
+        ],
+        "svg": 2
+      },
+      "html": "pages/my-charity-account-charitycommission-gov-uk/02.html",
+      "screenshot": "screenshots/my-charity-account-charitycommission-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "login",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:57:20.115Z",
+  "accessibilityStatement": {
+    "url": "https://my-charity-account.charitycommission.gov.uk/accessibility-statement",
+    "page": 2,
+    "compliance": "partially",
+    "criteria": [
+      "1.1.1",
+      "1.3.1",
+      "1.3.2",
+      "1.3.3",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.3",
+      "2.1.1",
+      "2.4.1",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.6",
+      "2.4.7",
+      "2.5.8",
+      "3.2.2",
+      "3.2.3",
+      "3.3.1",
+      "3.3.3",
+      "4.1.2",
+      "4.1.3"
+    ],
+    "problems": [
+      "Weʼre always looking to improve the accessibility of these services. If you find any problems not listed on this page or think weʼre not meeting accessibility requirements, contact:/p>",
+      "email usability@charitycommission.gov.uk",
+      "call 0300 066 9197 (Monday to Friday, 9am to 5pm)",
+      "We’ll consider your request and get back to you within ten working days.",
+      "The content listed below is non-accessible for the following reasons.",
+      "Non-compliance with the accessibility regulations.",
+      "Headings are incorrectly marked up in HTML. This fails WCAG success criterion 1.3.1 Information and Relationships (A).",
+      "Content or functionality is obscured, cut off, missing or requires horizontal and vertical scrolling at small viewport sizes. This fails success criterion 1.4.10 Reflow (AA).",
+      "Images donʼt have an accurate text description. This fails WCAG success criterion 1.1.1 Non-text Content (A). This occurs on Change Charity Name.",
+      "Bold text is marked up using the <b> tag or using CSS styles. This fails success criterion 1.3.1 Info and Relationships (A). This occurs on Change Charity Name",
+      "Custom focus indicators have insufficient colour contrast against the background and/or associated components. This fails success criterion 1.4.11 Non-text Contrast (AA). This occurs on Change Charity Name.",
+      "The tab order for forms doesn't follow the logical order of the form fields. This fails success criterion 2.4.3 Focus Order (A). This occurs on Change Charity Name.",
+      "Links don't accurately describe their purpose or destination. This fails success criterion 2.4.4 Link Purpose In Context) (A). This occurs on Change Charity Name.",
+      "Navigation links repeated on multiple pages are in a different relative order on different pages. This fails success criterion 3.2.3 Consistent Navigation (AA). This occurs on Change Charity Name.",
+      "After a form is submitted and errors are detected, the error text doesn't provide enough context or information for correcting the error. This fails success criterion 3.3.3 Error Suggestion (AA). This occurs on Change Charity Name.",
+      "The expanded and collapsed state of disclosure elements isnʼt conveyed to screen readers. This fails success criterion 4.1.2 Name Role Value (A). This occurs on Change Charity Name.",
+      "Instructions on the page refer to an element by means of a sensory characteristic such as colour, shape, size or location alone. This fails success criterion 1.3.3 Sensory Characteristics (A). This occurs on Update Charity Details.",
+      "Colour alone is used to differentiate errors from the surrounding content. This fails success criterion 1.4.1 Use of Color (A). This occurs on Update Charity Details.",
+      "Back link is not accessible on keyboard. This fails success criterion 2.1.1 Keyboard (A). This occurs on Annual Return.",
+      "Interactive controls don't have a visible indication of their focus state. This fails success criterion 2.4.7 Focus Visible (AA). This occurs on Update Charity Details.",
+      "Errors that occur on input are identified using visual cues alone and not in text. This fails success criterion 3.3.1 Error Identification (A). This occurs on Update Charity Details.",
+      "Multiple buttons with the same text make it hard to identify which button relates to which input. This fails success criterion 2.4.6 Headings and Labels (AA). This occurs on Annual Return.",
+      "The summary disclosure touch target size is less than 24X24 pixels. This fails success criterion 2.5.8 Target Size (AA). This occurs on Annual Return.",
+      "Upon uploading a file the page refreshes and moves focus to the start of the page. This fails success criterion 3.2.2 On Input (A). This occurs on Annual Return",
+      "When multiple errors occur the suggestion text does not specify which inputs those errors relate to. This fails success criterion 3.3.3 Error Suggestion (AA). This occurs on Annual Return",
+      "The summary disclosure (expand/collapse) control is missing expected attributes. This fails success criterion 4.1.2 Name Role Value (A). This occurs on Annual Return",
+      "Interactive controls don't have an accessible name/role. This fails success criterion 4.1.2 Name Role Value (A). This occurs on Annual Return",
+      "Labels don't sufficiently describe their topic or purpose. This fails success criterion 2.4.6 Headings and Labels (AA). This occurs on My Charity Commission Account (MCCA).",
+      "The main page regions for the content aren't marked up in the HTML. This fails success criterion 1.3.1 Info and Relationships (A). This occurs on Change Charity Name and Change Charity Governing Document.",
+      "Form labels, instructions, descriptions, or errors, which provide information about the kind of input required, aren't explicitly associated with form fields. This fails success criterion 1.3.1 Info and Relationships (A). This occurs on Change Charity Name and Change Charity Governing Document.",
+      "Page text is styled as lists (with bullets or numbers) but not marked up in the HTML as list elements. This fails success criterion 1.3.1 Info and Relationships (A). This occurs on Change Charity Name, Change Charity Governing Document and Update Charity Details.",
+      "Groups of form fields are displayed as a group but aren't structured or labelled appropriately in the HTML. This fails success criterion 1.3.1 Info and Relationships (A). This occurs on Change Charity Name, Change Charity Governing Document, Update Charity Details and Annual Return.",
+      "Data is styled as a table but not marked up in the HTML as a table element. This fails success criterion 1.3.1 Info and Relationships (A). This occurs on Change Charity Name, Update Charity Details and Annual Return",
+      "The input purpose of form fields isn't identified or the autocomplete value is incorrect. This fails success criterion 1.3.5 Identify input purpose (AA). This occurs on Change Charity Name, Update Charity Details and My Charity Commission Account (MCCA).",
+      "There's insufficient contrast between text and background colours. This fails success criterion 1.4.3 Contrast Minimum (AA). This occurs on Change Charity Name, Annual Return and My Charity Commission Account (MCCA).",
+      "No method of skipping blocks of content or navigating directly to the main content of the page is provided. This fails success criterion 2.4.1 Bypass Blocks (A). This occurs on Change Charity Name and Update Charity Details.",
+      "Page titles donʼt accurately describe the content of the page. This fails success criterion 2.4.2 Page Titled (A). This occurs on Change Charity Name, Change Charity Governing Document and Update Charity Details.",
+      "Radio buttons don't have a visible indication of their focus state. This fails success criterion 2.4.7 Focus Visible (AA). This occurs on Change Charity Name and Change Charity Governing Document",
+      "Dialogs are missing or don't have the appropriate role, property or state information. This fails success criterion 4.1.2 Name Role Value (A). This occurs on Change Charity Name, Change Charity Governing Document, Update Charity Details and Annual Return",
+      "When content updates dynamically, without automatically receiving keyboard focus, it's not announced by screen readers. This fails success criterion 4.1.3 Status Messages (AA). This occurs on Change Charity Name, Update Charity Details and My Charity Commission Account (MCCA)"
+    ],
+    "dates": [],
+    "looksLikeStatement": true
+  }
+}

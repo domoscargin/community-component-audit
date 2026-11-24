@@ -1,0 +1,12 @@
+{
+  "id": "www-request-a-baby-loss-certificate-service-gov-uk-live-in-england",
+  "name": "https://www.request-a-baby-loss-certificate.service.gov.uk/live-in-england",
+  "startUrl": "https://www.request-a-baby-loss-certificate.service.gov.uk/live-in-england",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:45:44.370Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-unavailable: robots.txt returned 403",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:45:44.860Z"
+}

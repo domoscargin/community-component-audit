@@ -1,0 +1,553 @@
+{
+  "id": "www-apply-emergency-travel-document-service-gov-uk",
+  "name": "https://www.apply-emergency-travel-document.service.gov.uk/",
+  "startUrl": "https://www.apply-emergency-travel-document.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:42:46.756Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.apply-emergency-travel-document.service.gov.uk/",
+      "title": "Who is the emergency travel document for? - emergency travel documents - GOV.UK",
+      "h1": "Who is the emergency travel document for?",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "class"
+        },
+        {
+          "key": "error-message",
+          "name": "error-message",
+          "status": "covered",
+          "classes": [
+            "app-error"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "fieldset",
+          "name": "fieldset",
+          "status": "covered",
+          "classes": [
+            "govuk-fieldset"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 20,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "global-header-bar",
+            "govuk-header",
+            "header-bar"
+          ],
+          "probes": [],
+          "count": 7,
+          "confidence": "class"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "passport-detail",
+          "name": "passport-details",
+          "status": "gap",
+          "classes": [
+            "previous-passport-details-section"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "radio",
+          "name": "radios",
+          "status": "covered",
+          "classes": [
+            "govuk-radios"
+          ],
+          "probes": [],
+          "count": 10,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "width-container",
+          "name": "width-container",
+          "status": "gap",
+          "classes": [
+            "app-width-container"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-main-class",
+          "count": 1
+        },
+        {
+          "className": "app-phase-banner",
+          "count": 1
+        },
+        {
+          "className": "govuk-body",
+          "count": 5
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-cookie-message",
+          "count": 1
+        },
+        {
+          "className": "govuk-form-group",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 4
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 4
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 7
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "alert": 2
+        },
+        "iframes": [
+          "www.googletagmanager.com"
+        ],
+        "svg": 3
+      },
+      "html": "pages/www-apply-emergency-travel-document-service-gov-uk/01.html",
+      "screenshot": "screenshots/www-apply-emergency-travel-document-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://www.apply-emergency-travel-document.service.gov.uk/accessibility-statement",
+      "title": "Accessibility Statement - emergency travel documents - GOV.UK",
+      "h1": "Accessibility Statement",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "class"
+        },
+        {
+          "key": "error-message",
+          "name": "error-message",
+          "status": "covered",
+          "classes": [
+            "app-error"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 20,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "global-header-bar",
+            "govuk-header",
+            "header-bar"
+          ],
+          "probes": [],
+          "count": 7,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "width-container",
+          "name": "width-container",
+          "status": "gap",
+          "classes": [
+            "app-width-container"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-main-class",
+          "count": 1
+        },
+        {
+          "className": "app-phase-banner",
+          "count": 1
+        },
+        {
+          "className": "govuk-body",
+          "count": 55
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-cookie-message",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 4
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 12
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 12
+        },
+        {
+          "className": "govuk-list",
+          "count": 4
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 7
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "alert": 2
+        },
+        "iframes": [
+          "www.googletagmanager.com"
+        ],
+        "svg": 3
+      },
+      "html": "pages/www-apply-emergency-travel-document-service-gov-uk/02.html",
+      "screenshot": "screenshots/www-apply-emergency-travel-document-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "observe-only",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:42:50.167Z",
+  "accessibilityStatement": {
+    "url": "https://www.apply-emergency-travel-document.service.gov.uk/accessibility-statement",
+    "page": 2,
+    "compliance": "partially",
+    "criteria": [
+      "1.1.1",
+      "1.4.11"
+    ],
+    "problems": [
+      "We’re always looking to improve the accessibility of this website. If you find any problems not listed on this page or think we’re not meeting accessibility requirements, contact us.",
+      "The content listed below is non-accessible for the following reasons.",
+      "Non-compliance with the accessibility regulations",
+      "Disproportionate burden",
+      "The payment forms of our application are built and hosted through a third party software and we have no control on making changes which could improve accessibility:",
+      "Images",
+      "Non-descriptive alt text has been used on some images so people using a screen reader cannot understand the purpose of the image. This fails WCAG 2.1 success criterion 1.1.1 Non-text Content (Level A).",
+      "Colour",
+      "The contrast of non-text content did not meet the expected ratio of 1.3:1 where borders on form fields were used. This means that it may be difficult for people with low vision and/or colour deficiencies to know where to input information. This fails WCAG 2.1 success criterion 1.4.11 Non-text Contrast (Level AA).",
+      "We’ve assessed the cost of fixing the above issues and changing the payment provider now would be a disproportionate burden within the meaning of accessibility regulations. We will make another assessment when we are able to change supplier.",
+      "Content that’s not within the scope of the accessibility regulations",
+      "Our service uses a separate payment service.",
+      "This service has its own accessibility page, with details of how accessible the service is, how to report problems and how to request information in an alternative format. https://www.payments.service.gov.uk/accessibility-statement/",
+      "Preparation of this accessibility statement",
+      "This statement was prepared on 23rd September 2020. It was last reviewed on 6th October 2020.",
+      "This website was last tested on 21st September 2020. The test was carried out by The Digital Accessibility Centre and covered the following journeys, which are representative of the main templates used on the website.",
+      "Happy and unhappy paths tested.",
+      "Start page: https://www.gov.uk/emergency-travel-document",
+      "How are you applying for an emergency travel document?",
+      "Who is filling in this form?",
+      "Tell us about the person you are applying for",
+      "British Citizen?",
+      "Check if you are a British citizen (process only)",
+      "Have you had a passport that was issued on or after 1st January 2006?",
+      "What country or territory are you in now?",
+      "Choose Queensland to review error handling",
+      "Where is your nearest consulate?",
+      "Contact your nearest British Consulate (search only and return to main journey)",
+      "Test timeout notifications",
+      "‘Before you continue’ process info page",
+      "Tasks to complete page",
+      "Tell us about your journey",
+      "Your journey details",
+      "Australia transiting Dubai",
+      "Will your document be valid?",
+      "Why do you need an emergency travel document?",
+      "Why do you need to travel?",
+      "Tell us about your current passport",
+      "Tell us about the loss of your passport",
+      "Previously issued emergency documents?"
+    ],
+    "dates": [],
+    "looksLikeStatement": true
+  }
+}

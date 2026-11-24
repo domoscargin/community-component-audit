@@ -1,0 +1,425 @@
+{
+  "id": "report-official-development-assistance-service-gov-uk",
+  "name": "https://report-official-development-assistance.service.gov.uk/",
+  "startUrl": "https://report-official-development-assistance.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:58:51.905Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://report-official-development-assistance.service.gov.uk/",
+      "title": "Report your official development assistance (ODA) - Report your Official Development Assistance",
+      "h1": "Report your official development assistance (ODA)",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "breadcrumb",
+          "name": "breadcrumbs",
+          "status": "covered",
+          "classes": [
+            "govuk-breadcrumbs"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 11,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 21,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 10,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "sign-in",
+          "name": "sign-in",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "sign-in-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-body-class",
+          "count": 1
+        },
+        {
+          "className": "app-header",
+          "count": 2
+        },
+        {
+          "className": "app-html-class",
+          "count": 1
+        },
+        {
+          "className": "app-visitor-welcome",
+          "count": 1
+        },
+        {
+          "className": "govuk-body",
+          "count": 6
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 2
+        },
+        {
+          "className": "govuk-cookie-choice-banner",
+          "count": 1
+        },
+        {
+          "className": "govuk-cookie-confirmation-banner",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 3
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 3
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 2
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 5
+        },
+        {
+          "className": "govuk-list",
+          "count": 2
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-success-banner",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 5
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "alert": 1
+        },
+        "svg": 3
+      },
+      "html": "pages/report-official-development-assistance-service-gov-uk/01.html",
+      "screenshot": "screenshots/report-official-development-assistance-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://report-official-development-assistance.service.gov.uk/pages/accessibility_statement",
+      "title": "Accessibility statement for report official development assistance (ODA) - Report your Official Development Assistance",
+      "h1": "Accessibility statement for report official development assistance (ODA)",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "breadcrumb",
+          "name": "breadcrumbs",
+          "status": "covered",
+          "classes": [
+            "govuk-breadcrumbs"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 21,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 10,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-body-class",
+          "count": 1
+        },
+        {
+          "className": "app-header",
+          "count": 2
+        },
+        {
+          "className": "app-html-class",
+          "count": 1
+        },
+        {
+          "className": "govuk-body",
+          "count": 13
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-s",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 6
+        },
+        {
+          "className": "govuk-list",
+          "count": 2
+        },
+        {
+          "className": "govuk-list-item",
+          "count": 4
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 3
+        }
+      ],
+      "discovery": {
+        "svg": 2
+      },
+      "html": "pages/report-official-development-assistance-service-gov-uk/02.html",
+      "screenshot": "screenshots/report-official-development-assistance-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:58:53.519Z",
+  "accessibilityStatement": {
+    "url": "https://report-official-development-assistance.service.gov.uk/pages/accessibility_statement",
+    "page": 2,
+    "compliance": "fully",
+    "criteria": [],
+    "problems": [],
+    "dates": [
+      "17 June 2020",
+      "18 June 2020",
+      "31 March 2020"
+    ],
+    "looksLikeStatement": true
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "id": "helpdesk-uksv-service-cabinetoffice-gov-uk-s",
+  "name": "https://helpdesk.uksv.service.cabinetoffice.gov.uk/s/",
+  "startUrl": "https://helpdesk.uksv.service.cabinetoffice.gov.uk/s/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:59:00.392Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://helpdesk.uksv.service.cabinetoffice.gov.uk/s/",
+      "title": "Home",
+      "h1": "",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "class"
+        },
+        {
+          "key": "content-header",
+          "name": "content-header",
+          "status": "gap",
+          "classes": [
+            "comm-content-header"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "error-message",
+          "name": "error-message",
+          "status": "covered",
+          "classes": [
+            "auraerrormessage"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "class"
+        },
+        {
+          "key": "form-element",
+          "name": "form-elements",
+          "status": "gap",
+          "classes": [
+            "form-element",
+            "slds-form-element"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "name"
+        },
+        {
+          "key": "gov-header",
+          "name": "gov-header",
+          "status": "gap",
+          "classes": [
+            "c-gov-header-unmanaged"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header",
+            "slds-global-header"
+          ],
+          "probes": [],
+          "count": 13,
+          "confidence": "class"
+        },
+        {
+          "key": "loading-spinner",
+          "name": "loading-spinner",
+          "status": "gap",
+          "classes": [
+            "spinner"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "logo",
+          "name": "logo",
+          "status": "gap",
+          "classes": [
+            "logo"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "modal",
+          "name": "modal",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "modal-dialog"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "scrollable-container",
+          "name": "scrollable-container",
+          "status": "gap",
+          "classes": [
+            "scrollablecontainer"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "search",
+          "name": "search",
+          "status": "gap",
+          "classes": [
+            "forcecommunityglobalsearchinput",
+            "forcesearchinputdesktop",
+            "forcesearchinputdesktoppillwrapper"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "partial"
+        },
+        {
+          "key": "search-icon",
+          "name": "search-icon",
+          "status": "gap",
+          "classes": [
+            "searchicon"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "start-button",
+          "name": "start-button",
+          "status": "gap",
+          "classes": [
+            "uxgovuk-gov-start-button"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "partial"
+        },
+        {
+          "key": "text-input",
+          "name": "text-input",
+          "status": "covered",
+          "classes": [
+            "input"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 7
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 5
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 5
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-js-header-toggle",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 2
+        },
+        {
+          "className": "govuk-section-break",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 9
+        }
+      ],
+      "discovery": {
+        "customElements": {
+          "siteforce-record-api-refresh-handler": 1,
+          "lightning-icon": 2,
+          "lightning-primitive-icon": 2,
+          "community_navigation-global-navigation-list": 1,
+          "community_navigation-global-navigation-item": 1,
+          "c-gov-header-unmanaged": 1,
+          "c-gov-c-s-s-provider-unmanaged": 1,
+          "uxgovuk-gov-separator": 1,
+          "c-gov-c-s-s-provider": 7,
+          "uxgovuk-gov-markup-text": 1,
+          "uxgovuk-gov-start-button": 4,
+          "uxgovuk-gov-footer": 1
+        },
+        "roles": {
+          "dialog": 1,
+          "menu": 2,
+          "combobox": 1,
+          "status": 1,
+          "alert": 1
+        },
+        "svg": 8
+      },
+      "html": "pages/helpdesk-uksv-service-cabinetoffice-gov-uk-s/01.html",
+      "screenshot": "screenshots/helpdesk-uksv-service-cabinetoffice-gov-uk-s/01.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:59:03.743Z"
+}

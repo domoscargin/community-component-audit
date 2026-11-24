@@ -1,0 +1,12 @@
+{
+  "id": "www-report-childcare-incident-service-gov-uk",
+  "name": "https://www.report-childcare-incident.service.gov.uk/",
+  "startUrl": "https://www.report-childcare-incident.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:47:23.368Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-unavailable: robots.txt returned 403",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:47:23.613Z"
+}

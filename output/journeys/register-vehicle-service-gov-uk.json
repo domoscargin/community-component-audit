@@ -1,0 +1,193 @@
+{
+  "id": "register-vehicle-service-gov-uk",
+  "name": "https://register-vehicle.service.gov.uk/",
+  "startUrl": "https://register-vehicle.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:49:18.037Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://secureaccess.driver-vehicle-licensing.api.gov.uk/login?response_type=code&redirect_uri=https://register-vehicle.service.gov.uk/login-callback&client_id=7cmvpmlavcc72hpifdiasq5132",
+      "title": "Login To DVLA Services",
+      "h1": "Log in to DVLA Services",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "detail",
+          "name": "details",
+          "status": "covered",
+          "classes": [
+            "govuk-details"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "class"
+        },
+        {
+          "key": "error-summary",
+          "name": "error-summary",
+          "status": "covered",
+          "classes": [
+            "govuk-error-summary"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "fieldset",
+          "name": "fieldset",
+          "status": "covered",
+          "classes": [
+            "govuk-fieldset"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 13,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "class"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "login-form",
+          "name": "login-form",
+          "status": "gap",
+          "classes": [
+            "loginform"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "password-input",
+          "name": "password-input",
+          "status": "covered",
+          "classes": [
+            "password"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "text-input",
+          "name": "text-input",
+          "status": "covered",
+          "classes": [
+            "govuk-input"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-form-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-link",
+          "count": 1
+        },
+        {
+          "className": "govuk-list",
+          "count": 2
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 3
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "alert": 1
+        },
+        "svg": 2
+      },
+      "html": "pages/register-vehicle-service-gov-uk/01.html",
+      "screenshot": "screenshots/register-vehicle-service-gov-uk/01.png"
+    }
+  ],
+  "stopReason": "left-scope",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:49:23.447Z"
+}

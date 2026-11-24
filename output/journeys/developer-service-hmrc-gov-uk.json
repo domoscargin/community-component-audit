@@ -1,0 +1,12 @@
+{
+  "id": "developer-service-hmrc-gov-uk",
+  "name": "https://developer.service.hmrc.gov.uk/",
+  "startUrl": "https://developer.service.hmrc.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:58:41.444Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-disallowed",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:58:42.029Z"
+}

@@ -1,0 +1,694 @@
+{
+  "id": "check-fish-exports-certificate-service-gov-uk",
+  "name": "https://check-fish-exports-certificate.service.gov.uk/",
+  "startUrl": "https://check-fish-exports-certificate.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:59:51.606Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://check-fish-exports-certificate.service.gov.uk/",
+      "title": "GOV.UK - Check an Export Certificate | Check an Export Certificate",
+      "h1": "Enter the certificate number you wish to validate",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "breadcrumb",
+          "name": "breadcrumbs",
+          "status": "covered",
+          "classes": [
+            "app-breadcrumbs"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "name"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 16,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "heading",
+          "name": "heading",
+          "status": "gap",
+          "classes": [
+            "app-heading"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "hint",
+          "name": "hint",
+          "status": "covered",
+          "classes": [
+            "govuk-hint"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "list-item",
+          "name": "list-item",
+          "status": "gap",
+          "classes": [
+            "app-breadcrumbs-list-item"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "partial"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "main-wrapper",
+          "name": "main-wrapper",
+          "status": "gap",
+          "classes": [
+            "app-main-wrapper"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "text-input",
+          "name": "text-input",
+          "status": "covered",
+          "classes": [
+            "govuk-input"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-breadcrumbs-link",
+          "count": 1
+        },
+        {
+          "className": "app-breadcrumbs-list-item",
+          "count": 2
+        },
+        {
+          "className": "app-header",
+          "count": 1
+        },
+        {
+          "className": "app-heading-title",
+          "count": 1
+        },
+        {
+          "className": "app-page-body",
+          "count": 1
+        },
+        {
+          "className": "govuk-body",
+          "count": 1
+        },
+        {
+          "className": "govuk-form-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 3
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 3
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 4
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 4
+        }
+      ],
+      "discovery": {
+        "svg": 3
+      },
+      "html": "pages/check-fish-exports-certificate-service-gov-uk/01.html",
+      "screenshot": "screenshots/check-fish-exports-certificate-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://www.gov.uk/help/accessibility-statement",
+      "title": "Accessibility statement for www.gov.uk - GOV.UK",
+      "h1": "Accessibility statement for www.gov.uk",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [
+            "preparation-of-this-accessibility-statement"
+          ],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 2,
+          "confidence": "probe"
+        },
+        {
+          "key": "autocomplete",
+          "name": "autocomplete",
+          "status": "partial",
+          "classes": [
+            "gem-c-search-with-autocomplete"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "breadcrumb",
+          "name": "breadcrumbs",
+          "status": "covered",
+          "classes": [
+            "gem-c-breadcrumbs",
+            "govuk-breadcrumbs"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "gem-c-button",
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 9,
+          "confidence": "class"
+        },
+        {
+          "key": "contextual-footer",
+          "name": "contextual-footer",
+          "status": "gap",
+          "classes": [
+            "gem-c-contextual-footer"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "contextual-sidebar",
+          "name": "contextual-sidebar",
+          "status": "gap",
+          "classes": [
+            "gem-c-contextual-sidebar"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "gem-c-cookie-banner",
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 10,
+          "confidence": "class"
+        },
+        {
+          "key": "error-message",
+          "name": "error-message",
+          "status": "covered",
+          "classes": [
+            "js-errors"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "feedback",
+          "name": "feedback",
+          "status": "covered",
+          "classes": [
+            "gem-c-feedback"
+          ],
+          "probes": [],
+          "count": 26,
+          "confidence": "class"
+        },
+        {
+          "key": "feedback-form",
+          "name": "feedback-form",
+          "status": "gap",
+          "classes": [
+            "js-feedback-form"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "gem-c-layout-footer",
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 80,
+          "confidence": "class"
+        },
+        {
+          "key": "govspeak",
+          "name": "govspeak",
+          "status": "gap",
+          "classes": [
+            "gem-c-govspeak"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "gem-c-layout-super-navigation-header",
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 80,
+          "confidence": "class"
+        },
+        {
+          "key": "heading",
+          "name": "heading",
+          "status": "gap",
+          "classes": [
+            "gem-c-heading"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "gem-c-label",
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "layout-for-public",
+          "name": "layout-for-public",
+          "status": "gap",
+          "classes": [
+            "gem-c-layout-for-public"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "logo",
+          "name": "logo",
+          "status": "gap",
+          "classes": [
+            "logo"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "metadata",
+          "name": "metadata",
+          "status": "gap",
+          "classes": [
+            "gem-c-metadata"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "navigation-menu",
+          "name": "navigation-menu",
+          "status": "gap",
+          "classes": [
+            "super-navigation-menu",
+            "super-navigation-menu-heading",
+            "super-navigation-menu-toggle"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "partial"
+        },
+        {
+          "key": "page-heading",
+          "name": "page-heading",
+          "status": "gap",
+          "classes": [
+            "page-title"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "name"
+        },
+        {
+          "key": "related-navigation",
+          "name": "related-navigation",
+          "status": "gap",
+          "classes": [
+            "gem-c-related-navigation"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "class"
+        },
+        {
+          "key": "search",
+          "name": "search",
+          "status": "gap",
+          "classes": [
+            "gem-c-search",
+            "js-search-input-wrapper",
+            "search"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "gem-c-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "textarea",
+          "name": "textarea",
+          "status": "covered",
+          "classes": [
+            "gem-c-textarea",
+            "govuk-textarea"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 5
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 2
+        },
+        {
+          "className": "govuk-clearfix",
+          "count": 1
+        },
+        {
+          "className": "govuk-form-group",
+          "count": 2
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-full",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-one-third",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-column-one-third-from-desktop",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 5
+        },
+        {
+          "className": "govuk-grid-column-two-thirds-from-desktop",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 6
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 5
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 34
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-services",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 9
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 5
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "combobox": 1,
+          "listbox": 1,
+          "status": 2,
+          "alert": 1,
+          "search": 1
+        },
+        "svg": 6
+      },
+      "html": "pages/check-fish-exports-certificate-service-gov-uk/02.html",
+      "screenshot": "screenshots/check-fish-exports-certificate-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "observe-only",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:59:54.044Z",
+  "accessibilityStatement": {
+    "url": "https://www.gov.uk/help/accessibility-statement",
+    "page": 2,
+    "compliance": "partially",
+    "criteria": [
+      "1.1.1",
+      "1.2.2",
+      "1.2.3",
+      "1.3.1",
+      "1.3.3",
+      "1.4.1",
+      "1.4.11",
+      "1.4.3",
+      "1.4.5",
+      "2.1.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.6",
+      "2.5.3",
+      "3.1.2",
+      "3.2.3",
+      "3.2.4",
+      "4.1.2"
+    ],
+    "problems": [
+      "If you find any problems that are not listed on this page or you think we’re not meeting the accessibility requirements, contact us.",
+      "The content listed below is non-accessible for the following reasons.",
+      "Non-compliance with the accessibility regulations",
+      "Images on some pages do not always have suitable image descriptions. Users of assistive technologies may not have access to information conveyed in images. This fails WCAG 2.2 success criterion 1.1.1 (Non-text Content).",
+      "Some tables do not have table row or column headers. This means assistive technologies will not read the tables correctly. This fails WCAG 2.2 success criterion 1.3.1 (Info and Relationships).",
+      "Some tables are structured incorrectly, so screen readers cannot understand the relationships between information in the table. This fails WCAG 2.2 success criterion 1.3.1 (Info and Relationships).",
+      "Some headings do not display correctly. They may look like normal text or a different type of heading. This fails WCAG 2.2 success criterion 1.3.1 (Info and Relationships).",
+      "Some images use colour as the only way to convey meaning. This fails WCAG 2.2 success criterion 1.4.1 (Use of Color).",
+      "Some images include text with poor colour contrast to its background. This fails WCAG 2.2 success criterion 1.4.3 (Contrast (Minimum)).",
+      "Some pages use images of text instead of text. This fails WCAG 2.2 success criterion 1.4.5 (Images of Text).",
+      "Some images include elements with poor colour contrast to the background. This fails WCAG 2.2 success criterion 1.4.11 (Non-text Contrast).",
+      "If a table is too wide to fit on the screen, the hidden information cannot be reached with a keyboard. This fails WCAG 2.2 success criterion 2.1.1 (Keyboard).",
+      "Some pages have duplicate titles. This may make it difficult for users to orient themselves and find the right content. This fails WCAG 2.2 success criterion 2.4.2 (Page Titled).",
+      "Some headings don’t accurately describe the content underneath. This fails WCAG 2.2 success criterion 2.4.6 (Headings and Labels).",
+      "On some pages the back to top link at the bottom of the page can hide focussed elements. This fails WCAG 2.2 success criterion 2.4.11 (Focus Not Obscured (Minimum)).",
+      "Some images of text that are used as links have image descriptions that don’t include all of the text. This fails WCAG 2.2 success criterion 2.5.3 (Label in Name).",
+      "The change in the default written language is not correctly identified on some pages. This means screen readers will not read content correctly. This fails WCAG 2.2 success criterion 3.1.2 (Language of Parts).",
+      "Some pages have inconsistently-placed language navigation. This fails WCAG 2.2 success criterion 3.2.3 (Consistent Navigation).",
+      "Translation Navigation is inconsistently named. This fails WCAG 2.2 success criterion 3.2.4 (Consistent Identification).",
+      "Some links that reveal more content can cause some screen reader users to lose their position on the page. This fails WCAG 2.2 success criterion 4.1.2 (Name, Role, Value).",
+      "Some pages include videos without captions. This fails WCAG 2.2 success criterion 1.2.2 (Captions)",
+      "Some pages contain instructions that depend on visually identifying checkboxes to answer questions. This fails WCAG 2.2 success criterion 1.3.3 (Sensory Characteristics)",
+      "Some pages contain videos without a transcript. This fails WCAG 2.2 success criterion 1.2.3 (Audio Description or Media Alternative)",
+      "Many documents are in non-HTML formats, for example PDF. They are not accessible in a number of ways including missing text alternatives and missing document structure.",
+      "View the accessible document policy of the organisation that published the document to report any problems or request documents in an alternative format. If more than one organisation is listed, view the accessible document policy of the first.",
+      "Content that’s not within the scope of the accessibility regulations",
+      "The accessibility regulations do not require us to fix PDFs or other documents published before 23 September 2018 if they’re not essential to providing our services."
+    ],
+    "dates": [
+      "23 September 2018",
+      "23 September 2019",
+      "29 January 2026"
+    ],
+    "looksLikeStatement": true
+  }
+}

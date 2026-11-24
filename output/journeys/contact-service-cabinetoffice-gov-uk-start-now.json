@@ -1,0 +1,16 @@
+{
+  "id": "contact-service-cabinetoffice-gov-uk-start-now",
+  "name": "https://contact.service.cabinetoffice.gov.uk/start-now",
+  "startUrl": "https://contact.service.cabinetoffice.gov.uk/start-now",
+  "mode": "observe",
+  "startedAt": "2026-11-24T12:00:01.337Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "blocked-navigation: unapproved-write",
+  "needsReview": true,
+  "budget": {
+    "pages": 0,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T12:00:03.289Z"
+}

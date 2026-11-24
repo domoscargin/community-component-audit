@@ -1,0 +1,16 @@
+{
+  "id": "create-energy-label-service-gov-uk",
+  "name": "https://create-energy-label.service.gov.uk/",
+  "startUrl": "https://create-energy-label.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:50:45.609Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "blocked-navigation: insecure-or-unsupported-scheme",
+  "needsReview": true,
+  "budget": {
+    "pages": 0,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:50:46.366Z"
+}

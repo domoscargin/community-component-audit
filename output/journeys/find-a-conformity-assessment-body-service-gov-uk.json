@@ -1,0 +1,911 @@
+{
+  "id": "find-a-conformity-assessment-body-service-gov-uk",
+  "name": "https://find-a-conformity-assessment-body.service.gov.uk/",
+  "startUrl": "https://find-a-conformity-assessment-body.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:50:46.374Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://find-a-conformity-assessment-body.service.gov.uk/",
+      "title": "Search - UK Market Conformity Assessment Bodies",
+      "h1": "Find a UK Market Conformity Assessment Body",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "checkbox",
+          "name": "checkboxes",
+          "status": "covered",
+          "classes": [
+            "govuk-checkboxes"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "detail",
+          "name": "details",
+          "status": "covered",
+          "classes": [
+            "govuk-details"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "error-message",
+          "name": "error-message",
+          "status": "covered",
+          "classes": [
+            "feedback-form-error-message"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "error-summary",
+          "name": "error-summary",
+          "status": "covered",
+          "classes": [
+            "govuk-error-summary"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "feedback-form",
+          "name": "feedback-form",
+          "status": "gap",
+          "classes": [
+            "feedback-form-container",
+            "feedback-form-details",
+            "feedback-form-error-heading",
+            "feedback-form-error-message",
+            "feedback-form-errors-container",
+            "feedback-form-submit-again-button"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "partial"
+        },
+        {
+          "key": "fieldset",
+          "name": "fieldset",
+          "status": "covered",
+          "classes": [
+            "govuk-fieldset"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "filter",
+          "name": "filter",
+          "status": "gap",
+          "classes": [
+            "search-filter-button-wrapper",
+            "search-filter-container",
+            "search-filter-header",
+            "search-filter-keywords",
+            "search-filter-keywords-input-container",
+            "search-filter-option",
+            "search-filter-option-item",
+            "search-filter-option-item-label",
+            "search-filter-option-list",
+            "search-filter-options"
+          ],
+          "probes": [],
+          "count": 106,
+          "confidence": "partial"
+        },
+        {
+          "key": "filter-option",
+          "name": "filter-option",
+          "status": "gap",
+          "classes": [
+            "search-filter-option",
+            "search-filter-option-item",
+            "search-filter-option-item-label",
+            "search-filter-option-list",
+            "search-filter-options",
+            "search-form-filter-option"
+          ],
+          "probes": [],
+          "count": 146,
+          "confidence": "partial"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 22,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "hint",
+          "name": "hint",
+          "status": "covered",
+          "classes": [
+            "govuk-hint"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "homepage",
+          "name": "homepage",
+          "status": "gap",
+          "classes": [
+            "homepage"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "item-link",
+          "name": "item-link",
+          "status": "gap",
+          "classes": [
+            "search-result-list-item-link"
+          ],
+          "probes": [],
+          "count": 20,
+          "confidence": "partial"
+        },
+        {
+          "key": "keyword",
+          "name": "keywords",
+          "status": "gap",
+          "classes": [
+            "keywords"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "link-item",
+          "name": "link-item",
+          "status": "gap",
+          "classes": [
+            "feed-link-item",
+            "pagination-link-item"
+          ],
+          "probes": [],
+          "count": 28,
+          "confidence": "partial"
+        },
+        {
+          "key": "list-item",
+          "name": "list-item",
+          "status": "gap",
+          "classes": [
+            "search-result-list-item",
+            "search-result-list-item-arrow",
+            "search-result-list-item-detail",
+            "search-result-list-item-details",
+            "search-result-list-item-link"
+          ],
+          "probes": [],
+          "count": 200,
+          "confidence": "partial"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "page-heading",
+          "name": "page-heading",
+          "status": "gap",
+          "classes": [
+            "search-page-title"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "popup",
+          "name": "popup",
+          "status": "gap",
+          "classes": [
+            "popup"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "search",
+          "name": "search",
+          "status": "gap",
+          "classes": [
+            "search-box",
+            "search-form-filter-option"
+          ],
+          "probes": [],
+          "count": 46,
+          "confidence": "name"
+        },
+        {
+          "key": "search-button",
+          "name": "search-button",
+          "status": "gap",
+          "classes": [
+            "clear-search-button"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "search-result",
+          "name": "search-result",
+          "status": "gap",
+          "classes": [
+            "search-result-list-item",
+            "search-result-list-item-arrow",
+            "search-result-list-item-detail",
+            "search-result-list-item-details",
+            "search-result-list-item-link",
+            "search-result-mobile-hidden",
+            "search-results",
+            "search-results-clear-link-container",
+            "search-results-filter-toggle",
+            "search-results-filters-link-container",
+            "search-results-form",
+            "search-results-form-column",
+            "search-results-list",
+            "search-results-list-column",
+            "search-results-list-container",
+            "search-results-list-toggle",
+            "search-results-mobile-filters",
+            "search-results-pagination-container",
+            "search-results-sort-container",
+            "skip-to-search-results-anchor"
+          ],
+          "probes": [],
+          "count": 217,
+          "confidence": "name"
+        },
+        {
+          "key": "send-an-email",
+          "name": "send-an-email",
+          "status": "gap",
+          "classes": [
+            "email"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 20,
+          "confidence": "class"
+        },
+        {
+          "key": "share-link",
+          "name": "share-links",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "share-link"
+          ],
+          "count": 2,
+          "confidence": "probe"
+        },
+        {
+          "key": "sign-in",
+          "name": "sign-in",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "sign-in-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "text-input",
+          "name": "text-input",
+          "status": "covered",
+          "classes": [
+            "govuk-input"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "textarea",
+          "name": "textarea",
+          "status": "covered",
+          "classes": [
+            "govuk-textarea"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-hp",
+          "count": 1
+        },
+        {
+          "className": "app-no-display",
+          "count": 2
+        },
+        {
+          "className": "govuk-body",
+          "count": 5
+        },
+        {
+          "className": "govuk-body-xs",
+          "count": 2
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 2
+        },
+        {
+          "className": "govuk-form-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-one-third",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 4
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 22
+        },
+        {
+          "className": "govuk-heading-s",
+          "count": 6
+        },
+        {
+          "className": "govuk-js-service-navigation-toggle",
+          "count": 1
+        },
+        {
+          "className": "govuk-label-wrapper",
+          "count": 3
+        },
+        {
+          "className": "govuk-link",
+          "count": 109
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 29
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 6
+        }
+      ],
+      "discovery": {
+        "svg": 19
+      },
+      "html": "pages/find-a-conformity-assessment-body-service-gov-uk/01.html",
+      "screenshot": "screenshots/find-a-conformity-assessment-body-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://find-a-conformity-assessment-body.service.gov.uk/accessibility-statement",
+      "title": "Accessibility Statement - UK Market Conformity Assessment Bodies",
+      "h1": "Accessibility statement for UK Market Conformity Assessment Bodies service",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "detail",
+          "name": "details",
+          "status": "covered",
+          "classes": [
+            "govuk-details"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "error-message",
+          "name": "error-message",
+          "status": "covered",
+          "classes": [
+            "feedback-form-error-message"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "error-summary",
+          "name": "error-summary",
+          "status": "covered",
+          "classes": [
+            "govuk-error-summary"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "feedback-form",
+          "name": "feedback-form",
+          "status": "gap",
+          "classes": [
+            "feedback-form-container",
+            "feedback-form-details",
+            "feedback-form-error-heading",
+            "feedback-form-error-message",
+            "feedback-form-errors-container",
+            "feedback-form-submit-again-button"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "partial"
+        },
+        {
+          "key": "fieldset",
+          "name": "fieldset",
+          "status": "covered",
+          "classes": [
+            "govuk-fieldset"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 22,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "hint",
+          "name": "hint",
+          "status": "covered",
+          "classes": [
+            "govuk-hint"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "homepage",
+          "name": "homepage",
+          "status": "gap",
+          "classes": [
+            "homepage"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "send-an-email",
+          "name": "send-an-email",
+          "status": "gap",
+          "classes": [
+            "email"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 19,
+          "confidence": "class"
+        },
+        {
+          "key": "sign-in",
+          "name": "sign-in",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "sign-in-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "text-input",
+          "name": "text-input",
+          "status": "covered",
+          "classes": [
+            "govuk-input"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "textarea",
+          "name": "textarea",
+          "status": "covered",
+          "classes": [
+            "govuk-textarea"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-hp",
+          "count": 1
+        },
+        {
+          "className": "app-no-display",
+          "count": 2
+        },
+        {
+          "className": "govuk-body",
+          "count": 22
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 2
+        },
+        {
+          "className": "govuk-form-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 12
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 12
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 13
+        },
+        {
+          "className": "govuk-js-service-navigation-toggle",
+          "count": 1
+        },
+        {
+          "className": "govuk-label-wrapper",
+          "count": 2
+        },
+        {
+          "className": "govuk-link",
+          "count": 10
+        },
+        {
+          "className": "govuk-list",
+          "count": 4
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 3
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 6
+        }
+      ],
+      "discovery": {
+        "svg": 3
+      },
+      "html": "pages/find-a-conformity-assessment-body-service-gov-uk/02.html",
+      "screenshot": "screenshots/find-a-conformity-assessment-body-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "observe-only",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:50:50.664Z",
+  "accessibilityStatement": {
+    "url": "https://find-a-conformity-assessment-body.service.gov.uk/accessibility-statement",
+    "page": 2,
+    "compliance": "partially",
+    "criteria": [
+      "1.3.1",
+      "2.4.3",
+      "4.1.3"
+    ],
+    "problems": [
+      "The content listed below is non-accessible for the following reasons.",
+      "Non-compliance with the accessibility regulations",
+      "Selecting options alter the focus order and focus jumps to the top of the page when an option is selected. This fails WCAG 2.2 success criterion 2.4.3 (Focus Order).",
+      "Status Messages for various user actions are missing. This fails WCAG 2.2 success criterion 4.1.3 (Status Messages).",
+      "Collapsed form options, hidden links and unnecessary sorting details are read along with no information on sorted data values. This fails WCAG 2.2 success criterion 1.3.1 (Info and Relationships).",
+      "Disproportionate burden",
+      "Not applicable.",
+      "Content that’s not within the scope of the accessibility regulations",
+      "The UKMCAB service allows the UK Accreditation Service (UKAS) and other governmental departments to upload documents they provided to share information regarding Conformity Assessment Bodies (CAB's). The third party content is neither funded nor developed by OPSS and it is not under its control. As such it is exempt under section 4(2)(e) of the accessibility regulations."
+    ],
+    "dates": [],
+    "looksLikeStatement": true
+  }
+}

@@ -1,0 +1,502 @@
+{
+  "id": "civilservice-blog-gov-uk",
+  "name": "https://civilservice.blog.gov.uk/",
+  "startUrl": "https://civilservice.blog.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T12:00:30.665Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://civilservice.blog.gov.uk/",
+      "title": "Civil Service – The Civil Service does the practical and administrative work of government. More than half of all civil servants provide services direct to the public.",
+      "h1": "Your choice regarding cookies on this site",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "blog",
+          "name": "blog",
+          "status": "gap",
+          "classes": [
+            "blog"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "error-message",
+          "name": "error-message",
+          "status": "covered",
+          "classes": [
+            "app-error"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 23,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header",
+            "header"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "icon-button",
+          "name": "icon-button",
+          "status": "gap",
+          "classes": [
+            "icons-buttons"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "image",
+          "name": "image",
+          "status": "gap",
+          "classes": [
+            "image"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "logo",
+          "name": "logo",
+          "status": "gap",
+          "classes": [
+            "logo"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "menu",
+          "name": "menu",
+          "status": "gap",
+          "classes": [
+            "menu"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "menu-item",
+          "name": "menu-item",
+          "status": "gap",
+          "classes": [
+            "menu-item"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "name"
+        },
+        {
+          "key": "pagination",
+          "name": "pagination",
+          "status": "covered",
+          "classes": [
+            "pagination"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "search",
+          "name": "search",
+          "status": "gap",
+          "classes": [
+            "search-input-wrapper"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "send-an-email",
+          "name": "send-an-email",
+          "status": "gap",
+          "classes": [
+            "email"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "sidebar",
+          "name": "sidebar",
+          "status": "gap",
+          "classes": [
+            "sidebar"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "url",
+          "name": "url",
+          "status": "gap",
+          "classes": [
+            "url"
+          ],
+          "probes": [],
+          "count": 10,
+          "confidence": "name"
+        },
+        {
+          "key": "widget",
+          "name": "widgets",
+          "status": "gap",
+          "classes": [
+            "widget"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body-s",
+          "count": 20
+        },
+        {
+          "className": "govuk-clearfix",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-js",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-full",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-one-third",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 13
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 12
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 47
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 3
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "dialog": 1,
+          "search": 1
+        },
+        "svg": 5
+      },
+      "html": "pages/civilservice-blog-gov-uk/01.html",
+      "screenshot": "screenshots/civilservice-blog-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://www.blog.gov.uk/accessibility-statement/",
+      "title": "Accessibility statement – GOV.UK blogs",
+      "h1": "Your choice regarding cookies on this site",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "error-message",
+          "name": "error-message",
+          "status": "covered",
+          "classes": [
+            "app-error"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 23,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header",
+            "header"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "logo",
+          "name": "logo",
+          "status": "gap",
+          "classes": [
+            "logo"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "organisation-logo",
+          "name": "organisation-logo",
+          "status": "gap",
+          "classes": [
+            "gem-c-organisation-logo"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "page-component",
+          "name": "page-components",
+          "status": "gap",
+          "classes": [
+            "page"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-js",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-full",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 2
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 2
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 3
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "dialog": 1
+        },
+        "svg": 5
+      },
+      "html": "pages/civilservice-blog-gov-uk/02.html",
+      "screenshot": "screenshots/civilservice-blog-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T12:00:39.723Z",
+  "accessibilityStatement": {
+    "url": "https://www.blog.gov.uk/accessibility-statement/",
+    "page": 2,
+    "compliance": "partially",
+    "criteria": [
+      "1.4.11",
+      "1.4.13",
+      "2.4.2",
+      "4.1.2"
+    ],
+    "problems": [
+      "We’re always looking to improve the accessibility of this website. If you find any problems that are not listed on this page or think we’re not meeting accessibility requirements, please contact us by doing the following:",
+      "Contact GOV.UK.",
+      "Add the web address (URL) of the page the content’s on or choose the whole site.",
+      "Let us know your issue.",
+      "Enter your name and email address if you want a response, or leave this blank if you want to remain anonymous.",
+      "If you request a response, we'll aim to reply within 2 working days.",
+      "The content listed below is non-accessible for the following reasons.",
+      "Non-compliance with the accessibility regulations",
+      "The video controls do not have enough contrast. This fails WCAG 2.1 AA success criterion 1.4.11 (non-text contrast). This is an issue with the YouTube video player and not within the control of GDS. We will continue to look for a more compliant player.",
+      "Some video controls have a tooltip which does not stay open when moving the cursor to them. This fails WCAG 2.1 AA success criterion 1.4.13 (content on hover or focus). This is an issue with the YouTube video player and not within the control of GDS. We will continue to look for a more compliant player.",
+      "The page titles do not specifically refer to blogs. This fails WCAG 2.1 AA success criterion 2.4.2 (page titles). We are working on fixing this issue."
+    ],
+    "dates": [
+      "23 September 2018",
+      "6 April 2022"
+    ],
+    "looksLikeStatement": true
+  }
+}

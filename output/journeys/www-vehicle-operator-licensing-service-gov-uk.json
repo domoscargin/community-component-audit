@@ -1,0 +1,30 @@
+{
+  "id": "www-vehicle-operator-licensing-service-gov-uk",
+  "name": "https://www.vehicle-operator-licensing.service.gov.uk/",
+  "startUrl": "https://www.vehicle-operator-licensing.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:38:32.035Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.vehicle-operator-licensing.service.gov.uk/",
+      "title": "",
+      "h1": "Pardon Our Interruption",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [],
+      "unmatched": [],
+      "discovery": {},
+      "html": "pages/www-vehicle-operator-licensing-service-gov-uk/01.html",
+      "screenshot": "screenshots/www-vehicle-operator-licensing-service-gov-uk/01.png"
+    }
+  ],
+  "stopReason": "bot-protection",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:38:33.818Z"
+}

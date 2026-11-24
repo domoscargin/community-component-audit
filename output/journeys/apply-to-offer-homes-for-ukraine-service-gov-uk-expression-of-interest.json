@@ -1,0 +1,16 @@
+{
+  "id": "apply-to-offer-homes-for-ukraine-service-gov-uk-expression-of-interest",
+  "name": "https://apply-to-offer-homes-for-ukraine.service.gov.uk/expression-of-interest/",
+  "startUrl": "https://apply-to-offer-homes-for-ukraine.service.gov.uk/expression-of-interest/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:49:08.778Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "blocked-navigation: navigation-off-host",
+  "needsReview": true,
+  "budget": {
+    "pages": 0,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:49:09.731Z"
+}

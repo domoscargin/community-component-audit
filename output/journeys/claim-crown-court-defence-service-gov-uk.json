@@ -1,0 +1,12 @@
+{
+  "id": "claim-crown-court-defence-service-gov-uk",
+  "name": "https://claim-crown-court-defence.service.gov.uk/",
+  "startUrl": "https://claim-crown-court-defence.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:49:45.184Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-disallowed",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:49:45.379Z"
+}

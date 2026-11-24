@@ -1,0 +1,609 @@
+{
+  "id": "design-system-service-gov-uk",
+  "name": "https://design-system.service.gov.uk/",
+  "startUrl": "https://design-system.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:51:14.099Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://design-system.service.gov.uk/",
+      "title": "Home – GOV.UK Design System",
+      "h1": "Design your service using GOV.UK styles, components and patterns",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 2,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner",
+            "js-cookie-banner-accept",
+            "js-cookie-banner-hide",
+            "js-cookie-banner-reject"
+          ],
+          "probes": [],
+          "count": 12,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 22,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "hero",
+          "name": "hero",
+          "status": "gap",
+          "classes": [
+            "app-masthead"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "name"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "mobile-navigation",
+          "name": "mobile-navigation",
+          "status": "gap",
+          "classes": [
+            "app-mobile-navigation-section"
+          ],
+          "probes": [],
+          "count": 155,
+          "confidence": "partial"
+        },
+        {
+          "key": "search",
+          "name": "search",
+          "status": "gap",
+          "classes": [
+            "app-site-search"
+          ],
+          "probes": [],
+          "count": 9,
+          "confidence": "name"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "app-navigation",
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 127,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "support",
+          "name": "support",
+          "status": "gap",
+          "classes": [
+            "support"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "what-new",
+          "name": "whats-new",
+          "status": "gap",
+          "classes": [
+            "app-whats-new",
+            "whats-new"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "width-container",
+          "name": "width-container",
+          "status": "gap",
+          "classes": [
+            "app-width-container"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-footer",
+          "count": 1
+        },
+        {
+          "className": "app-header-container",
+          "count": 1
+        },
+        {
+          "className": "app-header-logo",
+          "count": 1
+        },
+        {
+          "className": "app-mobile-navigation-section",
+          "count": 161
+        },
+        {
+          "className": "app-prose-scope",
+          "count": 1
+        },
+        {
+          "className": "app-search",
+          "count": 1
+        },
+        {
+          "className": "app-service-navigation",
+          "count": 2
+        },
+        {
+          "className": "app-surface",
+          "count": 1
+        },
+        {
+          "className": "govuk-body",
+          "count": 22
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-one-third-from-desktop",
+          "count": 4
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 3
+        },
+        {
+          "className": "govuk-grid-column-two-thirds-from-desktop",
+          "count": 7
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 11
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 10
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-js-service-navigation-toggle",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 20
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 4
+        },
+        {
+          "className": "govuk-section-break",
+          "count": 17
+        },
+        {
+          "className": "govuk-template",
+          "count": 4
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 5
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "combobox": 1,
+          "listbox": 1,
+          "status": 2,
+          "alert": 2
+        },
+        "svg": 4
+      },
+      "html": "pages/design-system-service-gov-uk/01.html",
+      "screenshot": "screenshots/design-system-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://design-system.service.gov.uk/accessibility-statement/",
+      "title": "Accessibility statement – GOV.UK Design System",
+      "h1": "Accessibility statement",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [
+            "accessibility-statement",
+            "preparation-of-this-accessibility-statement"
+          ],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 4,
+          "confidence": "name"
+        },
+        {
+          "key": "breadcrumb",
+          "name": "breadcrumbs",
+          "status": "covered",
+          "classes": [
+            "govuk-breadcrumbs"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner",
+            "js-cookie-banner-accept",
+            "js-cookie-banner-hide",
+            "js-cookie-banner-reject"
+          ],
+          "probes": [],
+          "count": 12,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 22,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "main-wrapper",
+          "name": "main-wrapper",
+          "status": "gap",
+          "classes": [
+            "app-main-wrapper"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "mobile-navigation",
+          "name": "mobile-navigation",
+          "status": "gap",
+          "classes": [
+            "app-mobile-navigation-section"
+          ],
+          "probes": [],
+          "count": 155,
+          "confidence": "partial"
+        },
+        {
+          "key": "search",
+          "name": "search",
+          "status": "gap",
+          "classes": [
+            "app-site-search"
+          ],
+          "probes": [],
+          "count": 9,
+          "confidence": "name"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "app-navigation",
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 127,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "width-container",
+          "name": "width-container",
+          "status": "gap",
+          "classes": [
+            "app-width-container"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-breadcrumbs",
+          "count": 1
+        },
+        {
+          "className": "app-container-wrapper",
+          "count": 1
+        },
+        {
+          "className": "app-footer",
+          "count": 1
+        },
+        {
+          "className": "app-header-container",
+          "count": 1
+        },
+        {
+          "className": "app-header-logo",
+          "count": 1
+        },
+        {
+          "className": "app-mobile-navigation-section",
+          "count": 161
+        },
+        {
+          "className": "app-prose-scope",
+          "count": 1
+        },
+        {
+          "className": "app-search",
+          "count": 1
+        },
+        {
+          "className": "app-service-navigation",
+          "count": 2
+        },
+        {
+          "className": "govuk-body",
+          "count": 4
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-design-system-website",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 4
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-js-service-navigation-toggle",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 4
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 4
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 6
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "combobox": 1,
+          "listbox": 1,
+          "status": 2,
+          "alert": 2
+        },
+        "svg": 3
+      },
+      "html": "pages/design-system-service-gov-uk/02.html",
+      "screenshot": "screenshots/design-system-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:51:17.600Z",
+  "accessibilityStatement": {
+    "url": "https://design-system.service.gov.uk/accessibility-statement/",
+    "page": 2,
+    "compliance": "not",
+    "criteria": [],
+    "problems": [
+      "In this section, the team lists non-accessible content that has been reported, verified and tracked in the following repositories:",
+      "GOV.UK Design System GitHub repository",
+      "GOV.UK Frontend Documentation Github repository",
+      "GOV.UK Frontend GitHub repository",
+      "The team documents WCAG 2.2 A and AA failures in two repositories under the ‘accessibility regulations failure’ issue label:",
+      "GOV.UK Design System website label for accessibility regulations failures",
+      "GOV.UK Frontend codebase label for accessibility regulations failures",
+      "Non-compliance with the accessibility regulations",
+      "There is currently no known non-compliant content in the GOV.UK Design System website, GOV.UK Frontend Documentation website or the GOV.UK Frontend codebase.",
+      "Disproportionate burden",
+      "The team does not currently make any claims of disproportionate burden for any of our products.",
+      "Content not within the scope of the accessibility regulations",
+      "The accessibility regulations apply to all portions of the GOV.UK Design System website, GOV.UK Frontend Documentation website and GOV.UK Frontend codebase.",
+      "The team does not have any content within these products outside the scope of the accessibility regulations.",
+      "Other identified and tracked accessibility concerns",
+      "In addition to non-compliant content, the team also tracks additional concerns about accessibility which:",
+      "show strong evidence of being accessibility barriers",
+      "do not constitute a failure in any WCAG 2.2 Level AA criteria",
+      "are not classified as non-compliance with the accessibility regulations",
+      "are determined as worth featuring in this accessibility statement",
+      "The team documents these additional concerns in two repositories under the ‘accessibility concern’ issue label:",
+      "GOV.UK Design System website label for accessibility concerns",
+      "GOV.UK Frontend codebase label for accessibility concerns",
+      "For the GOV.UK Design System website and the GOV.UK Frontend Documentation website, the team does not currently know of any additional accessibility concerns to add to this statement.",
+      "Additional accessibility concerns from the GOV.UK Frontend codebase include:",
+      "The details component does not work well with Dragon and older versions of VoiceOver. This is not an issue with our details component, but is a known issue with the assistive technology and the <details> HTML element. Track our progress on the GitHub issue: ‘Details component does not work well with Dragon and VoiceOver’.",
+      "A bug within Dragon means no action is taken when trying to activate the file upload component through the command ‘click choose file’ or ‘click button’. This is a usability issue originating from the assistive technology. The team has created a custom file upload component that fixes this. This component is currently behind a feature flag which needs to be used in order to get the improvements. T"
+    ],
+    "dates": [
+      "23 October 2019",
+      "18 December 2024"
+    ],
+    "looksLikeStatement": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "report-dead-wild-birds-service-gov-uk-anon-services-defra-report-a-dead-bird-3-master-v3-nfcd-gglt-6rc9-continue-or-delete",
+  "name": "https://report-dead-wild-birds.service.gov.uk/anon/services/defra/report-a-dead-bird-3-master-v3/NFCD-GGLT-6RC9/continue-or-delete",
+  "startUrl": "https://report-dead-wild-birds.service.gov.uk/anon/services/defra/report-a-dead-bird-3-master-v3/NFCD-GGLT-6RC9/continue-or-delete",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:45:45.201Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-unavailable: robots.txt returned 403",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:45:46.031Z"
+}

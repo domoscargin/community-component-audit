@@ -1,0 +1,16 @@
+{
+  "id": "certifier-apply-export-health-certificate-service-gov-uk",
+  "name": "https://certifier.apply-export-health-certificate.service.gov.uk/",
+  "startUrl": "https://certifier.apply-export-health-certificate.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:44:23.062Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "login",
+  "needsReview": false,
+  "budget": {
+    "pages": 0,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:44:23.611Z"
+}

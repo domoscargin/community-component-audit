@@ -1,0 +1,94 @@
+{
+  "id": "judicial-reviews-app-apps-live-cloud-platform-service-justice-gov-uk",
+  "name": "https://judicial-reviews-app.apps.live.cloud-platform.service.justice.gov.uk/",
+  "startUrl": "https://judicial-reviews-app.apps.live.cloud-platform.service.justice.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T12:00:03.330Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://judicial-reviews-app.apps.live.cloud-platform.service.justice.gov.uk/",
+      "title": "Judicial Review Interactive Data Tool",
+      "h1": "",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "loading-spinner",
+          "name": "loading-spinner",
+          "status": "gap",
+          "classes": [
+            "spinner"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "name"
+        },
+        {
+          "key": "nav",
+          "name": "nav",
+          "status": "gap",
+          "classes": [
+            "nav"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "radio",
+          "name": "radios",
+          "status": "covered",
+          "classes": [
+            "radio"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "row",
+          "name": "row",
+          "status": "gap",
+          "classes": [
+            "row"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "topic",
+          "name": "topics",
+          "status": "gap",
+          "classes": [
+            "topic"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [],
+      "discovery": {
+        "roles": {
+          "tablist": 1,
+          "tab": 5,
+          "tabpanel": 5,
+          "combobox": 4,
+          "listbox": 4
+        }
+      },
+      "html": "pages/judicial-reviews-app-apps-live-cloud-platform-service-justice-gov-uk/01.html",
+      "screenshot": "screenshots/judicial-reviews-app-apps-live-cloud-platform-service-justice-gov-uk/01.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T12:00:05.295Z"
+}

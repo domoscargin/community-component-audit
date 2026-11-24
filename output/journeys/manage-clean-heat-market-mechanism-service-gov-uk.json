@@ -1,0 +1,47 @@
+{
+  "id": "manage-clean-heat-market-mechanism-service-gov-uk",
+  "name": "https://manage-clean-heat-market-mechanism.service.gov.uk/",
+  "startUrl": "https://manage-clean-heat-market-mechanism.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:56:35.043Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://manage-clean-heat-market-mechanism.service.gov.uk/",
+      "title": "[M-CHMM]",
+      "h1": "",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [],
+      "unmatched": [
+        {
+          "className": "app-root",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        }
+      ],
+      "discovery": {
+        "customElements": {
+          "app-root": 1
+        }
+      },
+      "html": "pages/manage-clean-heat-market-mechanism-service-gov-uk/01.html",
+      "screenshot": "screenshots/manage-clean-heat-market-mechanism-service-gov-uk/01.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:56:36.835Z"
+}

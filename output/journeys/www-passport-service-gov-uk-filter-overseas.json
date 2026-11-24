@@ -1,0 +1,16 @@
+{
+  "id": "www-passport-service-gov-uk-filter-overseas",
+  "name": "https://www.passport.service.gov.uk/filter/overseas",
+  "startUrl": "https://www.passport.service.gov.uk/filter/overseas",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:59:13.930Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "blocked-navigation: navigation-off-host",
+  "needsReview": true,
+  "budget": {
+    "pages": 0,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:59:14.791Z"
+}

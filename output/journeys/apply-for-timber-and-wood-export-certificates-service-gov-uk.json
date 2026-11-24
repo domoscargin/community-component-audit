@@ -1,0 +1,361 @@
+{
+  "id": "apply-for-timber-and-wood-export-certificates-service-gov-uk",
+  "name": "https://apply-for-timber-and-wood-export-certificates.service.gov.uk/",
+  "startUrl": "https://apply-for-timber-and-wood-export-certificates.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:55:52.291Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://apply-for-timber-and-wood-export-certificates.service.gov.uk/",
+      "title": "Home page - Apply for timber and wood export certificates - GOV.UK",
+      "h1": "Apply for timber and wood export certificates service",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 15,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 9,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "sign-in",
+          "name": "sign-in",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "sign-in-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 7
+        },
+        {
+          "className": "govuk-grid-column-full",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 2
+        },
+        {
+          "className": "govuk-list",
+          "count": 4
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 2
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 3
+        }
+      ],
+      "discovery": {
+        "svg": 3
+      },
+      "html": "pages/apply-for-timber-and-wood-export-certificates-service-gov-uk/01.html",
+      "screenshot": "screenshots/apply-for-timber-and-wood-export-certificates-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://apply-for-timber-and-wood-export-certificates.service.gov.uk/Home/Accessibility",
+      "title": "Accessibility statement for - Apply for timber and wood export certificates - GOV.UK",
+      "h1": "Accessibility statement for",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "back-link",
+          "name": "back-link",
+          "status": "covered",
+          "classes": [
+            "govuk-back-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 15,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 9,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 30
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 9
+        },
+        {
+          "className": "govuk-heading-s",
+          "count": 3
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 5
+        },
+        {
+          "className": "govuk-list",
+          "count": 6
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 2
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 3
+        }
+      ],
+      "discovery": {
+        "svg": 2
+      },
+      "html": "pages/apply-for-timber-and-wood-export-certificates-service-gov-uk/02.html",
+      "screenshot": "screenshots/apply-for-timber-and-wood-export-certificates-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:55:53.982Z",
+  "accessibilityStatement": {
+    "url": "https://apply-for-timber-and-wood-export-certificates.service.gov.uk/Home/Accessibility",
+    "page": 2,
+    "compliance": "partially",
+    "criteria": [
+      "1.1.1",
+      "1.3.2",
+      "1.4.10",
+      "2.4.1",
+      "2.4.2",
+      "2.4.6",
+      "3.1.1"
+    ],
+    "problems": [
+      "We're always looking to improve the accessibility of this website. If you find any problems not listed on this page or think we're not meeting accessibility requirements, contact us by emailing plant.health@forestrycommission.gov.uk",
+      "The content listed below is non-accessible for the following reasons.",
+      "Non-compliance with the accessibility regulations",
+      "Images within PDFs may not contain alternative text. This fails WCAG 2.1 success criterion 1.1.1. Non-text Content (A). People who are blind or have visual disabilities may not be able to perceive the content.",
+      "The reading order present within the PDFs may not be correct and may not reflect the visual presentation. This fails WCAG 2.1 AA success criterion 1.3.2 Meaningful Sequence (A). People who are blind or visually impaired may not be able to understand the organisation of the content available. People using only keyboards to navigate the content may not be able to access the information that they req",
+      "Within the service, when zoomed in, or at smaller viewports, the content does not reflow into a single column and as a result, there may be the presence of both vertical and horizontal scrolling. This issue may also be present within PDF documents. This fails WCAG 2.1 AA success criterion 1.4.10 Reflow (AA). People with low vision who need enlarged text will have to scroll to see the whole page or",
+      "There are no bypass blocks to skip recurring content. This fails WCAG 2.1 success criterion 2.4.1 Bypass Blocks (A). People may not be able to reach the main content of the service quickly and the lack of bypass blocks may mean numerous keystrokes (or similar actions) to navigate past repeating content, or having to hear the same content, on every page throughout the service.",
+      "The pages within our PDFs may not be tagged correctly. This fails WCAG 2.1 AA success criterion 2.4.2. Page Titled (A). People may not be able to quickly and easily identify whether the information contained in the webpage is relevant to their needs.",
+      "The PDFs may contain incorrect headings. This fails WCAG 2.1 AA success criterion 2.4.6. Headings and Labels (AA). People with disabilities who may want to scan the document for information may not be able to perceive the content contained in the document and whether it is relevant to them due to the lack of meaningful headings or labels.",
+      "The language of the PDF documents may not have been set correctly. This fails WCAG 2.1 AA success criterion 3.1.1. Language of Page (A). By not setting the language, assistive technology may be not be able to accurately convey the information to users."
+    ],
+    "dates": [
+      "23 September 2018"
+    ],
+    "looksLikeStatement": true
+  }
+}

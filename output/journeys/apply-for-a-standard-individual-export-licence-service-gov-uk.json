@@ -1,0 +1,444 @@
+{
+  "id": "apply-for-a-standard-individual-export-licence-service-gov-uk",
+  "name": "https://apply-for-a-standard-individual-export-licence.service.gov.uk/",
+  "startUrl": "https://apply-for-a-standard-individual-export-licence.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:48:29.664Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://apply-for-a-standard-individual-export-licence.service.gov.uk/",
+      "title": "Apply to export controlled goods - GOV.UK",
+      "h1": "Apply to export controlled goods",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "breadcrumb",
+          "name": "breadcrumbs",
+          "status": "covered",
+          "classes": [
+            "govuk-breadcrumbs"
+          ],
+          "probes": [],
+          "count": 9,
+          "confidence": "class"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "app-cookie-banner",
+            "cookie-banner"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "name"
+        },
+        {
+          "key": "export-button",
+          "name": "export-button",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "export-button"
+          ],
+          "count": 3,
+          "confidence": "probe"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 17,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "sign-in",
+          "name": "sign-in",
+          "status": "gap",
+          "classes": [
+            "button-sign-in"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 5
+        },
+        {
+          "className": "govuk-grid-column-full",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-one-third",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 3
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 9
+        },
+        {
+          "className": "govuk-list",
+          "count": 2
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 5
+        }
+      ],
+      "discovery": {
+        "iframes": [
+          "www.googletagmanager.com"
+        ],
+        "svg": 3
+      },
+      "html": "pages/apply-for-a-standard-individual-export-licence-service-gov-uk/01.html",
+      "screenshot": "screenshots/apply-for-a-standard-individual-export-licence-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://apply-for-a-standard-individual-export-licence.service.gov.uk/accessibility-statement/",
+      "title": "Accessibility statement - LITE - GOV.UK",
+      "h1": "Accessibility statement",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "back-link",
+          "name": "back-link",
+          "status": "covered",
+          "classes": [
+            "govuk-back-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "app-cookie-banner",
+            "cookie-banner"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "name"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 17,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 9,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 19
+        },
+        {
+          "className": "govuk-grid-column-full",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 3
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 11
+        },
+        {
+          "className": "govuk-heading-s",
+          "count": 2
+        },
+        {
+          "className": "govuk-link",
+          "count": 17
+        },
+        {
+          "className": "govuk-list",
+          "count": 8
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 2
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 6
+        }
+      ],
+      "discovery": {
+        "iframes": [
+          "www.googletagmanager.com"
+        ],
+        "svg": 2
+      },
+      "html": "pages/apply-for-a-standard-individual-export-licence-service-gov-uk/02.html",
+      "screenshot": "screenshots/apply-for-a-standard-individual-export-licence-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:48:32.587Z",
+  "accessibilityStatement": {
+    "url": "https://apply-for-a-standard-individual-export-licence.service.gov.uk/accessibility-statement/",
+    "page": 2,
+    "compliance": "partially",
+    "criteria": [
+      "1.3.5",
+      "1.4.11",
+      "2.4.2",
+      "2.4.4",
+      "2.4.6",
+      "2.4.7",
+      "3.3.2",
+      "3.3.7",
+      "4.1.2"
+    ],
+    "problems": [
+      "The content listed below is non-accessible for the following reasons.",
+      "Non-compliance with accessibility regulations",
+      "Level A",
+      "Individual pages of the service do not have titles that describe the topic or purpose of the page. This fails WCAG 2.2 success criterion 2.4.2 (Page Titled).",
+      "Some headings and questions throughout the service have unclear or incorrect labels that do not relate to the text on the screen. This fails WCAG success criterion 4.1.2 (Name, Role, Value).",
+      "Some tables for checking answers contain several 'change' links which all have the same visually hidden text of 'name'. This fails WCAG 2.2 success criterion 2.4.4 (Link Purpose (In Context)).",
+      "When users try to return to edit a question they already answered, the information they already entered no longer shows. This fails WCAG success criterion 3.3.7 (Redundant Entry).",
+      "At the end of the application there is a star rating component which is not accessible to all users. The stars do not have visible labels or instructions. This fails WCAG success criterion 3.3.2 (Labels or Instructions).",
+      "The 'Product list' page has a table with an empty invisible column that screen readers announce as 'blank'. This fails WCAG success criterion 4.1.2 (Name, Role, Value).",
+      "Level AA",
+      "Summary tables contain 'change' buttons for going back and changing answers. The buttons aren't clearly labelled to show which questions they relate to. This fails WCAG success criterion 2.4.6 (Headings and Labels).",
+      "Users cannot choose to autocomplete their name by using saved data. This fails WCAG success criterion 1.3.5 (Identify Input Purpose).",
+      "There is a progress bar at the top of certain pages which does not have enough colour contrast for low vision users. This fails WCAG success criterion 1.4.11 (Non-text Contrast).",
+      "The star rating component at the end of the service does not have a visible focus indicator for keyboard users. This fails WCAG success criterion 2.4.7 (Focus Visible)."
+    ],
+    "dates": [
+      "2 February 2024",
+      "25 March 2026",
+      "31 May 2024"
+    ],
+    "looksLikeStatement": true
+  }
+}

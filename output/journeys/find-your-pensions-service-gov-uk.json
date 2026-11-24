@@ -1,0 +1,486 @@
+{
+  "id": "find-your-pensions-service-gov-uk",
+  "name": "https://find-your-pensions.service.gov.uk/",
+  "startUrl": "https://find-your-pensions.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:57:28.145Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://find-your-pensions.service.gov.uk/",
+      "title": "You can only access this service from a pensions dashboard",
+      "h1": "You can only access this service from a pensions dashboard.",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "button-group",
+          "name": "button-group",
+          "status": "gap",
+          "classes": [
+            "button-govuk-button-group"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 18,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 7,
+          "confidence": "class"
+        },
+        {
+          "key": "language-navigation",
+          "name": "language-navigation",
+          "status": "covered",
+          "classes": [],
+          "probes": [
+            "language-toggle"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "language-select",
+          "name": "language-select",
+          "status": "gap",
+          "classes": [
+            "languageselect-languageselect"
+          ],
+          "probes": [
+            "language-toggle"
+          ],
+          "count": 5,
+          "confidence": "probe"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content",
+            "main-content-inner"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "name"
+        },
+        {
+          "key": "page-content",
+          "name": "page-content",
+          "status": "gap",
+          "classes": [
+            "page-page-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "section-break",
+          "name": "section-break",
+          "status": "gap",
+          "classes": [
+            "sectionbreak-govuk-section-break"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "width-container",
+          "name": "width-container",
+          "status": "gap",
+          "classes": [
+            "container-govuk-width-container"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 8
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-full",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 3
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 2
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 5
+        },
+        {
+          "className": "govuk-list",
+          "count": 8
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 5
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 6
+        }
+      ],
+      "discovery": {
+        "svg": 4
+      },
+      "html": "pages/find-your-pensions-service-gov-uk/01.html",
+      "screenshot": "screenshots/find-your-pensions-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://find-your-pensions.service.gov.uk/accessibility-statement",
+      "title": "Accessibility statement for Money and Pensions Service (MaPS) ‘Find your pensions’ dashboard",
+      "h1": "Accessibility statement for Money and Pensions Service (MaPS) ‘Find your pensions’ dashboard",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "back-link",
+          "name": "back-link",
+          "status": "covered",
+          "classes": [
+            "backlink-govuk-back-link"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "partial"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 18,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 7,
+          "confidence": "class"
+        },
+        {
+          "key": "language-navigation",
+          "name": "language-navigation",
+          "status": "covered",
+          "classes": [],
+          "probes": [
+            "language-toggle"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "language-select",
+          "name": "language-select",
+          "status": "gap",
+          "classes": [
+            "languageselect-languageselect"
+          ],
+          "probes": [
+            "language-toggle"
+          ],
+          "count": 5,
+          "confidence": "probe"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content",
+            "main-content-inner"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "name"
+        },
+        {
+          "key": "page-content",
+          "name": "page-content",
+          "status": "gap",
+          "classes": [
+            "page-page-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "section-break",
+          "name": "section-break",
+          "status": "gap",
+          "classes": [
+            "sectionbreak-govuk-section-break"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "width-container",
+          "name": "width-container",
+          "status": "gap",
+          "classes": [
+            "container-govuk-width-container"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 7
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 3
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 3
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 2
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 5
+        },
+        {
+          "className": "govuk-heading-s",
+          "count": 2
+        },
+        {
+          "className": "govuk-link",
+          "count": 9
+        },
+        {
+          "className": "govuk-list",
+          "count": 8
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 5
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 5
+        }
+      ],
+      "discovery": {
+        "svg": 4
+      },
+      "html": "pages/find-your-pensions-service-gov-uk/02.html",
+      "screenshot": "screenshots/find-your-pensions-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:57:32.620Z",
+  "accessibilityStatement": {
+    "url": "https://find-your-pensions.service.gov.uk/accessibility-statement",
+    "page": 2,
+    "criteria": [],
+    "problems": [],
+    "dates": [],
+    "looksLikeStatement": false
+  }
+}

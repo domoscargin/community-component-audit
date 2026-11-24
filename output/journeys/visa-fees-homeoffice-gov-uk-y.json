@@ -1,0 +1,152 @@
+{
+  "id": "visa-fees-homeoffice-gov-uk-y",
+  "name": "https://visa-fees.homeoffice.gov.uk/y",
+  "startUrl": "https://visa-fees.homeoffice.gov.uk/y",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:40:14.759Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://visa-fees.homeoffice.gov.uk/y",
+      "title": "Visa Application Fees",
+      "h1": "Visa application fees",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "beta-banner",
+          "name": "beta-banner",
+          "status": "gap",
+          "classes": [
+            "beta-banner"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "button"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "footer"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "form-control",
+          "name": "form-control",
+          "status": "gap",
+          "classes": [
+            "form-control"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "form-label",
+          "name": "form-label",
+          "status": "gap",
+          "classes": [
+            "form-label"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "header"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "logo",
+          "name": "logo",
+          "status": "gap",
+          "classes": [
+            "logo"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "navbar",
+          "name": "navbar",
+          "status": "gap",
+          "classes": [
+            "navbar"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "number",
+          "name": "number",
+          "status": "gap",
+          "classes": [
+            "number"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "row",
+          "name": "row",
+          "status": "gap",
+          "classes": [
+            "row"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "name"
+        },
+        {
+          "key": "select",
+          "name": "select",
+          "status": "covered",
+          "classes": [
+            "select"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [],
+      "discovery": {},
+      "html": "pages/visa-fees-homeoffice-gov-uk-y/01.html",
+      "screenshot": "screenshots/visa-fees-homeoffice-gov-uk-y/01.png"
+    }
+  ],
+  "stopReason": "observe-only",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:40:17.650Z"
+}

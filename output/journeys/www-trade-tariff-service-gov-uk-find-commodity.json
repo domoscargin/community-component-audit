@@ -1,0 +1,12 @@
+{
+  "id": "www-trade-tariff-service-gov-uk-find-commodity",
+  "name": "https://www.trade-tariff.service.gov.uk/find_commodity",
+  "startUrl": "https://www.trade-tariff.service.gov.uk/find_commodity",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:37:34.997Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-unavailable: robots.txt returned 403",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:37:35.190Z"
+}

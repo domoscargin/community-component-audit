@@ -1,0 +1,502 @@
+{
+  "id": "brand-design-system-service-gov-uk",
+  "name": "https://brand.design-system.service.gov.uk",
+  "startUrl": "https://brand.design-system.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T12:00:16.286Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://brand.design-system.service.gov.uk/",
+      "title": "GOV.UK Brand Guidelines",
+      "h1": "How to use the GOV.UK brand",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 2,
+          "confidence": "probe"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 14,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "homepage",
+          "name": "homepage",
+          "status": "gap",
+          "classes": [
+            "app-homepage"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "link-card",
+          "name": "link-card",
+          "status": "gap",
+          "classes": [
+            "app-link-card"
+          ],
+          "probes": [],
+          "count": 42,
+          "confidence": "name"
+        },
+        {
+          "key": "link-list",
+          "name": "link-list",
+          "status": "gap",
+          "classes": [
+            "app-link-list"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "name"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "main-wrapper",
+          "name": "main-wrapper",
+          "status": "gap",
+          "classes": [
+            "app-main-wrapper"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "mobile-navigation",
+          "name": "mobile-navigation",
+          "status": "gap",
+          "classes": [
+            "app-mobile-navigation-section"
+          ],
+          "probes": [],
+          "count": 64,
+          "confidence": "partial"
+        },
+        {
+          "key": "print-link",
+          "name": "print-link",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "print-link"
+          ],
+          "count": 2,
+          "confidence": "probe"
+        },
+        {
+          "key": "prose",
+          "name": "prose",
+          "status": "gap",
+          "classes": [
+            "app-prose"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 64,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-break-out",
+          "count": 4
+        },
+        {
+          "className": "app-break-out-container",
+          "count": 1
+        },
+        {
+          "className": "app-chapter-navigation",
+          "count": 1
+        },
+        {
+          "className": "app-current-with-dot",
+          "count": 7
+        },
+        {
+          "className": "app-grid",
+          "count": 8
+        },
+        {
+          "className": "app-homepage-masthead",
+          "count": 1
+        },
+        {
+          "className": "app-homepage-section",
+          "count": 5
+        },
+        {
+          "className": "app-mobile-navigation-section",
+          "count": 64
+        },
+        {
+          "className": "app-service-navigation",
+          "count": 1
+        },
+        {
+          "className": "govuk-body",
+          "count": 4
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-js-service-navigation-toggle",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 156
+        },
+        {
+          "className": "govuk-list",
+          "count": 8
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 4
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 4
+        }
+      ],
+      "discovery": {
+        "svg": 3
+      },
+      "html": "pages/brand-design-system-service-gov-uk/01.html",
+      "screenshot": "screenshots/brand-design-system-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://brand.design-system.service.gov.uk/accessibility-statement/",
+      "title": "Accessibility statement for the GOV.UK Brand Guidelines website - GOV.UK Brand Guidelines",
+      "h1": "Accessibility statement for the GOV.UK Brand Guidelines website",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [
+            "preparation-of-this-accessibility-statement"
+          ],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 3,
+          "confidence": "probe"
+        },
+        {
+          "key": "breadcrumb",
+          "name": "breadcrumbs",
+          "status": "covered",
+          "classes": [
+            "govuk-breadcrumbs"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 14,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "link-list",
+          "name": "link-list",
+          "status": "gap",
+          "classes": [
+            "app-link-list"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "name"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "main-wrapper",
+          "name": "main-wrapper",
+          "status": "gap",
+          "classes": [
+            "app-main-wrapper"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "mobile-navigation",
+          "name": "mobile-navigation",
+          "status": "gap",
+          "classes": [
+            "app-mobile-navigation-section"
+          ],
+          "probes": [],
+          "count": 64,
+          "confidence": "partial"
+        },
+        {
+          "key": "print-link",
+          "name": "print-link",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "print-link"
+          ],
+          "count": 2,
+          "confidence": "probe"
+        },
+        {
+          "key": "prose",
+          "name": "prose",
+          "status": "gap",
+          "classes": [
+            "app-prose"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 64,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-breadcrumbs",
+          "count": 1
+        },
+        {
+          "className": "app-chapter-navigation",
+          "count": 1
+        },
+        {
+          "className": "app-content",
+          "count": 1
+        },
+        {
+          "className": "app-current-with-dot",
+          "count": 7
+        },
+        {
+          "className": "app-mobile-navigation-section",
+          "count": 64
+        },
+        {
+          "className": "app-page-wrapper",
+          "count": 1
+        },
+        {
+          "className": "app-service-navigation",
+          "count": 1
+        },
+        {
+          "className": "govuk-body",
+          "count": 12
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 6
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-js-service-navigation-toggle",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 157
+        },
+        {
+          "className": "govuk-list",
+          "count": 10
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 4
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 4
+        }
+      ],
+      "discovery": {
+        "svg": 3
+      },
+      "html": "pages/brand-design-system-service-gov-uk/02.html",
+      "screenshot": "screenshots/brand-design-system-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T12:00:18.950Z",
+  "accessibilityStatement": {
+    "url": "https://brand.design-system.service.gov.uk/accessibility-statement/",
+    "page": 2,
+    "compliance": "fully",
+    "criteria": [],
+    "problems": [],
+    "dates": [
+      "7 October 2025",
+      "17 October 2025",
+      "30 September 2025"
+    ],
+    "looksLikeStatement": true
+  }
+}

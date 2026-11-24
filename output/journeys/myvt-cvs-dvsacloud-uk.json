@@ -1,0 +1,12 @@
+{
+  "id": "myvt-cvs-dvsacloud-uk",
+  "name": "https://myvt.cvs.dvsacloud.uk/",
+  "startUrl": "https://myvt.cvs.dvsacloud.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:44:23.965Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-unavailable: robots.txt unavailable: fetch failed",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:44:23.996Z"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "www-kings-awards-enterprise-service-gov-uk-users-sign-up",
+  "name": "https://www.kings-awards-enterprise.service.gov.uk/users/sign_up",
+  "startUrl": "https://www.kings-awards-enterprise.service.gov.uk/users/sign_up",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:48:36.058Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-disallowed",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:48:36.309Z"
+}

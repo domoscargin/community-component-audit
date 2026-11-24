@@ -1,0 +1,621 @@
+{
+  "id": "www-claim-employment-tribunals-service-gov-uk",
+  "name": "https://www.claim-employment-tribunals.service.gov.uk/",
+  "startUrl": "https://www.claim-employment-tribunals.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:42:53.381Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.claim-employment-tribunals.service.gov.uk/",
+      "title": "Make a claim to an employment tribunal - Employment Tribunals - GOV.UK",
+      "h1": "Make a claim to an employment tribunal",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 7,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "cookie-banner-accept-button",
+            "cookie-banner-hide-button",
+            "cookie-banner-reject-button",
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 12,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 26,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "inset-text",
+          "name": "inset-text",
+          "status": "covered",
+          "classes": [
+            "govuk-inset-text"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "modal",
+          "name": "modal",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "modal-dialog"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "session-timeout",
+          "name": "session-timeout",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "timeout",
+          "name": "timeout",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "timeout-warning",
+          "name": "timeout-warning",
+          "status": "gap",
+          "classes": [
+            "extend-session",
+            "timeout-modal"
+          ],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 3,
+          "confidence": "name"
+        },
+        {
+          "key": "timer",
+          "name": "timer",
+          "status": "gap",
+          "classes": [
+            "timer"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "warning-text",
+          "name": "warning-text",
+          "status": "covered",
+          "classes": [
+            "govuk-warning-text"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "width-container",
+          "name": "width-container",
+          "status": "gap",
+          "classes": [
+            "app-width-container"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 10
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 4
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-full",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 3
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 3
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 7
+        },
+        {
+          "className": "govuk-list",
+          "count": 1
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 4
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 4
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 8
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "dialog": 1,
+          "alert": 2
+        },
+        "iframes": [
+          "vcc-eu4-cf.8x8.com",
+          "www.googletagmanager.com"
+        ],
+        "svg": 3
+      },
+      "html": "pages/www-claim-employment-tribunals-service-gov-uk/01.html",
+      "screenshot": "screenshots/www-claim-employment-tribunals-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://www.claim-employment-tribunals.service.gov.uk/accessibility",
+      "title": "Accessibility Statement - Employment Tribunals - GOV.UK",
+      "h1": "Accessibility statement for Make a Claim to an Employment Tribunal",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "back-link",
+          "name": "back-link",
+          "status": "covered",
+          "classes": [
+            "govuk-back-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "cookie-banner-accept-button",
+            "cookie-banner-hide-button",
+            "cookie-banner-reject-button",
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 12,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 26,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "modal",
+          "name": "modal",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "modal-dialog"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "session-timeout",
+          "name": "session-timeout",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "timeout",
+          "name": "timeout",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "timeout-warning",
+          "name": "timeout-warning",
+          "status": "gap",
+          "classes": [
+            "extend-session",
+            "timeout-modal"
+          ],
+          "probes": [
+            "timeout-dialog"
+          ],
+          "count": 3,
+          "confidence": "name"
+        },
+        {
+          "key": "timer",
+          "name": "timer",
+          "status": "gap",
+          "classes": [
+            "timer"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "width-container",
+          "name": "width-container",
+          "status": "gap",
+          "classes": [
+            "app-width-container"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 23
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 3
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 3
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 12
+        },
+        {
+          "className": "govuk-heading-s",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 5
+        },
+        {
+          "className": "govuk-list",
+          "count": 14
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 4
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 8
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "dialog": 1,
+          "alert": 2
+        },
+        "iframes": [
+          "www.googletagmanager.com"
+        ],
+        "svg": 3
+      },
+      "html": "pages/www-claim-employment-tribunals-service-gov-uk/02.html",
+      "screenshot": "screenshots/www-claim-employment-tribunals-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:43:03.409Z",
+  "accessibilityStatement": {
+    "url": "https://www.claim-employment-tribunals.service.gov.uk/accessibility",
+    "page": 2,
+    "compliance": "partially",
+    "criteria": [
+      "1.3.1",
+      "1.4.4",
+      "1.4.5",
+      "2.4.12",
+      "2.4.6",
+      "3.1.2",
+      "4.1.2"
+    ],
+    "problems": [
+      "We are always looking to improve the accessibility of this website. If you find any problems not listed on this page or think we are not meeting accessibility requirements, contact:",
+      "email employmentjurisdictionalsupportteaminbox@justice.gov.uk",
+      "call 0300 323 0196 (England & Wales)",
+      "call 0300 303 5176 (Welsh language)",
+      "call 0300 790 6234 (Scotland)",
+      "Monday to Friday, 9am to 5pm. Find out about call charges (opens in a new tab)",
+      "The content listed below is non-accessible for the following reasons.",
+      "Non-compliance with the accessibility regulations",
+      "The chat application does not have a send button which prevents users who do not use a keyboard from sending messages which fail to meet WCAG 2.2 success criterion 1.3.1 Info and Relationships Level A.",
+      "When using a mobile phone, not all text and content enlarges when the screen is zoomed in 200% which fail to meet WCAG 2.2 success criterion 1.4.4 Resize Text Level AA.",
+      "On the webchat function, the text is not adjustable for users who require a particular visual presentation of text as the text is an image which fail to meet WCAG 2.2 success criterion 1.4.5 Images of text Level AA.",
+      "In the ET1 Claim PDF form, the heading levels do not reflect the visual headings on the page. The web chat heading of ‘Scotland tribunal’ does not clearly indicate the topic or purpose of the chat. There is no indication as to what ‘*’ means to screen reader users, as it does not state it is required. In the webchat, the ‘Contact no’ field label is not clear for screen reader users as it doesn't a",
+      "When a browsers window is minimised, and a user navigates with a keyboard, the focus is completely covered by the chat with the agent modal, which fail to meet WCAG 2.2 success criterion 2.4.12 Focus Not Obscured Level AA.",
+      "The ‘Cymraeg’ link is a coded as English language, even though it is Welsh language. which fail to meet WCAG 2.2 success criterion 3.1.2 Language of Parts Level AA.",
+      "When an error is triggered, the error is not announced to screen reader users which fail to meet WCAG 2.2 success criterion 4.1.2 Name, Role, Value Level A."
+    ],
+    "dates": [
+      "19 January 2023",
+      "5 August 2024",
+      "10 July 2024"
+    ],
+    "looksLikeStatement": true
+  }
+}

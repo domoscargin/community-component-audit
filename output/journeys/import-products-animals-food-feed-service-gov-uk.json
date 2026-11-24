@@ -1,0 +1,30 @@
+{
+  "id": "import-products-animals-food-feed-service-gov-uk",
+  "name": "https://import-products-animals-food-feed.service.gov.uk/",
+  "startUrl": "https://import-products-animals-food-feed.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:40:42.152Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://import-products-animals-food-feed.service.gov.uk/",
+      "title": "",
+      "h1": "",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [],
+      "unmatched": [],
+      "discovery": {},
+      "html": "pages/import-products-animals-food-feed-service-gov-uk/01.html",
+      "screenshot": "screenshots/import-products-animals-food-feed-service-gov-uk/01.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:40:43.775Z"
+}

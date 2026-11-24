@@ -1,0 +1,12 @@
+{
+  "id": "www-search-uk-trade-mark-classes-service-gov-uk-searchclasses",
+  "name": "https://www.search-uk-trade-mark-classes.service.gov.uk/searchclasses",
+  "startUrl": "https://www.search-uk-trade-mark-classes.service.gov.uk/searchclasses",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:44:51.167Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-disallowed",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:44:51.540Z"
+}

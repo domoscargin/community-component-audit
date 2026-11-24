@@ -1,0 +1,12 @@
+{
+  "id": "right-to-work-service-gov-uk-rtw-prove",
+  "name": "https://right-to-work.service.gov.uk/rtw-prove",
+  "startUrl": "https://right-to-work.service.gov.uk/rtw-prove",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:35:51.723Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-unavailable: robots.txt returned 403",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:35:52.158Z"
+}

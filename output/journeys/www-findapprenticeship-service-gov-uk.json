@@ -1,0 +1,527 @@
+{
+  "id": "www-findapprenticeship-service-gov-uk",
+  "name": "https://www.findapprenticeship.service.gov.uk/",
+  "startUrl": "https://www.findapprenticeship.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:36:52.853Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.findapprenticeship.service.gov.uk/",
+      "title": "Search apprenticeship – Find an apprenticeship – GOV.UK",
+      "h1": "Search apprenticeships",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "autocomplete",
+          "name": "autocomplete",
+          "status": "partial",
+          "classes": [
+            "autocomplete"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "name"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 10,
+          "confidence": "class"
+        },
+        {
+          "key": "cross-service-header",
+          "name": "cross-service-header",
+          "status": "gap",
+          "classes": [
+            "rebranded-cross-service-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "partial"
+        },
+        {
+          "key": "error-message",
+          "name": "error-message",
+          "status": "covered",
+          "classes": [
+            "govuk-error-message"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 19,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "rebranded-cross-service-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "partial"
+        },
+        {
+          "key": "hint",
+          "name": "hint",
+          "status": "covered",
+          "classes": [
+            "govuk-hint"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "notification-banner",
+          "name": "notification-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-notification-banner"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "page-component",
+          "name": "page-components",
+          "status": "gap",
+          "classes": [
+            "page"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "page-heading",
+          "name": "page-heading",
+          "status": "gap",
+          "classes": [
+            "faa-page-heading"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "sign-in",
+          "name": "sign-in",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "sign-in-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "text-input",
+          "name": "text-input",
+          "status": "covered",
+          "classes": [
+            "govuk-input"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 4
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 4
+        },
+        {
+          "className": "govuk-form-group",
+          "count": 2
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-one-half",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-column-one-third-from-desktop",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 5
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 6
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 6
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 2
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 7
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "combobox": 1,
+          "listbox": 1,
+          "status": 2,
+          "alert": 2
+        },
+        "svg": 3
+      },
+      "html": "pages/www-findapprenticeship-service-gov-uk/01.html",
+      "screenshot": "screenshots/www-findapprenticeship-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://www.findapprenticeship.service.gov.uk/Home/accessibility-statement",
+      "title": "Accessibility statement for Find an apprenticeship – Find an apprenticeship – GOV.UK",
+      "h1": "Accessibility statement for Find an apprenticeship",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "back-link",
+          "name": "back-link",
+          "status": "covered",
+          "classes": [
+            "faa-js-back-link-history",
+            "govuk-back-link"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "cross-service-header",
+          "name": "cross-service-header",
+          "status": "gap",
+          "classes": [
+            "rebranded-cross-service-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "partial"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 19,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "rebranded-cross-service-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "partial"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "sign-in",
+          "name": "sign-in",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "sign-in-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 19
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 6
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 2
+        },
+        {
+          "className": "govuk-heading-s",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 5
+        },
+        {
+          "className": "govuk-list",
+          "count": 10
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 2
+        },
+        {
+          "className": "govuk-template",
+          "count": 3
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 4
+        }
+      ],
+      "discovery": {
+        "svg": 3
+      },
+      "html": "pages/www-findapprenticeship-service-gov-uk/02.html",
+      "screenshot": "screenshots/www-findapprenticeship-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "observe-only",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:36:56.802Z",
+  "accessibilityStatement": {
+    "url": "https://www.findapprenticeship.service.gov.uk/Home/accessibility-statement",
+    "page": 2,
+    "compliance": "partially",
+    "criteria": [
+      "1.1.1",
+      "1.3.1",
+      "1.4.10",
+      "2.4.11",
+      "2.4.3",
+      "2.4.6",
+      "2.5.3",
+      "3.2.2",
+      "4.1.2",
+      "4.1.3"
+    ],
+    "problems": [
+      "The content listed below is non-accessible for the following reasons.",
+      "Non-compliance with the accessibility regulations",
+      "We aim to resolve all accessibility issues identified in this statement within 6 months of the review date listed. Where this is not possible, we will share an updated timeline in this statement.",
+      "Selecting an option from the ‘Sort by’ dropdown menu causes focus to reset to the start of the page (3.2.2: On Input)",
+      "On some pages, focus is not managed appropriately when elements are removed from the page by users (2.4.3: Focus Order)",
+      "Creating an alert causes focus to move to an illogical location on the page (2.4.3: Focus Order)",
+      "Elements within the interactive map are reachable using the keyboard in an order that is not logical (2.4.3: Focus Order)",
+      "When browser zoom is increased, it is not always possible to determine which map marker is in keyboard focus (2.4.11: Focus Not Obscured)",
+      "Content behind the interactive map can be reached and interacted with using the keyboard and screen reader (2.4.3: Focus Order and 1.3.1: Info and Relationships)",
+      "When browser zoom is increased to 400%, some pages require horizontal scrolling to read content and interact with controls (1.4.10: Reflow)",
+      "Some content within the interactive map is cut off and cannot be reached when browser zoom is increased to 400% (1.4.10: Reflow)",
+      "On the ‘Search results’ page, some content overlaps at 400% zoom, making text difficult to read (1.4.10: Reflow)",
+      "The dropdown on the ‘Select your address’ page has an accessible name that does not match the visible label (2.5.3: Label in Name)",
+      "On some pages, programmatic grouping does not include the main question or hint text, meaning some screen reader users may not understand relationships between page content (1.3.1: Info and Relationships)",
+      "On some pages, there is no method to programmatically convey relationships between elements that are visually grouped (1.3.1: Info and Relationships)",
+      "Hint and error text that is visually associated with interactive elements is not always announced by screen readers when the relevant element or group receives focus (1.3.1: Info and Relationships)",
+      "The secondary navigation on some pages is contained within a navigation landmark that has no accessible name, making its purpose unclear to some users (1.3.1: Info and Relationships)",
+      "The main navigation visually indicates the currently active page, but this state is not conveyed programmatically (4.1.2: Name, Role, Value)",
+      "On some pages, heading levels are not structured correctly. This includes headings being marked up at the same level as their parent and other examples where the heading structure does not reflect the visual hierarchy of the page. (1.3.1: Info and Relationships)",
+      "HTML lists are used to group content on some pages; however, due to a known VoiceOver issue, list semantics are not always announced when using Safari (1.3.1: Info and Relationships)",
+      "Action controls such as ‘Delete’, ‘Remove’, or ‘Change’ appear multiple times on some pages and are not easily distinguishable via the screen reader, increasing the risk of error (1.3.1: Info and Relationships)",
+      "On some pages, there is no mechanism to notify screen reader users when new content appears on the screen (4.1.3: Status Messages)",
+      "The error summary on the ‘Add subject’ pages contains multiple errors with identical text, making the errors difficult to distinguish using a screen reader (1.3.1: Info and Relationships)",
+      "Some controls that perform actions are marked up as links, even though they function as buttons (4.1.2: Name, Role, Value)",
+      "Some text that visually functions as a heading is not marked up programmatically as a heading (1.3.1: Info and Relationships)",
+      "Active filters include a visible ‘X’ icon indicating the filter can be removed; however, this meaning is not conveyed programmatically (1.1.1: Non-Text Content)",
+      "Some programmatically grouped content does not have a group label that describes its purpose (1.3.1: Info and Relationships)",
+      "Several interactive controls within the map interface do not have meaningful accessible names (4.1.2: Name, Role, Value and 2.4.6: Headings and Labels)",
+      "Interactive controls within the map do not convey their current state to assistive technologies (4.1.2: Name, Role, Value)",
+      "Disproportionate burden",
+      "We have determined that there is no disproportionate burden to meet all the requirements."
+    ],
+    "dates": [
+      "24 April 2026",
+      "14 March 2026"
+    ],
+    "looksLikeStatement": true
+  }
+}

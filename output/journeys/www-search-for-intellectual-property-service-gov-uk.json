@@ -1,0 +1,12 @@
+{
+  "id": "www-search-for-intellectual-property-service-gov-uk",
+  "name": "https://www.search-for-intellectual-property.service.gov.uk/",
+  "startUrl": "https://www.search-for-intellectual-property.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:41:50.216Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-unavailable: robots.txt returned 403",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:41:50.562Z"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "report-discontinuations-shortages-service-dhsc-gov-uk",
+  "name": "https://report-discontinuations-shortages.service.dhsc.gov.uk/",
+  "startUrl": "https://report-discontinuations-shortages.service.dhsc.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:57:22.179Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-unavailable: robots.txt returned 403",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:57:22.623Z"
+}

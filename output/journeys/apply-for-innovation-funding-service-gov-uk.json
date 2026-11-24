@@ -1,0 +1,12 @@
+{
+  "id": "apply-for-innovation-funding-service-gov-uk",
+  "name": "https://apply-for-innovation-funding.service.gov.uk/",
+  "startUrl": "https://apply-for-innovation-funding.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:45:09.430Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-unavailable: robots.txt returned 500",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:45:09.962Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "update-your-details-homeoffice-gov-uk-what-change",
+  "name": "https://update-your-details.homeoffice.gov.uk/what-change",
+  "startUrl": "https://update-your-details.homeoffice.gov.uk/what-change",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:36:27.605Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "login",
+  "needsReview": false,
+  "budget": {
+    "pages": 0,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:36:28.511Z"
+}

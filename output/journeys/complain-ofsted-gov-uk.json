@@ -1,0 +1,12 @@
+{
+  "id": "complain-ofsted-gov-uk",
+  "name": "https://complain.ofsted.gov.uk/",
+  "startUrl": "https://complain.ofsted.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:59:00.109Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-unavailable: robots.txt returned 403",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:59:00.389Z"
+}

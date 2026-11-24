@@ -1,0 +1,12 @@
+{
+  "id": "helpwithchildarrangements-service-justice-gov-uk",
+  "name": "https://helpwithchildarrangements.service.justice.gov.uk/",
+  "startUrl": "https://helpwithchildarrangements.service.justice.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T12:00:03.295Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-unavailable: robots.txt unavailable: fetch failed",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T12:00:03.329Z"
+}

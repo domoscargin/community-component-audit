@@ -1,0 +1,314 @@
+{
+  "id": "report-ozone-depleting-substances-service-gov-uk",
+  "name": "https://report.ozone-depleting-substances.service.gov.uk/",
+  "startUrl": "https://report.ozone-depleting-substances.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:52:21.161Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://report.ozone-depleting-substances.service.gov.uk/",
+      "title": "Error page not found",
+      "h1": "Page not found",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "breadcrumb",
+          "name": "breadcrumbs",
+          "status": "covered",
+          "classes": [
+            "govuk-breadcrumbs"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "app-cookie-banner",
+            "app-cookie-banner-confirmation"
+          ],
+          "probes": [],
+          "count": 11,
+          "confidence": "name"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 14,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-cookie-banner-confirmation",
+          "count": 3
+        },
+        {
+          "className": "govuk-body",
+          "count": 3
+        },
+        {
+          "className": "govuk-clearfix",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-full",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-column-one-half",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 2
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 2
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 5
+        }
+      ],
+      "discovery": {
+        "iframes": [
+          "www.googletagmanager.com"
+        ],
+        "svg": 1
+      },
+      "html": "pages/report-ozone-depleting-substances-service-gov-uk/01.html",
+      "screenshot": "screenshots/report-ozone-depleting-substances-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://report.ozone-depleting-substances.service.gov.uk/accessibility-statement",
+      "title": "Fgas and ODS Licensing, quota and reporting services",
+      "h1": "Accessibility",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "breadcrumb",
+          "name": "breadcrumbs",
+          "status": "covered",
+          "classes": [
+            "govuk-breadcrumbs"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "app-cookie-banner",
+            "app-cookie-banner-confirmation"
+          ],
+          "probes": [],
+          "count": 11,
+          "confidence": "name"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 14,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-cookie-banner-confirmation",
+          "count": 3
+        },
+        {
+          "className": "govuk-body",
+          "count": 3
+        },
+        {
+          "className": "govuk-clearfix",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-full",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-column-one-half",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 2
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 14
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 2
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 1
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 5
+        }
+      ],
+      "discovery": {
+        "iframes": [
+          "www.googletagmanager.com"
+        ],
+        "svg": 1
+      },
+      "html": "pages/report-ozone-depleting-substances-service-gov-uk/02.html",
+      "screenshot": "screenshots/report-ozone-depleting-substances-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:52:29.265Z",
+  "accessibilityStatement": {
+    "url": "https://report.ozone-depleting-substances.service.gov.uk/accessibility-statement",
+    "page": 2,
+    "compliance": "partially",
+    "criteria": [
+      "1.4.3"
+    ],
+    "problems": [
+      "We’re always looking to improve the accessibility of this website. If you find any problems not listed on this page or think we’re not meeting accessibility requirements, contact:",
+      "Telephone: 03708 506 506",
+      "Telephone from outside the UK: (0)114 282 5312",
+      "Opening hours: Monday to Friday, 9am to 5pm",
+      "Email: f-gassupport@environment-agency.gov.uk",
+      "The content listed below is non-accessible for the following reasons."
+    ],
+    "dates": [],
+    "looksLikeStatement": true
+  }
+}

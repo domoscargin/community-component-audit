@@ -1,0 +1,64 @@
+{
+  "id": "www-animal-disease-testing-service-gov-uk",
+  "name": "https://www.animal-disease-testing.service.gov.uk/",
+  "startUrl": "https://www.animal-disease-testing.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:54:09.740Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.animal-disease-testing.service.gov.uk/",
+      "title": "Just a moment...",
+      "h1": "www.animal-disease-testing.service.gov.uk",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "footer"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "main-wrapper",
+          "name": "main-wrapper",
+          "status": "gap",
+          "classes": [
+            "main-wrapper"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [],
+      "discovery": {},
+      "html": "pages/www-animal-disease-testing-service-gov-uk/01.html",
+      "screenshot": "screenshots/www-animal-disease-testing-service-gov-uk/01.png"
+    }
+  ],
+  "stopReason": "bot-protection",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:54:17.923Z"
+}

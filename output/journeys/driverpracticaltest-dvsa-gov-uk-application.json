@@ -1,0 +1,12 @@
+{
+  "id": "driverpracticaltest-dvsa-gov-uk-application",
+  "name": "https://driverpracticaltest.dvsa.gov.uk/application",
+  "startUrl": "https://driverpracticaltest.dvsa.gov.uk/application",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:35:36.082Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-disallowed",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:35:36.311Z"
+}

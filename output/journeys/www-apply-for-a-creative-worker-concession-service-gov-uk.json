@@ -1,0 +1,327 @@
+{
+  "id": "www-apply-for-a-creative-worker-concession-service-gov-uk",
+  "name": "https://www.apply-for-a-creative-worker-concession.service.gov.uk/",
+  "startUrl": "https://www.apply-for-a-creative-worker-concession.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:55:29.704Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.apply-for-a-creative-worker-concession.service.gov.uk/",
+      "title": "Get remote clearance of the temporary Creative Worker visa concession | Get a Creative Worker visa concession",
+      "h1": "Get remote clearance of the temporary Creative Worker visa concession",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "heading",
+          "name": "heading",
+          "status": "gap",
+          "classes": [
+            "heading"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "name"
+        },
+        {
+          "key": "link",
+          "name": "link",
+          "status": "gap",
+          "classes": [
+            "link"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "name"
+        },
+        {
+          "key": "width-container",
+          "name": "width-container",
+          "status": "gap",
+          "classes": [
+            "width-container"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-button-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-footer-rebrand",
+          "count": 14
+        },
+        {
+          "className": "govuk-header-rebrand",
+          "count": 5
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        }
+      ],
+      "discovery": {
+        "svg": 5
+      },
+      "html": "pages/www-apply-for-a-creative-worker-concession-service-gov-uk/01.html",
+      "screenshot": "screenshots/www-apply-for-a-creative-worker-concession-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://www.apply-for-a-creative-worker-concession.service.gov.uk/your-contact-details",
+      "title": "Get remote clearance of the temporary Creative Worker visa concession | Get a Creative Worker visa concession",
+      "h1": "Get remote clearance of the temporary Creative Worker visa concession",
+      "arrivedBy": "start-link",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "heading",
+          "name": "heading",
+          "status": "gap",
+          "classes": [
+            "heading"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "name"
+        },
+        {
+          "key": "link",
+          "name": "link",
+          "status": "gap",
+          "classes": [
+            "link"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "name"
+        },
+        {
+          "key": "loading-spinner",
+          "name": "loading-spinner",
+          "status": "gap",
+          "classes": [
+            "spinner"
+          ],
+          "probes": [],
+          "count": 13,
+          "confidence": "name"
+        },
+        {
+          "key": "width-container",
+          "name": "width-container",
+          "status": "gap",
+          "classes": [
+            "width-container"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-footer-rebrand",
+          "count": 14
+        },
+        {
+          "className": "govuk-header-rebrand",
+          "count": 5
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        }
+      ],
+      "discovery": {
+        "svg": 6
+      },
+      "html": "pages/www-apply-for-a-creative-worker-concession-service-gov-uk/02.html",
+      "screenshot": "screenshots/www-apply-for-a-creative-worker-concession-service-gov-uk/02.png"
+    },
+    {
+      "n": 3,
+      "url": "https://www.apply-for-a-creative-worker-concession.service.gov.uk/accessibility",
+      "title": "Accessibility statement for Creative Worker Visa Concession | Get a Creative Worker visa concession",
+      "h1": "Accessibility statement for Creative Worker Visa Concession",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 2,
+          "confidence": "class"
+        },
+        {
+          "key": "heading",
+          "name": "heading",
+          "status": "gap",
+          "classes": [
+            "heading"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "name"
+        },
+        {
+          "key": "link",
+          "name": "link",
+          "status": "gap",
+          "classes": [
+            "link"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "name"
+        },
+        {
+          "key": "width-container",
+          "name": "width-container",
+          "status": "gap",
+          "classes": [
+            "width-container"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-footer-rebrand",
+          "count": 14
+        },
+        {
+          "className": "govuk-header-rebrand",
+          "count": 5
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        }
+      ],
+      "discovery": {
+        "svg": 4
+      },
+      "html": "pages/www-apply-for-a-creative-worker-concession-service-gov-uk/03.html",
+      "screenshot": "screenshots/www-apply-for-a-creative-worker-concession-service-gov-uk/03.png"
+    }
+  ],
+  "stopReason": "navigation-error: link: locator.click: Timeout 10000ms exceeded.",
+  "needsReview": true,
+  "budget": {
+    "pages": 2,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:55:47.364Z",
+  "accessibilityStatement": {
+    "url": "https://www.apply-for-a-creative-worker-concession.service.gov.uk/accessibility",
+    "page": 3,
+    "compliance": "fully",
+    "criteria": [],
+    "problems": [],
+    "dates": [],
+    "looksLikeStatement": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "find-a-prisoner-form-service-justice-gov-uk",
+  "name": "https://find-a-prisoner.form.service.justice.gov.uk/",
+  "startUrl": "https://find-a-prisoner.form.service.justice.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:42:31.959Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-disallowed",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:42:32.147Z"
+}

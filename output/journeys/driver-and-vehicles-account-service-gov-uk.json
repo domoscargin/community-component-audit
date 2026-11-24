@@ -1,0 +1,16 @@
+{
+  "id": "driver-and-vehicles-account-service-gov-uk",
+  "name": "https://driver-and-vehicles-account.service.gov.uk/",
+  "startUrl": "https://driver-and-vehicles-account.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:36:57.962Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "login",
+  "needsReview": false,
+  "budget": {
+    "pages": 0,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:36:58.651Z"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "www-lastingpowerofattorney-service-gov-uk-home",
+  "name": "https://www.lastingpowerofattorney.service.gov.uk/home",
+  "startUrl": "https://www.lastingpowerofattorney.service.gov.uk/home",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:38:38.558Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-disallowed",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:38:38.851Z"
+}

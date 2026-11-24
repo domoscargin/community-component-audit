@@ -1,0 +1,12 @@
+{
+  "id": "www-check-warm-home-discount-eligibility-service-gov-uk",
+  "name": "https://www.check-warm-home-discount-eligibility.service.gov.uk/",
+  "startUrl": "https://www.check-warm-home-discount-eligibility.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:58:02.675Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-unavailable: robots.txt unavailable: fetch failed",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:58:02.845Z"
+}

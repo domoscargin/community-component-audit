@@ -1,0 +1,12 @@
+{
+  "id": "right-to-rent-service-gov-uk-rtr-prove-id-question",
+  "name": "https://right-to-rent.service.gov.uk/rtr-prove/id-question",
+  "startUrl": "https://right-to-rent.service.gov.uk/rtr-prove/id-question",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:37:45.072Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-unavailable: robots.txt returned 403",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:37:45.488Z"
+}

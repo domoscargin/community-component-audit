@@ -1,0 +1,30 @@
+{
+  "id": "contact-dvsa-service-gov-uk-topic",
+  "name": "https://contact-dvsa.service.gov.uk/topic/",
+  "startUrl": "https://contact-dvsa.service.gov.uk/topic/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:49:14.884Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://contact-dvsa.service.gov.uk/topic/",
+      "title": "",
+      "h1": "",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [],
+      "unmatched": [],
+      "discovery": {},
+      "html": "pages/contact-dvsa-service-gov-uk-topic/01.html",
+      "screenshot": "screenshots/contact-dvsa-service-gov-uk-topic/01.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:49:17.552Z"
+}

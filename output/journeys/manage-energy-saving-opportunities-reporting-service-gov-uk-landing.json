@@ -1,0 +1,43 @@
+{
+  "id": "manage-energy-saving-opportunities-reporting-service-gov-uk-landing",
+  "name": "https://manage-energy-saving-opportunities-reporting.service.gov.uk/landing",
+  "startUrl": "https://manage-energy-saving-opportunities-reporting.service.gov.uk/landing",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:51:47.281Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://manage-energy-saving-opportunities-reporting.service.gov.uk/landing",
+      "title": "Manage your ESOS reporting - GOV.UK",
+      "h1": "",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [],
+      "unmatched": [
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        }
+      ],
+      "discovery": {
+        "customElements": {
+          "esos-root": 1
+        }
+      },
+      "html": "pages/manage-energy-saving-opportunities-reporting-service-gov-uk-landing/01.html",
+      "screenshot": "screenshots/manage-energy-saving-opportunities-reporting-service-gov-uk-landing/01.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:51:49.834Z"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "manage-your-climate-change-agreements-service-gov-uk",
+  "name": "https://manage-your-climate-change-agreements.service.gov.uk/",
+  "startUrl": "https://manage-your-climate-change-agreements.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:56:51.980Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://manage-your-climate-change-agreements.service.gov.uk/",
+      "title": "CCA",
+      "h1": "",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        }
+      ],
+      "discovery": {
+        "customElements": {
+          "cca-root": 1
+        },
+        "iframes": [
+          "authentication.manage-emissions-reporting.service.gov.uk"
+        ]
+      },
+      "html": "pages/manage-your-climate-change-agreements-service-gov-uk/01.html",
+      "screenshot": "screenshots/manage-your-climate-change-agreements-service-gov-uk/01.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:56:54.585Z"
+}

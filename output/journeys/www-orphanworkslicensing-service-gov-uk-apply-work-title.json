@@ -1,0 +1,12 @@
+{
+  "id": "www-orphanworkslicensing-service-gov-uk-apply-work-title",
+  "name": "https://www.orphanworkslicensing.service.gov.uk/apply/work/title",
+  "startUrl": "https://www.orphanworkslicensing.service.gov.uk/apply/work/title",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:52:16.005Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-unavailable: robots.txt returned 403",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:52:16.495Z"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "apply-to-court-about-child-arrangements-service-justice-gov-uk",
+  "name": "https://apply-to-court-about-child-arrangements.service.justice.gov.uk/",
+  "startUrl": "https://apply-to-court-about-child-arrangements.service.justice.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:42:32.148Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-disallowed",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:42:32.335Z"
+}

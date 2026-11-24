@@ -1,0 +1,16 @@
+{
+  "id": "view-immigration-status-service-gov-uk-status",
+  "name": "https://view-immigration-status.service.gov.uk/status",
+  "startUrl": "https://view-immigration-status.service.gov.uk/status",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:35:36.312Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "login",
+  "needsReview": false,
+  "budget": {
+    "pages": 0,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:35:37.304Z"
+}

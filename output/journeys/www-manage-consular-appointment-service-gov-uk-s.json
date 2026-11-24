@@ -1,0 +1,574 @@
+{
+  "id": "www-manage-consular-appointment-service-gov-uk-s",
+  "name": "https://www.manage-consular-appointment.service.gov.uk/s/",
+  "startUrl": "https://www.manage-consular-appointment.service.gov.uk/s/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:57:50.541Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.manage-consular-appointment.service.gov.uk/s/",
+      "title": "Home",
+      "h1": "",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "content-header",
+          "name": "content-header",
+          "status": "gap",
+          "classes": [
+            "comm-content-header"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "error-message",
+          "name": "error-message",
+          "status": "covered",
+          "classes": [
+            "auraerrormessage"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 16,
+          "confidence": "class"
+        },
+        {
+          "key": "form-element",
+          "name": "form-elements",
+          "status": "gap",
+          "classes": [
+            "form-element",
+            "slds-form-element"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "name"
+        },
+        {
+          "key": "gov-header",
+          "name": "gov-header",
+          "status": "gap",
+          "classes": [
+            "c-gov-header-rebrand-d-m"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header",
+            "slds-global-header"
+          ],
+          "probes": [],
+          "count": 8,
+          "confidence": "class"
+        },
+        {
+          "key": "loading-spinner",
+          "name": "loading-spinner",
+          "status": "gap",
+          "classes": [
+            "spinner"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "logo",
+          "name": "logo",
+          "status": "gap",
+          "classes": [
+            "logo"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "modal",
+          "name": "modal",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "modal-dialog"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner",
+            "uxgovuk-gov-phase-banner"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "rich-text",
+          "name": "rich-text",
+          "status": "gap",
+          "classes": [
+            "slds-rich-text-editor"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "rich-text-editor",
+          "name": "rich-text-editor",
+          "status": "gap",
+          "classes": [
+            "slds-rich-text-editor"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "scrollable-container",
+          "name": "scrollable-container",
+          "status": "gap",
+          "classes": [
+            "scrollablecontainer"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "search",
+          "name": "search",
+          "status": "gap",
+          "classes": [
+            "forcecommunityglobalsearchinput",
+            "forcesearchinputdesktop",
+            "forcesearchinputdesktoppillwrapper"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "partial"
+        },
+        {
+          "key": "search-icon",
+          "name": "search-icon",
+          "status": "gap",
+          "classes": [
+            "searchicon"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "text-input",
+          "name": "text-input",
+          "status": "covered",
+          "classes": [
+            "input"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-section-break",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 4
+        }
+      ],
+      "discovery": {
+        "customElements": {
+          "siteforce-record-api-refresh-handler": 1,
+          "lightning-icon": 2,
+          "lightning-primitive-icon": 2,
+          "community_navigation-global-navigation-list": 1,
+          "community_navigation-global-navigation-item": 1,
+          "c-gov-header-rebrand-d-m": 1,
+          "uxgovuk-gov-phase-banner": 1,
+          "c-gov-c-s-s-provider": 2,
+          "lightning-formatted-rich-text": 1,
+          "uxgovuk-gov-separator": 1,
+          "c-gov-footer-rebrand-d-m": 1
+        },
+        "roles": {
+          "dialog": 1,
+          "menu": 2,
+          "combobox": 1,
+          "status": 1,
+          "alert": 1
+        },
+        "svg": 5
+      },
+      "html": "pages/www-manage-consular-appointment-service-gov-uk-s/01.html",
+      "screenshot": "screenshots/www-manage-consular-appointment-service-gov-uk-s/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://design-system.service.gov.uk/accessibility/",
+      "title": "Accessibility – GOV.UK Design System",
+      "h1": "Accessibility",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [
+            "accessibility-statement"
+          ],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 3,
+          "confidence": "name"
+        },
+        {
+          "key": "back-to-top",
+          "name": "back-to-top",
+          "status": "gap",
+          "classes": [
+            "app-back-to-top"
+          ],
+          "probes": [
+            "back-to-top-link"
+          ],
+          "count": 4,
+          "confidence": "name"
+        },
+        {
+          "key": "breadcrumb",
+          "name": "breadcrumbs",
+          "status": "covered",
+          "classes": [
+            "govuk-breadcrumbs"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner",
+            "js-cookie-banner-accept",
+            "js-cookie-banner-hide",
+            "js-cookie-banner-reject"
+          ],
+          "probes": [],
+          "count": 12,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 22,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "mobile-navigation",
+          "name": "mobile-navigation",
+          "status": "gap",
+          "classes": [
+            "app-mobile-navigation-section"
+          ],
+          "probes": [],
+          "count": 155,
+          "confidence": "partial"
+        },
+        {
+          "key": "search",
+          "name": "search",
+          "status": "gap",
+          "classes": [
+            "app-site-search"
+          ],
+          "probes": [],
+          "count": 9,
+          "confidence": "name"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "app-navigation",
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 128,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "split-pane",
+          "name": "split-pane",
+          "status": "gap",
+          "classes": [
+            "app-split-pane"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "name"
+        },
+        {
+          "key": "sub-navigation",
+          "name": "sub-navigation",
+          "status": "partial",
+          "classes": [
+            "app-subnav"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "name"
+        },
+        {
+          "key": "width-container",
+          "name": "width-container",
+          "status": "gap",
+          "classes": [
+            "app-width-container"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "name"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-breadcrumbs",
+          "count": 1
+        },
+        {
+          "className": "app-container-wrapper",
+          "count": 1
+        },
+        {
+          "className": "app-content",
+          "count": 1
+        },
+        {
+          "className": "app-footer",
+          "count": 1
+        },
+        {
+          "className": "app-header-container",
+          "count": 1
+        },
+        {
+          "className": "app-header-logo",
+          "count": 1
+        },
+        {
+          "className": "app-mobile-navigation-section",
+          "count": 162
+        },
+        {
+          "className": "app-prose-scope",
+          "count": 1
+        },
+        {
+          "className": "app-search",
+          "count": 1
+        },
+        {
+          "className": "app-service-navigation",
+          "count": 2
+        },
+        {
+          "className": "app-subnav-heading",
+          "count": 1
+        },
+        {
+          "className": "govuk-body",
+          "count": 4
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 3
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 3
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-js-service-navigation-toggle",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 14
+        },
+        {
+          "className": "govuk-list",
+          "count": 1
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 4
+        },
+        {
+          "className": "govuk-visually-hidden",
+          "count": 3
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 5
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "combobox": 1,
+          "listbox": 1,
+          "status": 2,
+          "alert": 2
+        },
+        "svg": 4
+      },
+      "html": "pages/www-manage-consular-appointment-service-gov-uk-s/02.html",
+      "screenshot": "screenshots/www-manage-consular-appointment-service-gov-uk-s/02.png"
+    }
+  ],
+  "stopReason": "no-next-step",
+  "needsReview": true,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:58:00.446Z",
+  "accessibilityStatement": {
+    "url": "https://design-system.service.gov.uk/accessibility/",
+    "page": 2,
+    "criteria": [],
+    "problems": [],
+    "dates": [],
+    "looksLikeStatement": true
+  }
+}

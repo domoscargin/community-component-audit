@@ -1,0 +1,16 @@
+{
+  "id": "tell-us-someone-died-dwp-gov-uk-death-enrich-recover",
+  "name": "https://tell-us-someone-died.dwp.gov.uk/death/enrich/recover",
+  "startUrl": "https://tell-us-someone-died.dwp.gov.uk/death/enrich/recover",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:40:07.807Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "blocked-navigation: navigation-off-host",
+  "needsReview": true,
+  "budget": {
+    "pages": 0,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:40:08.639Z"
+}

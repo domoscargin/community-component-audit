@@ -1,0 +1,464 @@
+{
+  "id": "www-monitor-space-hazards-service-gov-uk",
+  "name": "https://www.monitor-space-hazards.service.gov.uk/",
+  "startUrl": "https://www.monitor-space-hazards.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:59:03.746Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://www.monitor-space-hazards.service.gov.uk/",
+      "title": "Monitor Space Hazards - GOV.UK",
+      "h1": "Monitor Space Hazards",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 7,
+          "confidence": "class"
+        },
+        {
+          "key": "flex",
+          "name": "flex",
+          "status": "gap",
+          "classes": [
+            "flex"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 51,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "sign-in",
+          "name": "sign-in",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "sign-in-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-header-logo",
+          "count": 1
+        },
+        {
+          "className": "app-service-navigation",
+          "count": 1
+        },
+        {
+          "className": "govuk-body",
+          "count": 9
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-grid-column-one-half",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 3
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 3
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 6
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 6
+        },
+        {
+          "className": "govuk-list",
+          "count": 2
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 7
+        }
+      ],
+      "discovery": {
+        "customElements": {
+          "next-route-announcer": 1
+        },
+        "roles": {
+          "alert": 2
+        },
+        "svg": 4
+      },
+      "html": "pages/www-monitor-space-hazards-service-gov-uk/01.html",
+      "screenshot": "screenshots/www-monitor-space-hazards-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://www.monitor-space-hazards.service.gov.uk/accessibility-statement",
+      "title": "Accessibility statement for NSpOC Monitor Space Hazards service | Monitor Space Hazards - GOV.UK",
+      "h1": "Accessibility statement for NSpOC’s Monitor Space Hazards service",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 7,
+          "confidence": "class"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 51,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 6,
+          "confidence": "class"
+        },
+        {
+          "key": "main-content",
+          "name": "main-content",
+          "status": "gap",
+          "classes": [
+            "main-content"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "service-navigation",
+          "name": "service-navigation",
+          "status": "covered",
+          "classes": [
+            "govuk-service-navigation"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "app-header-logo",
+          "count": 1
+        },
+        {
+          "className": "app-service-navigation",
+          "count": 1
+        },
+        {
+          "className": "govuk-body",
+          "count": 29
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 3
+        },
+        {
+          "className": "govuk-grid-column-one-half",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 3
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 3
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 8
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 6
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 7
+        },
+        {
+          "className": "govuk-list",
+          "count": 10
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 7
+        }
+      ],
+      "discovery": {
+        "customElements": {
+          "next-route-announcer": 1
+        },
+        "roles": {
+          "alert": 2
+        },
+        "svg": 3
+      },
+      "html": "pages/www-monitor-space-hazards-service-gov-uk/02.html",
+      "screenshot": "screenshots/www-monitor-space-hazards-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "observe-only",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:59:12.473Z",
+  "accessibilityStatement": {
+    "url": "https://www.monitor-space-hazards.service.gov.uk/accessibility-statement",
+    "page": 2,
+    "compliance": "not",
+    "criteria": [
+      "1.1.1",
+      "1.3.1",
+      "1.4.1",
+      "1.4.11",
+      "2.4.4"
+    ],
+    "problems": [
+      "The content listed below is non-accessible for the following reasons.",
+      "Non-compliance with the accessibility regulations",
+      "Graphs and charts",
+      "Some information in our graphs is communicated using colour alone. For instance, bar chart categories rely solely on colour differences that may not be perceivable to users with limited colour vision or those using limited-colour or monochrome displays. As a result, these users may not be able to identify the meaning of the bars. This fails WCAG 2.2 A success criterion 1.4.1 (Use of colour).",
+      "It is not possible to navigate the graphs with a keyboard or to display interactive labels for lines on the graph. This is because the graphs were taken from a pre-existing graph library, as no approved GDS components exist, and ‘skinned’ to look like our website.",
+      "We have ensured that all information displayed in graphs/charts is also available in tables as well as Comma Separated Variable (CSV) and/or JavaScript Object Notation (JSON) files.",
+      "Auth0 login page",
+      "The following content on the Auth0 login page is not compliant with the WCAG version 2.2 A and AA standard:",
+      "the logo image at the start of the login page has been assigned alternative text which does not match the information displayed in the image; this may be problematic for screen reader users who do not receive the same information conveyed to a sighted user. This fails to meet WCAG 2.2 A success criterion 1.1.1 (Non-text content).",
+      "the image link has an aria-label which reads ‘Link to Auth0 website’; screen reader users may find it difficult to understand the purpose of the link and for voice activation users there is no visible label or indication that the image is a link. The link also takes you to another window and serves no purpose to users navigating the service. This fails to meet WCAG 2.2 A success criterion 2.4.4 (L",
+      "the email address and password input fields contain an asterisk to indicate that the fields are required but there are no instructions to associate the purpose of the asterisk as denoting a required field. This issue may affect multiple users, particularly low vision and users with cognitive impairments who may be unable to distinguish the purpose of the asterisks. This fails WCAG 2.2 A success cr",
+      "the star in the image link and the focus indicator for the image link fails to meet guidelines for non-text contrast. This issue may affect users with low vision who may find difficulty in distinguishing that focus has been placed on the image link. This fails WCAG 2.2 AA success criterion 1.4.11 (Non-text contrast).",
+      "Exemptions",
+      "We use an interactive map as part of the Monitor Space Hazards service. While we’ve made efforts to make it as accessible as possible, it still presents challenges for some users, particularly those using screen readers or keyboard navigation. We have discussed this issue with our accessibility auditor (Digital Accessibility Centre), and agreed that this exemption is appropriate. All critical info"
+    ],
+    "dates": [
+      "21 November 2025",
+      "25 November 2025",
+      "2 February 2026"
+    ],
+    "looksLikeStatement": true
+  }
+}

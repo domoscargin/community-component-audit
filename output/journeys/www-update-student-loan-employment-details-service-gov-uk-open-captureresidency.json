@@ -1,0 +1,12 @@
+{
+  "id": "www-update-student-loan-employment-details-service-gov-uk-open-captureresidency",
+  "name": "https://www.update-student-loan-employment-details.service.gov.uk/open/captureresidency",
+  "startUrl": "https://www.update-student-loan-employment-details.service.gov.uk/open/captureresidency",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:39:57.088Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-unavailable: robots.txt returned 500",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:39:57.390Z"
+}

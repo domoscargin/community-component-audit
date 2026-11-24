@@ -1,0 +1,12 @@
+{
+  "id": "www-heat-pump-check-service-gov-uk",
+  "name": "https://www.heat-pump-check.service.gov.uk/",
+  "startUrl": "https://www.heat-pump-check.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:45:08.466Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-unavailable: robots.txt returned 500",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:45:09.428Z"
+}

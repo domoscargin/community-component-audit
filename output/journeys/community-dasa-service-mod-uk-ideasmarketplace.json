@@ -1,0 +1,16 @@
+{
+  "id": "community-dasa-service-mod-uk-ideasmarketplace",
+  "name": "https://community.dasa.service.mod.uk/ideasmarketplace",
+  "startUrl": "https://community.dasa.service.mod.uk/ideasmarketplace",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:58:15.776Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "login",
+  "needsReview": false,
+  "budget": {
+    "pages": 0,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:58:17.747Z"
+}

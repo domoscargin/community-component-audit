@@ -1,0 +1,564 @@
+{
+  "id": "guidance-submit-learner-data-service-gov-uk",
+  "name": "https://guidance.submit-learner-data.service.gov.uk/",
+  "startUrl": "https://guidance.submit-learner-data.service.gov.uk/",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:49:32.354Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [
+    {
+      "n": 1,
+      "url": "https://guidance.submit-learner-data.service.gov.uk/",
+      "title": "Individualised Learner Record (ILR) technical documents, guidance and requirements",
+      "h1": "Individualised Learner Record (ILR) technical documents, guidance and requirements",
+      "arrivedBy": "start",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "content-list",
+          "name": "contents-list",
+          "status": "gap",
+          "classes": [
+            "content-list-item"
+          ],
+          "probes": [],
+          "count": 29,
+          "confidence": "partial"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 7,
+          "confidence": "class"
+        },
+        {
+          "key": "error-message",
+          "name": "error-message",
+          "status": "covered",
+          "classes": [
+            "app-error"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 16,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "label",
+          "name": "label",
+          "status": "covered",
+          "classes": [
+            "govuk-label"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "landing-page",
+          "name": "landing-page",
+          "status": "gap",
+          "classes": [
+            "landingpagesection"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "partial"
+        },
+        {
+          "key": "list-item",
+          "name": "list-item",
+          "status": "gap",
+          "classes": [
+            "content-list-item"
+          ],
+          "probes": [],
+          "count": 29,
+          "confidence": "partial"
+        },
+        {
+          "key": "panel",
+          "name": "panel",
+          "status": "covered",
+          "classes": [
+            "global-cookie-confirmation-message"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "search-button",
+          "name": "search-button",
+          "status": "gap",
+          "classes": [
+            "search-button"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tab",
+          "name": "tabs",
+          "status": "covered",
+          "classes": [
+            "govuk-tabs"
+          ],
+          "probes": [],
+          "count": 15,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "text-input",
+          "name": "text-input",
+          "status": "covered",
+          "classes": [
+            "govuk-input"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 75
+        },
+        {
+          "className": "govuk-body-l",
+          "count": 2
+        },
+        {
+          "className": "govuk-body-m",
+          "count": 1
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 2
+        },
+        {
+          "className": "govuk-form-group",
+          "count": 1
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-one-half",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-one-third",
+          "count": 25
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 3
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 12
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 5
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 26
+        },
+        {
+          "className": "govuk-heading-s",
+          "count": 13
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-label-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 68
+        },
+        {
+          "className": "govuk-list",
+          "count": 5
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-section-break",
+          "count": 12
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 5
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "tablist": 1,
+          "tab": 4,
+          "tabpanel": 4,
+          "alert": 1
+        },
+        "svg": 4
+      },
+      "html": "pages/guidance-submit-learner-data-service-gov-uk/01.html",
+      "screenshot": "screenshots/guidance-submit-learner-data-service-gov-uk/01.png"
+    },
+    {
+      "n": 2,
+      "url": "https://guidance.submit-learner-data.service.gov.uk/ilr/accessibility-statement",
+      "title": "",
+      "h1": "Accessibility statement",
+      "arrivedBy": "accessibility-statement",
+      "kind": "accessibility-statement",
+      "hasErrorSummary": false,
+      "components": [
+        {
+          "key": "accessibility-statement",
+          "name": "accessibility-statement",
+          "status": "gap",
+          "classes": [],
+          "probes": [
+            "accessibility-statement-link"
+          ],
+          "count": 1,
+          "confidence": "probe"
+        },
+        {
+          "key": "breadcrumb",
+          "name": "breadcrumbs",
+          "status": "covered",
+          "classes": [
+            "govuk-breadcrumbs"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "button",
+          "name": "button",
+          "status": "covered",
+          "classes": [
+            "govuk-button"
+          ],
+          "probes": [],
+          "count": 3,
+          "confidence": "class"
+        },
+        {
+          "key": "content-list",
+          "name": "contents-list",
+          "status": "gap",
+          "classes": [
+            "content-list-item"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "partial"
+        },
+        {
+          "key": "cookie-banner",
+          "name": "cookie-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-cookie-banner"
+          ],
+          "probes": [],
+          "count": 7,
+          "confidence": "class"
+        },
+        {
+          "key": "error-message",
+          "name": "error-message",
+          "status": "covered",
+          "classes": [
+            "app-error"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "name"
+        },
+        {
+          "key": "footer",
+          "name": "footer",
+          "status": "covered",
+          "classes": [
+            "govuk-footer"
+          ],
+          "probes": [],
+          "count": 16,
+          "confidence": "class"
+        },
+        {
+          "key": "header",
+          "name": "header",
+          "status": "covered",
+          "classes": [
+            "govuk-header"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "class"
+        },
+        {
+          "key": "list-item",
+          "name": "list-item",
+          "status": "gap",
+          "classes": [
+            "content-list-item"
+          ],
+          "probes": [],
+          "count": 5,
+          "confidence": "partial"
+        },
+        {
+          "key": "panel",
+          "name": "panel",
+          "status": "covered",
+          "classes": [
+            "global-cookie-confirmation-message"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "partial"
+        },
+        {
+          "key": "phase-banner",
+          "name": "phase-banner",
+          "status": "covered",
+          "classes": [
+            "govuk-phase-banner"
+          ],
+          "probes": [],
+          "count": 4,
+          "confidence": "class"
+        },
+        {
+          "key": "skip-link",
+          "name": "skip-link",
+          "status": "covered",
+          "classes": [
+            "govuk-skip-link"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        },
+        {
+          "key": "tag",
+          "name": "tag",
+          "status": "covered",
+          "classes": [
+            "govuk-tag"
+          ],
+          "probes": [],
+          "count": 1,
+          "confidence": "class"
+        }
+      ],
+      "unmatched": [
+        {
+          "className": "govuk-body",
+          "count": 19
+        },
+        {
+          "className": "govuk-button-group",
+          "count": 2
+        },
+        {
+          "className": "govuk-frontend-supported",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-one-quarter",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-three-quarters",
+          "count": 1
+        },
+        {
+          "className": "govuk-grid-column-two-thirds",
+          "count": 2
+        },
+        {
+          "className": "govuk-grid-row",
+          "count": 3
+        },
+        {
+          "className": "govuk-heading-l",
+          "count": 3
+        },
+        {
+          "className": "govuk-heading-m",
+          "count": 4
+        },
+        {
+          "className": "govuk-heading-xl",
+          "count": 1
+        },
+        {
+          "className": "govuk-link",
+          "count": 4
+        },
+        {
+          "className": "govuk-list",
+          "count": 4
+        },
+        {
+          "className": "govuk-logo-dot",
+          "count": 1
+        },
+        {
+          "className": "govuk-main-wrapper",
+          "count": 1
+        },
+        {
+          "className": "govuk-section-break",
+          "count": 12
+        },
+        {
+          "className": "govuk-template",
+          "count": 2
+        },
+        {
+          "className": "govuk-width-container",
+          "count": 5
+        }
+      ],
+      "discovery": {
+        "roles": {
+          "alert": 1
+        },
+        "svg": 3
+      },
+      "html": "pages/guidance-submit-learner-data-service-gov-uk/02.html",
+      "screenshot": "screenshots/guidance-submit-learner-data-service-gov-uk/02.png"
+    }
+  ],
+  "stopReason": "observe-only",
+  "needsReview": false,
+  "budget": {
+    "pages": 1,
+    "submissions": 0
+  },
+  "finishedAt": "2026-11-24T11:49:37.849Z",
+  "accessibilityStatement": {
+    "url": "https://guidance.submit-learner-data.service.gov.uk/ilr/accessibility-statement",
+    "page": 2,
+    "compliance": "partially",
+    "criteria": [],
+    "problems": [
+      "If you find any problems not listed on this page or think we’re not meeting accessibility requirements, contact the Data Specification Team.",
+      "Contact information",
+      "Data Specification Team: data.queries@education.gov.uk",
+      "Technical information about this website’s accessibility",
+      "The Department for Education is committed to making its website application accessible, in accordance with the Public Sector Bodies (Websites and Mobile Applications) (No. 2) Accessibility Regulations 2018."
+    ],
+    "dates": [
+      "03 February 2026"
+    ],
+    "looksLikeStatement": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "www-biometric-residence-permit-service-gov-uk-lost-stolen-where",
+  "name": "https://www.biometric-residence-permit.service.gov.uk/lost-stolen/where",
+  "startUrl": "https://www.biometric-residence-permit.service.gov.uk/lost-stolen/where",
+  "mode": "observe",
+  "startedAt": "2026-11-24T11:48:44.177Z",
+  "userAgent": "community-component-audit-journey/1.0 (+https://github.com/domoscargin/community-component-audit; automated accessibility and component audit)",
+  "pages": [],
+  "stopReason": "robots-unavailable: robots.txt returned 403",
+  "needsReview": false,
+  "finishedAt": "2026-11-24T11:48:45.077Z"
+}
