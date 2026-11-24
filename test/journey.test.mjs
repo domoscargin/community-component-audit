@@ -6,6 +6,7 @@ import { join } from 'node:path'
 import { after, before, describe, it } from 'node:test'
 
 import { answerFor } from '../lib/journey/answers.mjs'
+import { findStatementLinks, parseStatement } from '../lib/journey/accessibility.mjs'
 import { buildDetectionIndex, detectComponents } from '../lib/journey/detect.mjs'
 import { crawlTarget, planStep } from '../lib/journey/crawl.mjs'
 import {
@@ -99,6 +100,8 @@ describe('journey safety: actions', () => {
     assert.equal(stopReason({ url: 'https://s.gov.uk/x', hasPassword: true }), 'login')
     assert.equal(stopReason({ url: 'https://s.gov.uk/sign-in' }), 'login')
     assert.equal(stopReason({ url: 'https://s.gov.uk/x', hasCaptcha: true }), 'captcha')
+    assert.equal(stopReason({ url: 'https://s.gov.uk/', title: 'Just a moment...' }), 'bot-protection')
+    assert.equal(stopReason({ url: 'https://s.gov.uk/', h1: 'Pardon Our Interruption' }), 'bot-protection')
     assert.equal(stopReason({ url: 'https://s.gov.uk/x', hasCardField: true }), 'payment')
     assert.equal(stopReason({ url: 'https://s.gov.uk/check-your-answers' }), 'final-step')
     assert.equal(
@@ -352,14 +355,47 @@ describe('journey component detection', () => {
   })
 })
 
+describe('journey accessibility statements', () => {
+  it('finds statement links, footer first', () => {
+    const html = `<main><a href="/accessibility">Accessibility</a></main>
+      <footer><a href="https://www.gov.uk/x/statement">Accessibility statement</a></footer>
+      <a href="/other">Accessibility help</a>`
+    assert.deepEqual(findStatementLinks(html, 'https://s.gov.uk/start'), [
+      'https://www.gov.uk/x/statement',
+      'https://s.gov.uk/accessibility'
+    ])
+  })
+
+  it('reads compliance, known problems, criteria and dates', () => {
+    const html = `<main><h1>Accessibility statement for Thing</h1>
+      <p>This service is partially compliant with the Web Content Accessibility Guidelines version 2.2 AA standard.</p>
+      <h2>Non-accessible content</h2>
+      <ul><li>Error messages are unclear (WCAG 3.3.1).</li><li>Focus order is wrong (WCAG 2.4.3).</li></ul>
+      <h2>How we tested</h2><p>The service was last tested on 12 May 2025. Not a problem: 4.1.2.</p></main>`
+    const parsed = parseStatement(html)
+    assert.equal(parsed.compliance, 'partially')
+    assert.deepEqual(parsed.problems, [
+      'Error messages are unclear (WCAG 3.3.1).',
+      'Focus order is wrong (WCAG 2.4.3).'
+    ])
+    assert.deepEqual(parsed.criteria, ['2.4.3', '3.3.1', '4.1.2'])
+    assert.deepEqual(parsed.dates, ['12 May 2025'])
+    assert.equal(parsed.looksLikeStatement, true)
+  })
+})
+
 // End to end, against a local server that records every write it receives
 describe('journey crawl (local server)', () => {
+  let statementHref = '/svc/accessibility'
   const page = (body, title = 'Service') => `<!doctype html><html><head><title>${title}</title></head>
     <body><header class="govuk-header"><a href="/svc/start">Service</a></header>
-    <main class="govuk-main-wrapper">${body}</main></body></html>`
+    <main class="govuk-main-wrapper">${body}</main>
+    <footer><a href="${statementHref}">Accessibility statement</a></footer></body></html>`
 
   const writes = []
   const bodies = {}
+  // Requests that reached the second hostname (localhost), which no target allows
+  const otherHost = []
   let server
   let base
   let browser
@@ -376,6 +412,51 @@ describe('journey crawl (local server)', () => {
       if (url.pathname === '/robots.txt') {
         return robotsText ? send(200, robotsText) : send(404, '')
       }
+      const otherOrigin = `http://localhost:${server.address().port}`
+      if (req.headers.host?.startsWith('localhost')) {
+        otherHost.push(`${req.method} ${url.pathname}`)
+      }
+      if (url.pathname === '/svc/redirect-out') {
+        return send(302, '', { location: `${otherOrigin}/svc/offhost` })
+      }
+      if (url.pathname === '/svc/start307') {
+        return send(200, page('<h1>Start</h1><a href="/svc/form307">Start now</a>'))
+      }
+      if (url.pathname === '/svc/form307' && req.method === 'GET') {
+        return send(
+          200,
+          page(`<h1>Details</h1><form method="post" action="/svc/form307">
+          <label for="g">First name</label><input id="g" name="given-name" autocomplete="given-name">
+          <button class="govuk-button">Continue</button></form>`)
+        )
+      }
+      if (url.pathname === '/svc/form307') {
+        req.resume()
+        return req.on('end', () => {
+          writes.push(url.pathname)
+          send(307, '', { location: `${otherOrigin}/svc/offhost` })
+        })
+      }
+      if (url.pathname === '/svc/bot') {
+        return send(200, page('<h1>Pardon Our Interruption</h1>', 'Pardon Our Interruption'))
+      }
+      if (url.pathname === '/svc/plain-start') {
+        return send(
+          200,
+          page('<h1>Plain</h1><p>Some intro</p><a class="govuk-link" href="/svc/name">Start now</a>')
+        )
+      }
+      if (url.pathname === '/svc/accessibility') {
+        return send(
+          200,
+          page(`<h1>Accessibility statement for the test service</h1>
+          <p>This service is partially compliant with the WCAG 2.2 AA standard.</p>
+          <h2>Non-accessible content</h2>
+          <ul><li>Some images have no text alternative. This fails WCAG 1.1.1 Non-text content.</li></ul>
+          <p>This statement was prepared on 4 March 2025.</p>`)
+        )
+      }
+      if (url.pathname === '/svc/offhost') return send(200, page('<h1>Off host</h1>'))
 
       if (req.method === 'POST') {
         let data = ''
@@ -472,6 +553,7 @@ describe('journey crawl (local server)', () => {
 
   const run = async (mode, extra = {}) => {
     writes.length = 0
+    otherHost.length = 0
     const cacheDir = mkdtempSync(join(tmpdir(), 'journey-'))
     try {
       const valid = validateTarget(
@@ -517,10 +599,13 @@ describe('journey crawl (local server)', () => {
     if (skip) return t.skip(skip)
     const { result, screenshotsSaved, html } = await run('observe')
     assert.deepEqual(writes, [])
-    assert.deepEqual(screenshotsSaved, [true, true])
+    assert.deepEqual(screenshotsSaved, [true, true, true])
     assert.match(html[0], /govuk-button--start/)
     assert.equal(result.stopReason, 'observe-only')
-    assert.deepEqual(result.pages.map((p) => p.h1), ['Do a thing', 'Your name'])
+    assert.deepEqual(
+      result.pages.filter((p) => !p.kind).map((p) => p.h1),
+      ['Do a thing', 'Your name']
+    )
     assert.ok(result.pages[0].components.some((c) => c.key === 'button'))
   })
 
@@ -537,7 +622,8 @@ describe('journey crawl (local server)', () => {
     const { result } = await run('empty')
     assert.deepEqual(writes, ['/svc/name'])
     assert.equal(result.stopReason, 'empty-submitted')
-    assert.ok(result.pages.at(-1).components.some((c) => c.key === 'error-summary'))
+    const last = result.pages.filter((p) => !p.kind).at(-1)
+    assert.ok(last.components.some((c) => c.key === 'error-summary'))
   })
 
   it('journey mode fills dummy data but never submits the final step', async (t) => {
@@ -547,8 +633,60 @@ describe('journey crawl (local server)', () => {
     assert.match(bodies['/svc/name'], /given-name=Test/)
     assert.match(bodies['/svc/colour'], /colour=red/)
     assert.equal(result.stopReason, 'final-step')
-    assert.equal(result.pages.at(-1).h1, 'Check your answers')
+    assert.equal(result.pages.filter((p) => !p.kind).at(-1).h1, 'Check your answers')
     assert.ok(!writes.includes('/svc/submit'))
+  })
+
+  it('visits the accessibility statement once, even on another host', async (t) => {
+    if (skip) return t.skip(skip)
+    const { result } = await run('observe')
+    assert.equal(result.accessibilityStatement.compliance, 'partially')
+    assert.deepEqual(result.accessibilityStatement.criteria, ['1.1.1'])
+    assert.match(result.accessibilityStatement.problems[0], /no text alternative/)
+    assert.equal(result.pages.at(-1).kind, 'accessibility-statement')
+
+    statementHref = `http://localhost:${server.address().port}/svc/accessibility`
+    try {
+      const other = await run('observe')
+      assert.equal(other.result.accessibilityStatement.compliance, 'partially')
+      // Only that one GET (plus robots.txt, which is not recorded) reached the other host
+      assert.deepEqual(otherHost, ['GET /svc/accessibility'])
+    } finally {
+      statementHref = '/svc/accessibility'
+    }
+  })
+
+  it('does not follow a redirect to a host the target does not allow', async (t) => {
+    if (skip) return t.skip(skip)
+    const { result, log } = await run('observe', { startUrl: `${base}/svc/redirect-out` })
+    assert.match(result.stopReason, /blocked-navigation: navigation-off-host/)
+    assert.deepEqual(otherHost, [])
+    assert.match(log, /redirect-navigation-off-host/)
+  })
+
+  it('does not replay a POST to another host when the service answers 307', async (t) => {
+    if (skip) return t.skip(skip)
+    const { result } = await run('journey', { startUrl: `${base}/svc/start307` })
+    assert.deepEqual(writes, ['/svc/form307'])
+    assert.deepEqual(otherHost, [])
+    assert.match(result.stopReason, /blocked-navigation/)
+  })
+
+  it('stops, without a statement visit, when a bot-protection page appears', async (t) => {
+    if (skip) return t.skip(skip)
+    const { result } = await run('observe', { startUrl: `${base}/svc/bot` })
+    assert.equal(result.stopReason, 'bot-protection')
+    assert.equal(result.accessibilityStatement, undefined)
+    assert.equal(result.needsReview, false)
+  })
+
+  it('follows a start link that has no button styling', async (t) => {
+    if (skip) return t.skip(skip)
+    const { result } = await run('observe', { startUrl: `${base}/svc/plain-start` })
+    assert.deepEqual(
+      result.pages.filter((p) => !p.kind).map((p) => p.h1),
+      ['Plain', 'Your name']
+    )
   })
 
   it('skips services whose robots.txt disallows the journey', async (t) => {

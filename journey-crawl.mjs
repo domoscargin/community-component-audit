@@ -224,10 +224,14 @@ try {
 
 // Aggregate every saved journey so results accumulate across runs
 const byComponent = {}
+const statements = {}
 const files = (await readdir(outDir)).filter((f) => f.endsWith('.json') && f !== 'index.json')
 for (const file of files) {
   const journey = JSON.parse(await readFile(join(outDir, file), 'utf8'))
+  if (journey.accessibilityStatement) statements[journey.id] = journey.accessibilityStatement
   for (const page of journey.pages ?? []) {
+    // Statement pages describe the service, not a step in its journey
+    if (page.kind === 'accessibility-statement') continue
     for (const component of page.components) {
       const entry = (byComponent[component.key] ??= {
         name: component.name,
@@ -241,9 +245,25 @@ for (const file of files) {
   }
 }
 const sorted = Object.fromEntries(Object.entries(byComponent).sort(([a], [b]) => a.localeCompare(b)))
+
+// Which WCAG criteria services admit to failing, and how many statements say what
+const criteria = {}
+const compliance = {}
+for (const statement of Object.values(statements)) {
+  if (statement.skipped) continue
+  const level = statement.compliance ?? 'unstated'
+  compliance[level] = (compliance[level] ?? 0) + 1
+  for (const criterion of statement.criteria ?? []) criteria[criterion] = (criteria[criterion] ?? 0) + 1
+}
+const accessibility = {
+  statements: Object.keys(statements).length,
+  skipped: Object.values(statements).filter((s) => s.skipped).length,
+  compliance,
+  criteriaMentioned: Object.fromEntries(Object.entries(criteria).sort((a, b) => b[1] - a[1]))
+}
 await writeFile(
   join(outDir, 'index.json'),
-  `${JSON.stringify({ generatedAt: new Date().toISOString(), components: sorted }, null, 2)}\n`
+  `${JSON.stringify({ generatedAt: new Date().toISOString(), components: sorted, accessibility }, null, 2)}\n`
 )
 console.log(`\nWrote ${outDir}`)
 console.log(`Requests and stuck-page snapshots are in ${cacheDir}`)
