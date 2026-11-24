@@ -11,7 +11,8 @@ import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises'
 import { join, resolve } from 'node:path'
 import { parseArgs } from 'node:util'
 
-import { buildDetectionIndex } from './lib/journey/detect.mjs'
+import { parseStatement } from './lib/journey/accessibility.mjs'
+import { buildDetectionIndex, detectComponents, discoverSignals } from './lib/journey/detect.mjs'
 import { crawlTarget, stopFileExists } from './lib/journey/crawl.mjs'
 import {
   HARD_LIMITS,
@@ -40,6 +41,7 @@ const { values: args } = parseArgs({
     axe: { type: 'boolean', default: false },
     screenshots: { type: 'boolean', default: true },
     html: { type: 'boolean', default: true },
+    redetect: { type: 'boolean', default: false },
     headed: { type: 'boolean', default: false },
     help: { type: 'boolean', short: 'h', default: false }
   }
@@ -69,6 +71,8 @@ unless it opts in to "empty" or "journey" mode AND you pass --allow-submit.
                              (saved to <out>/screenshots/<id>/NN.png by default)
   --no-html                  Do not save the rendered HTML of every page
                              (saved to <out>/pages/<id>/NN.html by default)
+  --redetect                 Re-run component detection and accessibility statement parsing
+                             on the saved HTML in --out. No browser, no network requests
   --headed                   Show the browser
 
 Environment:
@@ -82,6 +86,12 @@ current page.`)
 
 const cacheDir = resolve(args.cache)
 const outDir = resolve(args.out)
+
+if (args.redetect) {
+  await redetect()
+  await writeIndex()
+  process.exit(0)
+}
 
 let rawTargets
 if (args.urls) {
@@ -222,48 +232,102 @@ try {
   await browser.close()
 }
 
-// Aggregate every saved journey so results accumulate across runs
-const byComponent = {}
-const statements = {}
-const files = (await readdir(outDir)).filter((f) => f.endsWith('.json') && f !== 'index.json')
-for (const file of files) {
-  const journey = JSON.parse(await readFile(join(outDir, file), 'utf8'))
-  if (journey.accessibilityStatement) statements[journey.id] = journey.accessibilityStatement
-  for (const page of journey.pages ?? []) {
-    // Statement pages describe the service, not a step in its journey
-    if (page.kind === 'accessibility-statement') continue
-    for (const component of page.components) {
-      const entry = (byComponent[component.key] ??= {
-        name: component.name,
-        status: component.status,
-        services: {}
-      })
-      const service = (entry.services[journey.id] ??= { pages: [], classes: [] })
-      service.pages.push(page.n)
-      service.classes = [...new Set([...service.classes, ...component.classes])].sort()
-    }
-  }
-}
-const sorted = Object.fromEntries(Object.entries(byComponent).sort(([a], [b]) => a.localeCompare(b)))
-
-// Which WCAG criteria services admit to failing, and how many statements say what
-const criteria = {}
-const compliance = {}
-for (const statement of Object.values(statements)) {
-  if (statement.skipped) continue
-  const level = statement.compliance ?? 'unstated'
-  compliance[level] = (compliance[level] ?? 0) + 1
-  for (const criterion of statement.criteria ?? []) criteria[criterion] = (criteria[criterion] ?? 0) + 1
-}
-const accessibility = {
-  statements: Object.keys(statements).length,
-  skipped: Object.values(statements).filter((s) => s.skipped).length,
-  compliance,
-  criteriaMentioned: Object.fromEntries(Object.entries(criteria).sort((a, b) => b[1] - a[1]))
-}
-await writeFile(
-  join(outDir, 'index.json'),
-  `${JSON.stringify({ generatedAt: new Date().toISOString(), components: sorted, accessibility }, null, 2)}\n`
-)
+await writeIndex()
 console.log(`\nWrote ${outDir}`)
 console.log(`Requests and stuck-page snapshots are in ${cacheDir}`)
+
+/** Re-run detection over saved HTML, so new probes apply without revisiting services. */
+async function redetect() {
+  const index = buildDetectionIndex(JSON.parse(await readFile(resolve(args.clusters), 'utf8')))
+  const files = (await readdir(outDir)).filter((f) => f.endsWith('.json') && f !== 'index.json')
+  let pages = 0
+  let missing = 0
+
+  for (const file of files) {
+    const journey = JSON.parse(await readFile(join(outDir, file), 'utf8'))
+    for (const page of journey.pages ?? []) {
+      let html
+      try {
+        html = page.html ? await readFile(join(outDir, page.html), 'utf8') : undefined
+      } catch {
+        // Saved HTML was deleted
+      }
+      if (!html) {
+        missing += 1
+        continue
+      }
+      const detected = detectComponents(html, index)
+      page.components = detected.components
+      page.unmatched = detected.unmatched
+      page.discovery = discoverSignals(html)
+      const statement = journey.accessibilityStatement
+      if (page.kind === 'accessibility-statement' && statement?.page === page.n) {
+        journey.accessibilityStatement = { url: statement.url, page: statement.page, ...parseStatement(html) }
+      }
+      pages += 1
+    }
+    await writeFile(join(outDir, file), `${JSON.stringify(journey, null, 2)}\n`)
+  }
+  console.log(
+    `Re-ran detection on ${pages} saved page(s) in ${files.length} service(s); ` +
+      `${missing} had no saved HTML. No requests were made.`
+  )
+}
+
+/** Aggregate every saved journey into index.json, so results accumulate across runs. */
+async function writeIndex() {
+  const byComponent = {}
+  const statements = {}
+  const rank = ['class', 'name', 'probe', 'partial']
+  const files = (await readdir(outDir)).filter((f) => f.endsWith('.json') && f !== 'index.json')
+
+  for (const file of files) {
+    const journey = JSON.parse(await readFile(join(outDir, file), 'utf8'))
+    if (journey.accessibilityStatement) statements[journey.id] = journey.accessibilityStatement
+    for (const page of journey.pages ?? []) {
+      // Statement pages describe the service, not a step in its journey
+      if (page.kind === 'accessibility-statement') continue
+      for (const component of page.components) {
+        const entry = (byComponent[component.key] ??= {
+          name: component.name,
+          status: component.status,
+          services: {}
+        })
+        const service = (entry.services[journey.id] ??= { pages: [], classes: [], probes: [] })
+        service.pages.push(page.n)
+        service.classes = [...new Set([...service.classes, ...component.classes])].sort()
+        service.probes = [...new Set([...service.probes, ...(component.probes ?? [])])].sort()
+        // Keep the strongest evidence: class, then name, then probe, then partial
+        const best = component.confidence ?? 'class'
+        if (!service.confidence || rank.indexOf(best) < rank.indexOf(service.confidence)) {
+          service.confidence = best
+        }
+      }
+    }
+  }
+  const sorted = Object.fromEntries(
+    Object.entries(byComponent).sort(([a], [b]) => a.localeCompare(b))
+  )
+
+  // Which WCAG criteria services admit to failing, and what their statements say overall
+  const criteria = {}
+  const compliance = {}
+  for (const statement of Object.values(statements)) {
+    if (statement.skipped) continue
+    const level = statement.compliance ?? 'unstated'
+    compliance[level] = (compliance[level] ?? 0) + 1
+    for (const criterion of statement.criteria ?? []) {
+      criteria[criterion] = (criteria[criterion] ?? 0) + 1
+    }
+  }
+  const accessibility = {
+    statements: Object.keys(statements).length,
+    skipped: Object.values(statements).filter((s) => s.skipped).length,
+    compliance,
+    criteriaMentioned: Object.fromEntries(Object.entries(criteria).sort((a, b) => b[1] - a[1]))
+  }
+  await writeFile(
+    join(outDir, 'index.json'),
+    `${JSON.stringify({ generatedAt: new Date().toISOString(), components: sorted, accessibility }, null, 2)}\n`
+  )
+}

@@ -7,7 +7,8 @@ import { after, before, describe, it } from 'node:test'
 
 import { answerFor } from '../lib/journey/answers.mjs'
 import { findStatementLinks, parseStatement } from '../lib/journey/accessibility.mjs'
-import { buildDetectionIndex, detectComponents } from '../lib/journey/detect.mjs'
+import { buildDetectionIndex, detectComponents, discoverSignals } from '../lib/journey/detect.mjs'
+import { probes } from '../lib/journey/probes.mjs'
 import { crawlTarget, planStep } from '../lib/journey/crawl.mjs'
 import {
   Budget,
@@ -314,6 +315,109 @@ describe('journey answers', () => {
       options: [{ value: '1', label: 'I declare the information is correct' }]
     }
     assert.equal(answerFor(checkbox).reason, 'declaration')
+  })
+})
+
+describe('journey hidden-cluster detection', () => {
+  const cluster = (key, aliases, extra = {}) => ({
+    key,
+    name: key,
+    status: 'gap',
+    aliases: aliases ?? [{ key, strict: false }],
+    members: [{ name: key, kind: 'component', ours: false }],
+    ...extra
+  })
+  const index = buildDetectionIndex({
+    clusters: [
+      cluster('qr-code'),
+      cluster('theme-toggle'),
+      cluster('theme-provider'),
+      cluster('map', [{ key: 'map', strict: true }]),
+      cluster('postcode-lookup'),
+      cluster('accessibility-statement'),
+      cluster('time-input', [
+        { key: 'time-input', strict: false },
+        { key: 'time-picker', strict: false }
+      ])
+    ]
+  })
+  const keys = (html) => detectComponents(html, index).components.map((c) => `${c.key}:${c.confidence}`)
+
+  it('matches unprefixed names, ids and custom elements without any design system prefix', () => {
+    assert.deepEqual(keys('<div class="qr-code"></div>'), ['qr-code:name'])
+    assert.deepEqual(keys('<div id="timePicker"></div>'), ['time-input:name'])
+    assert.deepEqual(keys('<qr-code></qr-code>'), ['qr-code:name'])
+    assert.deepEqual(keys('<div data-module="app-qr-code"></div>'), ['qr-code:name'])
+  })
+
+  it('matches inside longer names only for non-strict aliases', () => {
+    assert.deepEqual(keys('<div class="checkout-postcode-lookup-panel"></div>'), [
+      'postcode-lookup:partial'
+    ])
+    assert.deepEqual(keys('<div class="map"></div>'), ['map:name'])
+    assert.deepEqual(keys('<div class="map-legend site-map-wrapper"></div>'), [])
+    // BEM elements and modifiers belong to their block
+    assert.deepEqual(keys('<div class="qr-code__image qr-code--large"></div>'), ['qr-code:name'])
+  })
+
+  it('does not treat govuk- layout and typography classes as community components', () => {
+    const withMap = buildDetectionIndex({
+      clusters: [
+        cluster('grid-row'),
+        cluster('body'),
+        {
+          key: 'button',
+          name: 'button',
+          status: 'covered',
+          members: [{ prefix: 'govuk-', name: 'button', kind: 'component', ours: true }]
+        }
+      ]
+    })
+    const { components, unmatched } = detectComponents(
+      '<div class="govuk-grid-row govuk-body"></div>',
+      withMap
+    )
+    assert.deepEqual(components, [])
+    assert.deepEqual(unmatched.map((u) => u.className), ['govuk-body', 'govuk-grid-row'])
+  })
+
+  it('finds components that only probes can see', () => {
+    assert.deepEqual(keys('<img src="/a.png" alt="QR code to open the app">'), ['qr-code:probe'])
+    assert.deepEqual(
+      keys('<meta name="color-scheme" content="light dark"><button>Dark mode</button>'),
+      ['theme-provider:probe', 'theme-toggle:probe']
+    )
+    assert.deepEqual(keys('<footer><a href="/a11y">Accessibility statement</a></footer>'), [
+      'accessibility-statement:probe'
+    ])
+  })
+
+  it('needs every part of an all-rules probe', () => {
+    const postcode = '<input name="postcode" autocomplete="postal-code">'
+    assert.deepEqual(keys(postcode), [])
+    assert.deepEqual(keys(`${postcode}<button>Find address</button>`), ['postcode-lookup:probe'])
+  })
+
+  it('records signals for widgets nobody has listed', () => {
+    const signals = discoverSignals(`<head><meta name="color-scheme" content="dark light"></head>
+      <body><fancy-picker></fancy-picker><fancy-picker></fancy-picker>
+      <div role="tablist"></div><iframe src="https://www.youtube.com/embed/x"></iframe>
+      <canvas></canvas></body>`)
+    assert.deepEqual(signals, {
+      customElements: { 'fancy-picker': 2 },
+      roles: { tablist: 1 },
+      iframes: ['www.youtube.com'],
+      canvas: 1,
+      colorScheme: 'dark light'
+    })
+  })
+
+  it('only references clusters that exist in the audit data', (t) => {
+    const path = new URL('../output/clusters.json', import.meta.url)
+    if (!existsSync(path)) return t.skip('output/clusters.json is not present')
+    const known = new Set(JSON.parse(readFileSync(path, 'utf8')).clusters.map((c) => c.key))
+    const missing = probes.flatMap((p) => p.keys).filter((key) => !known.has(key))
+    assert.deepEqual(missing, [])
   })
 })
 
