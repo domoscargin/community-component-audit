@@ -1,0 +1,26 @@
+[
+  {
+    "id": "govuk-check-uk-visa",
+    "name": "Check if you need a UK visa (GOV.UK smart answer)",
+    "startUrl": "https://www.gov.uk/check-uk-visa",
+    "scope": "/check-uk-visa",
+    "mode": "observe",
+    "maxPages": 5,
+    "notes": "Observe mode only loads the start page and follows the start button. Nothing is submitted."
+  },
+  {
+    "id": "example-journey-service",
+    "name": "Example of a service opted in to filling forms",
+    "startUrl": "https://service.example.gov.uk/start",
+    "scope": "/",
+    "mode": "journey",
+    "permission": "Emailed the service team on 2026-01-01 and they agreed to test traffic in production",
+    "maxPages": 12,
+    "maxSubmissions": 8,
+    "delayMs": 5000,
+    "allowContactFields": false,
+    "answers": [{ "match": "how many", "value": "2" }],
+    "buttonAllow": [],
+    "notes": "Modes other than observe need --allow-submit and a permission note. This entry is a template and will not resolve."
+  }
+]

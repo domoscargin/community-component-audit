@@ -44,6 +44,38 @@ It scans the repos with the same rules as the audit's service scan (skipping arc
 
 About 14,000 repos means about 14,000 API calls, so the first full run takes a couple of hours against GitHub's 5,000-requests-an-hour limit. Trees are cached for 30 days, so an interrupted run resumes quickly. Use `--enumerate-only` to list the repos without scanning, `--only-orgs=a,b` to restrict the sweep, or `--since=DATE` to change the cutoff.
 
+### Journey crawler
+
+`journey-crawl.mjs` walks through public service journeys in a real browser (Playwright, Chromium) and records which audit components appear on each page. It complements the repo scans: those show what teams *ship*, this shows what users *see*, including components that only appear after interaction (error summaries, conditional reveals, autocomplete).
+
+```sh
+npx playwright install chromium          # once
+cp journey-targets.example.json journey-targets.json   # then edit
+npm run journey -- --plan                # validate targets, print what would happen, no network
+JOURNEY_CONTACT=you@example.gov.uk npm run journey
+```
+
+For a long list of services, put one URL per line in a text file (see [services.txt](lib/journey/services.txt)) and run `npm run journey -- --urls=lib/journey/services.txt`. A URL list is always observe-only, with at most 3 pages per service. Use `--skip` and `--take` to run it in slices, as one run is capped at 500 pages.
+
+Components are detected from the page's HTML, not by a model: every class (and `data-module` value) with a known design system prefix is looked up against the clusters in `output/clusters.json`. Prefixed classes that match nothing, such as a service's own `app-` widgets, are listed as `unmatched` for review. It writes `output/journeys/<id>.json` per service and `output/journeys/index.json` (component → services and pages), which accumulates across runs. Pass `--axe` to add axe-core violation counts per page and `--screenshots` to save screenshots to `.cache/journeys/`.
+
+**It is safe by default, and the safeguards are not optional.** It sends real requests to real services, so:
+
+- **Observe mode is the default.** It only makes GET requests: the start page, then the start button. Nothing is filled in or submitted.
+- **Submitting is opt-in twice.** A target must set `"mode": "empty"` (submit each form empty once, to capture error states) or `"journey"` (fill dummy data and continue), include a `permission` note saying why testing that service is acceptable, and the run must pass `--allow-submit`. Targets missing either are skipped.
+- **Request guard.** Every browser request goes through a route handler. Writes (POST and similar) are only allowed for a top-level form navigation to an allowed host, in the instant after an approved button click, once. Scripted `fetch` and XHR writes, beacons, analytics and tracker hosts, off-host navigation, downloads and service workers are all blocked, and each blocked request is logged.
+- **It never gets to the end.** It stops at "Check your answers", declarations and confirmation pages, sign-in (including any password field or One Login/GOV.UK sign-in URL), payment, CAPTCHAs and file uploads. Only these buttons are pressed: Start now, Continue, Next, Save and continue. Anything else, and anything containing words like submit, send, confirm, accept, pay, apply, delete or declare, stops the journey. Targets can add allowed button text but cannot override the deny words.
+- **Dummy data is obviously fake** (`Test Audit`, `QQ123456C`, `AA1 1AA`) and email and phone fields are never filled unless the target sets `allowContactFields`; then only reserved values (`example.com`, Ofcom's 07700 900xxx drama range) are used. A required contact field otherwise ends the journey, so no service ever receives a notification triggered by this tool.
+- **Polite.** It honours `robots.txt` (including `Crawl-delay`; a service that disallows the journey is skipped), waits at least 2 seconds (default 3) plus jitter between requests, runs one page at a time, rejects analytics cookies, and identifies itself in the User-Agent using `JOURNEY_CONTACT`, which is required for anything other than localhost.
+- **Budgets and breakers.** Per service: at most 50 pages, 20 submissions and a time limit; across a run: `--max-total-pages` and `--max-total-submissions`. A 429 stops the service at once, repeated 403/5xx responses trip a circuit breaker, and a page seen more than three times is treated as a loop.
+- **Scope.** Each target lists its allowed hosts (no wildcards) and a path prefix; leaving them ends the journey.
+- **Kill switch.** Create `.cache/journeys/STOP` or press Ctrl+C and the run ends after the current page.
+- **Audit trail.** Every document request, every blocked request and every submission is logged to `.cache/journeys/<id>/requests.jsonl`.
+
+Journeys that end somewhere unexpected (a validation error the heuristics could not clear, an unrecognised button, a loop) are flagged `needsReview`, with the page HTML saved to `.cache/journeys/<id>/` so you or an LLM can read it offline. The crawler itself makes no LLM calls and sends no page content to third parties.
+
+Even with these safeguards, get the service team's agreement before using `empty` or `journey` mode on a live service, and prefer services that need no sign-in. It cannot follow journeys behind sign-in, and does not try to.
+
 ### Standalone discussion analytics
 
 ```sh
