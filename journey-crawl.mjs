@@ -38,7 +38,7 @@ const { values: args } = parseArgs({
     'max-total-pages': { type: 'string', default: '150' },
     'max-total-submissions': { type: 'string', default: '25' },
     axe: { type: 'boolean', default: false },
-    screenshots: { type: 'boolean', default: false },
+    screenshots: { type: 'boolean', default: true },
     headed: { type: 'boolean', default: false },
     help: { type: 'boolean', short: 'h', default: false }
   }
@@ -64,7 +64,8 @@ unless it opts in to "empty" or "journey" mode AND you pass --allow-submit.
   --max-total-pages=N        Page cap across the whole run (default: 150)
   --max-total-submissions=N  Submission cap across the whole run (default: 25)
   --axe                      Run axe-core on every page
-  --screenshots              Save full-page screenshots to the cache
+  --no-screenshots           Do not save a full-page screenshot of every page
+                             (saved to <out>/screenshots/<id>/NN.png by default)
   --headed                   Show the browser
 
 Environment:
@@ -201,7 +202,10 @@ try {
       totals,
       cacheDir,
       shouldStop,
-      options: { axe: args.axe, screenshots: args.screenshots }
+      options: {
+        axe: args.axe,
+        screenshotDir: args.screenshots ? join(outDir, 'screenshots') : undefined
+      }
     })
     await writeFile(join(outDir, `${target.id}.json`), `${JSON.stringify(result, null, 2)}\n`)
     const components = new Set(result.pages.flatMap((p) => p.components.map((c) => c.key)))
@@ -238,4 +242,4 @@ await writeFile(
   `${JSON.stringify({ generatedAt: new Date().toISOString(), components: sorted }, null, 2)}\n`
 )
 console.log(`\nWrote ${outDir}`)
-console.log(`Requests, screenshots and stuck-page snapshots are in ${cacheDir}`)
+console.log(`Requests and stuck-page snapshots are in ${cacheDir}`)
