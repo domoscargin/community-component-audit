@@ -13,6 +13,7 @@
     "topics": "node --use-system-ca ./topic-evidence.mjs",
     "scan:gov": "node --use-system-ca ./scan-gov-repos.mjs",
     "class-usage:filter": "node ./filter-class-usage.mjs",
+    "search:govuk-classes": "node --use-system-ca ./govuk-class-search.mjs",
     "journey": "node --use-system-ca ./journey-crawl.mjs",
     "journey:report": "node ./journey-report.mjs",
     "report:rescore": "node ./rescore-report.mjs",

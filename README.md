@@ -309,6 +309,20 @@ npm run report:rescore
 
 The report notes the timestamp of the saved audit snapshot it rescored. This updates scores from the existing inventory and signals; it does not refresh them.
 
+### GOV.UK Frontend class usage across GitHub
+
+`govuk-class-search.mjs` searches all of GitHub for every CSS class in govuk-frontend:
+
+```sh
+npm run search:govuk-classes
+```
+
+Class names are extracted from the compiled stylesheet (pinned with `--version=X.Y.Z`), then each class gets two code searches: one across all indexed files and one filtered to markup (`-language:css -language:scss -language:javascript -path:node_modules`), both excluding the alphagov org. Hit counts are exact; markup results are also paginated to find the repos and orgs using each class, tagging repos on the xgov-opensource-repo-scraper list. GitHub caps code search at 1000 results per query, so classes over the cap are sharded by language and flagged as truncated when a shard still exceeds it.
+
+Code search allows 10 requests a minute, so a full run takes hours. Responses are cached for 30 days and progress is saved after each class, so interrupted runs resume cheaply. Use `--count-only` for a totals-only run (~1.5 hours), `--classes=a,b,c` or `--limit=N` for a subset, and `--max-pages=N` to sample less per class.
+
+Output: `output/govuk-classes.json`, `output/govuk-class-search.json` and `output/govuk-class-search.md`. Note that quoted code search tokenises on punctuation, so base classes like `govuk-button` also count their modifiers, and the markup filter excludes JSX/React usage along with vendored JavaScript.
+
 ## Tests
 
 ```sh
