@@ -1,5 +1,7 @@
 # GOV.UK Frontend class usage on GitHub
 
+**Contents:** [Classes by usage](#classes-by-usage) · [Components by usage](#components-by-usage) · [Top government orgs](#top-government-orgs) · [Caveats](#caveats)
+
 GitHub code search for 544 of the 541 classes in govuk-frontend 6.6.0, excluding the alphagov org. Generated 2026-12-08.
 
 Across enumerated markup results: **4193 repos** in **1183 orgs**, of which **2425 repos** are on the UK government repo list.
