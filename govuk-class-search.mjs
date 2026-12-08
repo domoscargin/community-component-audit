@@ -432,16 +432,25 @@ function markdownReport(output) {
     ``,
     `## Components by usage`,
     ``,
-    `Root classes for the components in govuk-frontend. A search hit means the component is used in that file — sub-classes like \`govuk-button--start\` only ever appear alongside the root, so they count the same component. Example repos are sampled from markup results, gov-list repos first.`,
+    `Root classes for the components in govuk-frontend. A search hit means the component is used in that file — sub-classes like \`govuk-button--start\` only ever appear alongside the root, so they count the same component. Example repos are government repos (not prototypes); each row lists up to 10, preferring repos not already shown for another component, so low-usage components may repeat examples.`,
     ``,
     `| Component | Orgs | Gov repos | Repos | Markup hits | Example repos | |`,
     `|---|---:|---:|---:|---:|---|---|`
   )
+  // Government, non-prototype repos only. Prefer repos not already used as
+  // an example, but top up short rows from the full pool (repeats allowed)
+  // so every row lists up to EXAMPLE_REPOS.
+  const usedExamples = new Set()
   for (const [name, c] of componentRows) {
-    const examples = (c.repoList ?? [])
-      .filter((repo) => !isPrototypeRepo(repo))
-      .sort((a, b) => Number(govList.has(b.toLowerCase())) - Number(govList.has(a.toLowerCase())))
-      .slice(0, EXAMPLE_REPOS)
+    const pool = (c.repoList ?? [])
+      .filter(
+        (repo) => govList.has(repo.toLowerCase()) && !isPrototypeRepo(repo)
+      )
+      .sort()
+    const fresh = pool.filter((repo) => !usedExamples.has(repo))
+    for (const repo of fresh) usedExamples.add(repo)
+    const picked = [...fresh, ...pool].slice(0, EXAMPLE_REPOS)
+    const examples = picked
       .map((repo) => `[\`${repo.split('/')[1]}\`](https://github.com/${repo})`)
       .join(' ')
     lines.push(
