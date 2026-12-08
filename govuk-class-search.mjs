@@ -399,7 +399,7 @@ function markdownReport(output) {
     ``,
     `**Contents:** [Classes by usage](#classes-by-usage) · [Components by usage](#components-by-usage) · [Top government orgs](#top-government-orgs) · [Caveats](#caveats)`,
     ``,
-    `GitHub code search for ${s.classes} of the 541 classes in govuk-frontend ${output.frontendVersion}` +
+    `GitHub code search for all ${s.classes} classes in govuk-frontend ${output.frontendVersion}` +
       (s.failed ? ` (${s.failed} classes failed and are excluded)` : '') +
       `, excluding the alphagov org. Generated ${output.generatedAt.slice(0, 10)}.`,
     ``,
