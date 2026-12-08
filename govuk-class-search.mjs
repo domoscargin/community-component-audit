@@ -432,24 +432,24 @@ function markdownReport(output) {
     ``,
     `## Components by usage`,
     ``,
-    `Root classes for the components in govuk-frontend. A search hit means the component is used in that file — sub-classes like \`govuk-button--start\` only ever appear alongside the root, so they count the same component. Example repos are government repos (not prototypes); each row lists up to 10, preferring repos not already shown for another component, so low-usage components may repeat examples.`,
+    `Root classes for the components in govuk-frontend. A search hit means the component is used in that file — sub-classes like \`govuk-button--start\` only ever appear alongside the root, so they count the same component. Example repos are government repos; each row lists up to 10, preferring non-prototype repos not already shown for another component, so low-usage components may repeat examples or include prototypes.`,
     ``,
     `| Component | Orgs | Gov repos | Repos | Markup hits | Example repos | |`,
     `|---|---:|---:|---:|---:|---|---|`
   )
-  // Government, non-prototype repos only. Prefer repos not already used as
-  // an example, but top up short rows from the full pool (repeats allowed)
-  // so every row lists up to EXAMPLE_REPOS.
+  // Government repos only. Prefer non-prototype repos not already used as an
+  // example; top up short rows first by repeating non-prototypes, then with
+  // prototypes, so every row lists up to EXAMPLE_REPOS.
   const usedExamples = new Set()
   for (const [name, c] of componentRows) {
-    const pool = (c.repoList ?? [])
-      .filter(
-        (repo) => govList.has(repo.toLowerCase()) && !isPrototypeRepo(repo)
-      )
+    const gov = (c.repoList ?? [])
+      .filter((repo) => govList.has(repo.toLowerCase()))
       .sort()
-    const fresh = pool.filter((repo) => !usedExamples.has(repo))
+    const nonProto = gov.filter((repo) => !isPrototypeRepo(repo))
+    const protos = gov.filter((repo) => isPrototypeRepo(repo))
+    const fresh = nonProto.filter((repo) => !usedExamples.has(repo))
     for (const repo of fresh) usedExamples.add(repo)
-    const picked = [...fresh, ...pool].slice(0, EXAMPLE_REPOS)
+    const picked = [...fresh, ...nonProto, ...protos].slice(0, EXAMPLE_REPOS)
     const examples = picked
       .map((repo) => `[\`${repo.split('/')[1]}\`](https://github.com/${repo})`)
       .join(' ')
