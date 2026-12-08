@@ -8989,3 +8989,14 @@ Searching 198 classes (10 requests/minute; this can take hours)…
 
 541 classes searched; 4189 repos in 1179 orgs (2425 on the government repo list); 313 classes truncated at the result cap.
 Written to /Users/BKyle/code/community-component-audit/output/govuk-class-search.json and /Users/BKyle/code/community-component-audit/output/govuk-class-search.md
+  adding 3 component roots not in the CSS: govuk-checkboxes, govuk-password-input, govuk-radios
+Extracted 544 classes from govuk-frontend 6.6.0 (https://unpkg.com/govuk-frontend@6.6.0/dist/govuk/govuk-frontend.min.css)
+  government repo list: 18139 repos
+  resuming with 541 classes already done
+Searching 3 classes (10 requests/minute; this can take hours)…
+  1/3 govuk-checkboxes — 38784 markup hits, 42752 all-file hits, 645 repos in 178 orgs (truncated)
+  2/3 govuk-password-input — 801 markup hits, 858 all-file hits, 123 repos in 65 orgs
+  3/3 govuk-radios — 121600 markup hits, 122624 all-file hits, 651 repos in 179 orgs (truncated)
+
+544 classes searched; 4193 repos in 1183 orgs (2425 on the government repo list); 315 classes truncated at the result cap.
+Written to /Users/BKyle/code/community-component-audit/output/govuk-class-search.json and /Users/BKyle/code/community-component-audit/output/govuk-class-search.md

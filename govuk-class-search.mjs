@@ -36,6 +36,24 @@ import { REPO_SCRAPER, parseScrapedRepos } from './lib/govlist.mjs'
 const PER_PAGE = 100
 const SEARCH_RESULT_CAP = 1000 // GitHub never returns more than this per query
 
+/**
+ * Components in packages/govuk-frontend/src/govuk/components, mapped to
+ * their root class. Code search tokenises on punctuation, so each root
+ * class's count includes its BEM elements and modifiers.
+ */
+const COMPONENTS = [
+  'accordion', 'back-link', 'breadcrumbs', 'button', 'character-count',
+  'checkboxes', 'cookie-banner', 'date-input', 'details', 'error-message',
+  'error-summary', 'exit-this-page', 'feedback', 'fieldset', 'file-upload',
+  'footer', 'generic-header', 'header', 'hint', 'input', 'inset-text',
+  'label', 'language-navigation', 'notification-banner', 'pagination',
+  'panel', 'password-input', 'phase-banner', 'radios', 'select',
+  'service-navigation', 'skip-link', 'summary-list', 'table', 'tabs', 'tag',
+  'task-list', 'textarea', 'warning-text'
+].map((name) => `govuk-${name}`)
+
+const EXAMPLE_REPOS = 10
+
 const { values: args } = parseArgs({
   options: {
     version: { type: 'string' },
@@ -108,6 +126,14 @@ const css = args.css
   : await github.page(cssUrl)
 
 let classNames = extractClasses(css)
+// Some component root classes (checkboxes, radios) carry no styles of their
+// own so never appear as bare selectors in the compiled CSS, but are real
+// markup classes. Make sure every component root is searched.
+const missingRoots = COMPONENTS.filter((name) => !classNames.includes(name))
+if (missingRoots.length) {
+  console.log(`  adding ${missingRoots.length} component roots not in the CSS: ${missingRoots.join(', ')}`)
+  classNames = [...classNames, ...missingRoots].sort()
+}
 console.log(`Extracted ${classNames.length} classes from govuk-frontend ${version} (${cssUrl})`)
 
 await mkdir(outDir, { recursive: true })
@@ -393,6 +419,33 @@ function markdownReport(output) {
     )
   }
 
+  const componentRows = []
+  for (const name of COMPONENTS) {
+    const c = output.classes[name]
+    if (c && !c.error) componentRows.push([name, c])
+  }
+  componentRows.sort((a, b) => b[1].markupHits - a[1].markupHits)
+
+  lines.push(
+    ``,
+    `## Components by usage`,
+    ``,
+    `Root classes for the components in govuk-frontend. A search hit means the component is used in that file — sub-classes like \`govuk-button--start\` only ever appear alongside the root, so they count the same component. Example repos are sampled from markup results, gov-list repos first.`,
+    ``,
+    `| Component | Orgs | Gov repos | Repos | Markup hits | Example repos | |`,
+    `|---|---:|---:|---:|---:|---|---|`
+  )
+  for (const [name, c] of componentRows) {
+    const examples = (c.repoList ?? [])
+      .filter((repo) => !isPrototypeRepo(repo))
+      .sort((a, b) => Number(govList.has(b.toLowerCase())) - Number(govList.has(a.toLowerCase())))
+      .slice(0, EXAMPLE_REPOS)
+      .map((repo) => `[\`${repo.split('/')[1]}\`](https://github.com/${repo})`)
+      .join(' ')
+    lines.push(
+      `| [${name}](https://design-system.service.gov.uk/components/${name.replace(/^govuk-/, '')}/) | ${c.orgs ?? '—'} | ${c.govListRepos ?? '—'} | ${c.repos ?? '—'} | ${c.markupHits.toLocaleString('en-GB')} | ${examples || '—'} | ${c.truncated ? '⚠️' : ''} |`
+    )
+  }
   lines.push(
     ``,
     `## Top government orgs`,

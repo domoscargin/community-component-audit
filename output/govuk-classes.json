@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T09:12:18.590Z",
+ "generatedAt": "2026-12-08T10:00:46.890Z",
  "frontendVersion": "6.6.0",
  "cssUrl": "https://unpkg.com/govuk-frontend@6.6.0/dist/govuk/govuk-frontend.min.css",
  "classes": [
@@ -272,6 +272,7 @@
   "govuk-character-count",
   "govuk-character-count__message",
   "govuk-character-count__message--disabled",
+  "govuk-checkboxes",
   "govuk-checkboxes--small",
   "govuk-checkboxes__conditional",
   "govuk-checkboxes__conditional--hidden",
@@ -444,6 +445,7 @@
   "govuk-panel__actions",
   "govuk-panel__body",
   "govuk-panel__title",
+  "govuk-password-input",
   "govuk-password-input__input",
   "govuk-password-input__toggle",
   "govuk-password-input__wrapper",
@@ -451,6 +453,7 @@
   "govuk-phase-banner__content",
   "govuk-phase-banner__content__tag",
   "govuk-phase-banner__text",
+  "govuk-radios",
   "govuk-radios--inline",
   "govuk-radios--small",
   "govuk-radios__conditional",
